@@ -66,7 +66,7 @@ It requires the following packages:
 
 表示的是下面这一张图。
 
-<img src="README.assets/image-20220228114904174.png" alt="image-20220228114904174" style="zoom:67%;" />
+<img src="../README.assets/image-20220228114904174.png" alt="image-20220228114904174" style="zoom:67%;" />
 
 ​																													图 1 一个DAG示例
 
@@ -92,7 +92,7 @@ beta = [0.0,0.5,1.0,2.0]           #控制 DAG 的规则度
 
 在这里$alpha$控制的是DAG的整体形状，如果$alpha$越小，DAG越长，$alpha$越大，DAG越短。
 
-![image-20220228152039290](README.assets/image-20220228152039290.png)
+![image-20220228152039290](../README.assets/image-20220228152039290.png)
 
 ​																								图2 不同alpha下DAG的形状（n=30）
 
@@ -192,19 +192,19 @@ reset函数表示初始化环境，包括随机生成一个DAG并且生成工作
 
 由于动作采样可能采样到无效动作（例如Ready_task 任务列表只有3个任务，动作采样到了9），当动作无效时，记录当前actor网络输出的概率分布，将采样到的动作概率置0，按照其他动作的概率重新生成分布，再从新的分布中采样动作，直到动作有效。但是在最后更新actor网络时，$\nabla_{\boldsymbol{\theta}} \log \pi\left(A_{t} \mid S_{t}, \boldsymbol{\theta}\right)$的计算还是用最开始记录的概率。
 
-![image-20220228153127773](README.assets/image-20220228153127773.png)
+![image-20220228153127773](../README.assets/image-20220228153127773.png)
 
 ### Proximal Policy Optimization
 
 暂时未更新伪代码，代码来源https://github.com/nikhilbarhate99/PPO-PyTorch。
 
-![PPO](README.assets/PPO.png)
+![PPO](../README.assets/PPO.png)
 
 ### 蒙特卡洛树搜索
 
 蒙特卡洛树搜索是一种高效的决策规划算法，主要应用于以 (状态，行动) 定义和用模拟进行 预测输出结果的领域（例如：围棋）。它是一种基于树数据结构的、在搜索空间巨大的时候仍 然比较有效的搜索算法。
 
-![p11](README.assets/p11.png)
+![p11](../README.assets/p11.png)
 
 蒙特卡洛树搜索算法主要分为 4 步：选择，扩展，模拟，回溯。 我们将节点分成三类：
 
@@ -240,7 +240,7 @@ reset函数表示初始化环境，包括随机生成一个DAG并且生成工作
 
   (2) 在 Simulation 中可以精准的估计每一个状态的 makespan。
 
-  ![spear](README.assets/spear.png)
+  ![spear](../README.assets/spear.png)
 
   改进的蒙特卡洛树搜索:
 
@@ -320,7 +320,7 @@ $t_{1} $ 有6个任务，每个任务需要 [2 cores, 3 GB], $t_{2}$有两个任
 
 ### 最终实验结果
 
-![10DAG](README.assets/10DAG.png)
+![10DAG](../README.assets/10DAG.png)
 
 ​       N=10 
 
