@@ -1,0 +1,32 @@
+{
+  "_comment": [
+    "Reference Edge-Cloud infrastructure for the Phase 4 Montage pilot campaign.",
+    "This is a simulated, scientifically-motivated infrastructure. It does NOT",
+    "reproduce the historical Pegasus/Chameleon execution infrastructure that",
+    "produced the original 7109s recorded makespan.",
+    "Units: cpu_capacity/memory_capacity/task.cpu/task.memory are synthetic",
+    "ResourceProfile units (default range 0.5-4.0 per task, see",
+    "Envs/wfcommons_importer.ResourceProfile). They are NOT measured CPU",
+    "cores or GiB of RAM. Node capacities here (8-32) simply allow several",
+    "synthetic-demand tasks to run concurrently on each node.",
+    "latency is in seconds. bandwidth is in bytes per second, matching the",
+    "byte-denominated dependency payloads produced by",
+    "Envs.wfcommons_importer (sum of Pegasus outputFiles/inputFiles sizeInBytes).",
+    "edge-edge link: typical LAN, 1 Gbit/s = 125000000 B/s, 2 ms latency.",
+    "edge-cloud links: typical WAN/Internet uplink, 100 Mbit/s = 12500000 B/s,",
+    "30 ms latency. These are illustrative, commonly-cited figures, not",
+    "measurements of any real deployment."
+  ],
+  "nodes": [
+    {"node_id": "edge-a", "tier": "edge", "cpu_capacity": 8, "memory_capacity": 16, "speed": 0.7},
+    {"node_id": "edge-b", "tier": "edge", "cpu_capacity": 8, "memory_capacity": 16, "speed": 0.9},
+    {"node_id": "cloud-a", "tier": "cloud", "cpu_capacity": 32, "memory_capacity": 64, "speed": 2.0}
+  ],
+  "tasks": [],
+  "dependencies": [],
+  "links": [
+    {"nodes": ["edge-a", "edge-b"], "latency": 0.002, "bandwidth": 125000000},
+    {"nodes": ["edge-a", "cloud-a"], "latency": 0.03, "bandwidth": 12500000},
+    {"nodes": ["edge-b", "cloud-a"], "latency": 0.03, "bandwidth": 12500000}
+  ]
+}

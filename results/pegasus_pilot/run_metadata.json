@@ -1,0 +1,39 @@
+{
+  "description": "Phase 4 pilot experimental campaign metadata",
+  "dataset_path": "datasets\\pegasus\\montage.json",
+  "dataset_sha256": "dea50490fea75fc512d50469fcade29d27cec3b3b7a45b80422c86dd93092a08",
+  "cluster_config": "configs\\edge_cloud_pegasus.json",
+  "resource_profile_seed": 7,
+  "observation_delay_seconds_stale_min_finish": 5.0,
+  "workload_sizes": [
+    10,
+    20,
+    30,
+    40,
+    50
+  ],
+  "seeds_per_size": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "fresh_policies": [
+    "fcfs",
+    "sjf",
+    "min_finish"
+  ],
+  "exploratory_policy": "stale_min_finish",
+  "total_runs": 100,
+  "git_commit": "9e3361dd6033e7364d1fb5931fcaffce84c5982a",
+  "git_dirty": true,
+  "python_version": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "numpy_version": "2.4.4",
+  "matplotlib_version": "3.11.2",
+  "execution_commands": [
+    "python run_montage_pilot_experiments.py"
+  ],
+  "boundary_dependency_assumption": "Boundary parent tasks are excluded from the simulated workflow. Any input an included child task would have received from an excluded parent is assumed already available at simulation time zero (no producer task, no transfer delay simulated). Applied identically to every policy and every workload."
+}
