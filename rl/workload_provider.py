@@ -100,14 +100,30 @@ def synthetic_layered_dag(
 
 
 def training_curriculum(seed: int = 0):
-    """Task 8 curriculum: small (~10), medium (20-30), larger (up to 50)."""
+    """Task 8 curriculum: small (~10), medium (20-30), larger (up to 50).
+
+    Phase 9, Task 4 finding: with the default ``max_layer_width=5``, this
+    generator produces markedly DEEPER and NARROWER DAGs (observed depth
+    8-12 for 30-task instances) than the real Montage development workloads
+    (observed depth 3, width up to 36 for the same task counts) -- Montage's
+    fan-out structure is wide/shallow, typical of image-mosaicking pipelines.
+    To avoid silently training exclusively on an unrepresentative topology,
+    the curriculum mixes a WIDE/SHALLOW variant (``max_layer_width`` scaled
+    with workflow size, approximating Montage's wide fan-out) alongside the
+    original narrow/deep variant, both still synthetic and clearly
+    documented as such -- this is a diversification, not a claim that either
+    variant reproduces real Montage structure exactly (Task 4 instruction:
+    do not assume resemblance without evidence)."""
     sizes = [10, 10, 20, 30, 30, 40, 50]
     rng = random.Random(seed)
     episodes = []
     for i, size in enumerate(sizes):
         episode_seed = rng.randint(0, 1_000_000)
-        tasks, deps = synthetic_layered_dag(size, episode_seed)
-        episodes.append((f"synthetic-{size}-{episode_seed}", tasks, deps))
+        wide = (i % 2 == 1)
+        width = max(5, size // 2) if wide else 5
+        tasks, deps = synthetic_layered_dag(size, episode_seed, max_layer_width=width)
+        label = "wide" if wide else "narrow"
+        episodes.append((f"synthetic-{label}-{size}-{episode_seed}", tasks, deps))
     return episodes
 
 

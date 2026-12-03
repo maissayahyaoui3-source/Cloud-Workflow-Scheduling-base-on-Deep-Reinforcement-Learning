@@ -1,0 +1,595 @@
+{
+  "reference_cluster_config": "configs\\edge_cloud_pegasus_c_constrained.json",
+  "datasets": [
+    {
+      "label": "montage-existing-10d-001 (Phase 1-8 primary dataset, kept unchanged)",
+      "family": "montage",
+      "path": "datasets/pegasus/montage.json",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/montage/montage-chameleon-2mass-10d-001.json",
+      "source_commit_ref": "main",
+      "acquired_sha256": "dea50490fea75fc512d50469fcade29d27cec3b3b7a45b80422c86dd93092a08",
+      "role": "development (Phases 1-8), NOT part of the held-out test set",
+      "importer_compatible": true,
+      "source_sha256": "dea50490fea75fc512d50469fcade29d27cec3b3b7a45b80422c86dd93092a08",
+      "workflow_name": "montage-0",
+      "schema_version": "1.6",
+      "recorded_makespan_seconds": 7109.0,
+      "original_task_count": 4846,
+      "excluded_task_count": 117,
+      "imported_task_count": 4729,
+      "dependency_count": 12849,
+      "dag_depth": 8,
+      "max_layer_width": 3411,
+      "max_out_degree": 217,
+      "max_in_degree": 1137,
+      "mean_out_degree": 2.717064918587439,
+      "mean_in_degree": 2.717064918587439,
+      "root_count": 651,
+      "leaf_count": 4,
+      "duration_seconds": {
+        "min": 0.035,
+        "max": 59.629,
+        "mean": 6.660616832311271,
+        "median": 1.416,
+        "stdev": 10.752818446126408,
+        "zero_count": 0,
+        "missing_or_invalid_count": 0
+      },
+      "dependency_payload_bytes": {
+        "min": 51.0,
+        "max": 103682880.0,
+        "mean": 5377307.2933302205,
+        "total": 69093021412.0,
+        "zero_count": 0
+      },
+      "measured_vs_synthetic": {
+        "measured": [
+          "Task.duration (runtimeInSeconds)",
+          "Dependency.data_size (sum of shared file sizeInBytes)"
+        ],
+        "synthetic": [
+          "Task.cpu",
+          "Task.memory (assign_synthetic_resources, documented in Envs/wfcommons_importer.py)"
+        ]
+      },
+      "resource_feasibility_vs_reference_cluster": {
+        "max_task_cpu_demand": 3.9995683967511337,
+        "max_task_memory_demand": 3.999302496175315,
+        "max_reference_node_cpu_capacity": 8,
+        "max_reference_node_memory_capacity": 16,
+        "every_task_fits_largest_node": true
+      }
+    },
+    {
+      "label": "montage-chameleon-2mass-005d-001.json",
+      "family": "montage",
+      "path": "datasets/pegasus/additional/montage/montage-chameleon-2mass-005d-001.json",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/montage/montage-chameleon-2mass-005d-001.json",
+      "source_commit_ref": "main",
+      "acquired_sha256": "ce48aaae97f9ac253d6df48d0da86a244cb40bcff02229e30c10af0db72629fa",
+      "role": "reserved_test_candidate (final held-out test set only)",
+      "importer_compatible": true,
+      "source_sha256": "ce48aaae97f9ac253d6df48d0da86a244cb40bcff02229e30c10af0db72629fa",
+      "workflow_name": "montage",
+      "schema_version": "1.6",
+      "recorded_makespan_seconds": 1060.0,
+      "original_task_count": 58,
+      "excluded_task_count": 0,
+      "imported_task_count": 58,
+      "dependency_count": 114,
+      "dag_depth": 8,
+      "max_layer_width": 18,
+      "max_out_degree": 4,
+      "max_in_degree": 6,
+      "mean_out_degree": 1.9655172413793103,
+      "mean_in_degree": 1.9655172413793103,
+      "root_count": 12,
+      "leaf_count": 4,
+      "duration_seconds": {
+        "min": 0.089,
+        "max": 18.834,
+        "mean": 3.822862068965517,
+        "median": 0.312,
+        "stdev": 6.904694705848697,
+        "zero_count": 0,
+        "missing_or_invalid_count": 0
+      },
+      "dependency_payload_bytes": {
+        "min": 257.0,
+        "max": 8328960.0,
+        "mean": 4817382.315789473,
+        "total": 549181584.0,
+        "zero_count": 0
+      },
+      "measured_vs_synthetic": {
+        "measured": [
+          "Task.duration (runtimeInSeconds)",
+          "Dependency.data_size (sum of shared file sizeInBytes)"
+        ],
+        "synthetic": [
+          "Task.cpu",
+          "Task.memory (assign_synthetic_resources, documented in Envs/wfcommons_importer.py)"
+        ]
+      },
+      "resource_feasibility_vs_reference_cluster": {
+        "max_task_cpu_demand": 3.9691203027414854,
+        "max_task_memory_demand": 3.9034364045706114,
+        "max_reference_node_cpu_capacity": 8,
+        "max_reference_node_memory_capacity": 16,
+        "every_task_fits_largest_node": true
+      }
+    },
+    {
+      "label": "montage-chameleon-2mass-01d-001.json",
+      "family": "montage",
+      "path": "datasets/pegasus/additional/montage/montage-chameleon-2mass-01d-001.json",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/montage/montage-chameleon-2mass-01d-001.json",
+      "source_commit_ref": "main",
+      "acquired_sha256": "7f615b37a39ea359a7b33eb80dd26a0e89764343b2ed8e18109a4e6fe871c977",
+      "role": "reserved_test_candidate (final held-out test set only)",
+      "importer_compatible": true,
+      "source_sha256": "7f615b37a39ea359a7b33eb80dd26a0e89764343b2ed8e18109a4e6fe871c977",
+      "workflow_name": "montage",
+      "schema_version": "1.6",
+      "recorded_makespan_seconds": 1362.0,
+      "original_task_count": 103,
+      "excluded_task_count": 0,
+      "imported_task_count": 103,
+      "dependency_count": 231,
+      "dag_depth": 8,
+      "max_layer_width": 45,
+      "max_out_degree": 7,
+      "max_in_degree": 15,
+      "mean_out_degree": 2.2427184466019416,
+      "mean_in_degree": 2.2427184466019416,
+      "root_count": 21,
+      "leaf_count": 4,
+      "duration_seconds": {
+        "min": 0.05,
+        "max": 17.319,
+        "mean": 3.5207087378640773,
+        "median": 0.304,
+        "stdev": 6.4300651473108354,
+        "zero_count": 0,
+        "missing_or_invalid_count": 0
+      },
+      "dependency_payload_bytes": {
+        "min": 258.0,
+        "max": 9334080.0,
+        "mean": 5360467.147186147,
+        "total": 1238267911.0,
+        "zero_count": 0
+      },
+      "measured_vs_synthetic": {
+        "measured": [
+          "Task.duration (runtimeInSeconds)",
+          "Dependency.data_size (sum of shared file sizeInBytes)"
+        ],
+        "synthetic": [
+          "Task.cpu",
+          "Task.memory (assign_synthetic_resources, documented in Envs/wfcommons_importer.py)"
+        ]
+      },
+      "resource_feasibility_vs_reference_cluster": {
+        "max_task_cpu_demand": 3.9365723346680874,
+        "max_task_memory_demand": 3.935758982198216,
+        "max_reference_node_cpu_capacity": 8,
+        "max_reference_node_memory_capacity": 16,
+        "every_task_fits_largest_node": true
+      }
+    },
+    {
+      "label": "montage-chameleon-2mass-015d-001.json",
+      "family": "montage",
+      "path": "datasets/pegasus/additional/montage/montage-chameleon-2mass-015d-001.json",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/montage/montage-chameleon-2mass-015d-001.json",
+      "source_commit_ref": "main",
+      "acquired_sha256": "4a3c38d92b80f6d98627f388899f302653b46857d8a8524372110256653e3da3",
+      "role": "reserved_test_candidate (final held-out test set only)",
+      "importer_compatible": true,
+      "source_sha256": "4a3c38d92b80f6d98627f388899f302653b46857d8a8524372110256653e3da3",
+      "workflow_name": "montage",
+      "schema_version": "1.6",
+      "recorded_makespan_seconds": 3185.0,
+      "original_task_count": 310,
+      "excluded_task_count": 0,
+      "imported_task_count": 310,
+      "dependency_count": 798,
+      "dag_depth": 8,
+      "max_layer_width": 198,
+      "max_out_degree": 16,
+      "max_in_degree": 66,
+      "mean_out_degree": 2.574193548387097,
+      "mean_in_degree": 2.574193548387097,
+      "root_count": 48,
+      "leaf_count": 4,
+      "duration_seconds": {
+        "min": 0.045,
+        "max": 18.663,
+        "mean": 2.757635483870968,
+        "median": 0.1515,
+        "stdev": 5.835057095612988,
+        "zero_count": 0,
+        "missing_or_invalid_count": 0
+      },
+      "dependency_payload_bytes": {
+        "min": 254.0,
+        "max": 8328960.0,
+        "mean": 5382147.718045113,
+        "total": 4294953879.0,
+        "zero_count": 0
+      },
+      "measured_vs_synthetic": {
+        "measured": [
+          "Task.duration (runtimeInSeconds)",
+          "Dependency.data_size (sum of shared file sizeInBytes)"
+        ],
+        "synthetic": [
+          "Task.cpu",
+          "Task.memory (assign_synthetic_resources, documented in Envs/wfcommons_importer.py)"
+        ]
+      },
+      "resource_feasibility_vs_reference_cluster": {
+        "max_task_cpu_demand": 3.9983979257060094,
+        "max_task_memory_demand": 3.9994726904847213,
+        "max_reference_node_cpu_capacity": 8,
+        "max_reference_node_memory_capacity": 16,
+        "every_task_fits_largest_node": true
+      }
+    },
+    {
+      "label": "epigenomics-chameleon-hep-1seq-100k-001.json",
+      "family": "epigenomics",
+      "path": "datasets/pegasus/additional/epigenomics/epigenomics-chameleon-hep-1seq-100k-001.json",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/epigenomics/epigenomics-chameleon-hep-1seq-100k-001.json",
+      "source_commit_ref": "main",
+      "acquired_sha256": "506a80e2adc5f9d813af0ec133393b85d908a4ca1bd27b193c268ad4219747c8",
+      "role": "reserved_test_candidate (final held-out test set only)",
+      "importer_compatible": true,
+      "source_sha256": "506a80e2adc5f9d813af0ec133393b85d908a4ca1bd27b193c268ad4219747c8",
+      "workflow_name": "genome-dax-0",
+      "schema_version": "1.6",
+      "recorded_makespan_seconds": 594.0,
+      "original_task_count": 41,
+      "excluded_task_count": 0,
+      "imported_task_count": 41,
+      "dependency_count": 48,
+      "dag_depth": 9,
+      "max_layer_width": 9,
+      "max_out_degree": 9,
+      "max_in_degree": 9,
+      "mean_out_degree": 1.170731707317073,
+      "mean_in_degree": 1.170731707317073,
+      "root_count": 1,
+      "leaf_count": 1,
+      "duration_seconds": {
+        "min": 0.152,
+        "max": 59.718,
+        "mean": 13.153829268292684,
+        "median": 0.691,
+        "stdev": 22.115879233888123,
+        "zero_count": 0,
+        "missing_or_invalid_count": 0
+      },
+      "dependency_payload_bytes": {
+        "min": 354473.0,
+        "max": 13175800.0,
+        "mean": 7360909.916666667,
+        "total": 353323676.0,
+        "zero_count": 0
+      },
+      "measured_vs_synthetic": {
+        "measured": [
+          "Task.duration (runtimeInSeconds)",
+          "Dependency.data_size (sum of shared file sizeInBytes)"
+        ],
+        "synthetic": [
+          "Task.cpu",
+          "Task.memory (assign_synthetic_resources, documented in Envs/wfcommons_importer.py)"
+        ]
+      },
+      "resource_feasibility_vs_reference_cluster": {
+        "max_task_cpu_demand": 3.9211484054630352,
+        "max_task_memory_demand": 3.871562652182934,
+        "max_reference_node_cpu_capacity": 8,
+        "max_reference_node_memory_capacity": 16,
+        "every_task_fits_largest_node": true
+      }
+    },
+    {
+      "label": "epigenomics-chameleon-hep-1seq-50k-001.json",
+      "family": "epigenomics",
+      "path": "datasets/pegasus/additional/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json",
+      "source_commit_ref": "main",
+      "acquired_sha256": "7b2d8d332d271d2edfc983a027bc155615227fbb2affeb446fab36a58dba6822",
+      "role": "reserved_test_candidate (final held-out test set only)",
+      "importer_compatible": true,
+      "source_sha256": "7b2d8d332d271d2edfc983a027bc155615227fbb2affeb446fab36a58dba6822",
+      "workflow_name": "genome-dax-0",
+      "schema_version": "1.6",
+      "recorded_makespan_seconds": 728.0,
+      "original_task_count": 73,
+      "excluded_task_count": 0,
+      "imported_task_count": 73,
+      "dependency_count": 88,
+      "dag_depth": 9,
+      "max_layer_width": 17,
+      "max_out_degree": 17,
+      "max_in_degree": 17,
+      "mean_out_degree": 1.2054794520547945,
+      "mean_in_degree": 1.2054794520547945,
+      "root_count": 1,
+      "leaf_count": 1,
+      "duration_seconds": {
+        "min": 0.102,
+        "max": 61.066,
+        "mean": 17.038027397260276,
+        "median": 8.822,
+        "stdev": 20.465346887656853,
+        "zero_count": 0,
+        "missing_or_invalid_count": 0
+      },
+      "dependency_payload_bytes": {
+        "min": 354325.0,
+        "max": 8978657.0,
+        "mean": 4016604.9545454546,
+        "total": 353461236.0,
+        "zero_count": 0
+      },
+      "measured_vs_synthetic": {
+        "measured": [
+          "Task.duration (runtimeInSeconds)",
+          "Dependency.data_size (sum of shared file sizeInBytes)"
+        ],
+        "synthetic": [
+          "Task.cpu",
+          "Task.memory (assign_synthetic_resources, documented in Envs/wfcommons_importer.py)"
+        ]
+      },
+      "resource_feasibility_vs_reference_cluster": {
+        "max_task_cpu_demand": 3.897876117279921,
+        "max_task_memory_demand": 3.9963965872571943,
+        "max_reference_node_cpu_capacity": 8,
+        "max_reference_node_memory_capacity": 16,
+        "every_task_fits_largest_node": true
+      }
+    },
+    {
+      "label": "epigenomics-chameleon-hep-2seq-50k-001.json",
+      "family": "epigenomics",
+      "path": "datasets/pegasus/additional/epigenomics/epigenomics-chameleon-hep-2seq-50k-001.json",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/epigenomics/epigenomics-chameleon-hep-2seq-50k-001.json",
+      "source_commit_ref": "main",
+      "acquired_sha256": "3566455435cbc197c1ac83b173a78dd1d0d282d88ff40eea291216e10b2e64b6",
+      "role": "reserved_test_candidate (final held-out test set only)",
+      "importer_compatible": true,
+      "source_sha256": "3566455435cbc197c1ac83b173a78dd1d0d282d88ff40eea291216e10b2e64b6",
+      "workflow_name": "genome-dax-0",
+      "schema_version": "1.6",
+      "recorded_makespan_seconds": 727.0,
+      "original_task_count": 223,
+      "excluded_task_count": 0,
+      "imported_task_count": 223,
+      "dependency_count": 274,
+      "dag_depth": 9,
+      "max_layer_width": 54,
+      "max_out_degree": 37,
+      "max_in_degree": 37,
+      "mean_out_degree": 1.2286995515695067,
+      "mean_in_degree": 1.2286995515695067,
+      "root_count": 2,
+      "leaf_count": 1,
+      "duration_seconds": {
+        "min": 0.082,
+        "max": 60.996,
+        "mean": 16.285367713004486,
+        "median": 4.644,
+        "stdev": 20.64890309249097,
+        "zero_count": 0,
+        "missing_or_invalid_count": 0
+      },
+      "dependency_payload_bytes": {
+        "min": 191992.0,
+        "max": 25685406.0,
+        "mean": 4077707.9270072994,
+        "total": 1117291972.0,
+        "zero_count": 0
+      },
+      "measured_vs_synthetic": {
+        "measured": [
+          "Task.duration (runtimeInSeconds)",
+          "Dependency.data_size (sum of shared file sizeInBytes)"
+        ],
+        "synthetic": [
+          "Task.cpu",
+          "Task.memory (assign_synthetic_resources, documented in Envs/wfcommons_importer.py)"
+        ]
+      },
+      "resource_feasibility_vs_reference_cluster": {
+        "max_task_cpu_demand": 3.9648830661881513,
+        "max_task_memory_demand": 3.9932039028657096,
+        "max_reference_node_cpu_capacity": 8,
+        "max_reference_node_memory_capacity": 16,
+        "every_task_fits_largest_node": true
+      }
+    },
+    {
+      "label": "1000genome-chameleon-10ch-100k-001.json",
+      "family": "1000genome",
+      "path": "datasets/pegasus/additional/1000genome/1000genome-chameleon-10ch-100k-001.json",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/1000genome/1000genome-chameleon-10ch-100k-001.json",
+      "source_commit_ref": "main",
+      "acquired_sha256": "c6c6df92ab866e31061c7d19ac2a7c10a9819fb1b126abf6b808fc5fe55c2c2c",
+      "role": "reserved_test_candidate (final held-out test set only)",
+      "importer_compatible": true,
+      "source_sha256": "c6c6df92ab866e31061c7d19ac2a7c10a9819fb1b126abf6b808fc5fe55c2c2c",
+      "workflow_name": "1000genome-20200401T054035Z-0",
+      "schema_version": "1.6",
+      "recorded_makespan_seconds": 2814.0,
+      "original_task_count": 260,
+      "excluded_task_count": 0,
+      "imported_task_count": 260,
+      "dependency_count": 380,
+      "dag_depth": 3,
+      "max_layer_width": 140,
+      "max_out_degree": 14,
+      "max_in_degree": 10,
+      "mean_out_degree": 1.4615384615384615,
+      "mean_in_degree": 1.4615384615384615,
+      "root_count": 110,
+      "leaf_count": 140,
+      "duration_seconds": {
+        "min": 0.293,
+        "max": 148.147,
+        "mean": 61.66302307692308,
+        "median": 58.53,
+        "stdev": 43.06260936437431,
+        "zero_count": 0,
+        "missing_or_invalid_count": 0
+      },
+      "dependency_payload_bytes": {
+        "min": 24180.0,
+        "max": 2126612.0,
+        "mean": 389931.1157894737,
+        "total": 148173824.0,
+        "zero_count": 0
+      },
+      "measured_vs_synthetic": {
+        "measured": [
+          "Task.duration (runtimeInSeconds)",
+          "Dependency.data_size (sum of shared file sizeInBytes)"
+        ],
+        "synthetic": [
+          "Task.cpu",
+          "Task.memory (assign_synthetic_resources, documented in Envs/wfcommons_importer.py)"
+        ]
+      },
+      "resource_feasibility_vs_reference_cluster": {
+        "max_task_cpu_demand": 3.996357172061262,
+        "max_task_memory_demand": 3.991546904175556,
+        "max_reference_node_cpu_capacity": 8,
+        "max_reference_node_memory_capacity": 16,
+        "every_task_fits_largest_node": true
+      }
+    },
+    {
+      "label": "1000genome-chameleon-12ch-100k-001.json",
+      "family": "1000genome",
+      "path": "datasets/pegasus/additional/1000genome/1000genome-chameleon-12ch-100k-001.json",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/1000genome/1000genome-chameleon-12ch-100k-001.json",
+      "source_commit_ref": "main",
+      "acquired_sha256": "cffbec2e59bb615f362ee45beb48b89fe81e14fbeed42ef35746089908bd261d",
+      "role": "reserved_test_candidate (final held-out test set only)",
+      "importer_compatible": true,
+      "source_sha256": "cffbec2e59bb615f362ee45beb48b89fe81e14fbeed42ef35746089908bd261d",
+      "workflow_name": "1000genome-20200401T060004Z-0",
+      "schema_version": "1.6",
+      "recorded_makespan_seconds": 2091.0,
+      "original_task_count": 312,
+      "excluded_task_count": 0,
+      "imported_task_count": 312,
+      "dependency_count": 456,
+      "dag_depth": 3,
+      "max_layer_width": 168,
+      "max_out_degree": 14,
+      "max_in_degree": 10,
+      "mean_out_degree": 1.4615384615384615,
+      "mean_in_degree": 1.4615384615384615,
+      "root_count": 132,
+      "leaf_count": 168,
+      "duration_seconds": {
+        "min": 0.555,
+        "max": 170.916,
+        "mean": 58.794192307692306,
+        "median": 58.732,
+        "stdev": 40.844638356452954,
+        "zero_count": 0,
+        "missing_or_invalid_count": 0
+      },
+      "dependency_payload_bytes": {
+        "min": 24309.0,
+        "max": 2126612.0,
+        "mean": 376989.44736842107,
+        "total": 171907188.0,
+        "zero_count": 0
+      },
+      "measured_vs_synthetic": {
+        "measured": [
+          "Task.duration (runtimeInSeconds)",
+          "Dependency.data_size (sum of shared file sizeInBytes)"
+        ],
+        "synthetic": [
+          "Task.cpu",
+          "Task.memory (assign_synthetic_resources, documented in Envs/wfcommons_importer.py)"
+        ]
+      },
+      "resource_feasibility_vs_reference_cluster": {
+        "max_task_cpu_demand": 3.996357172061262,
+        "max_task_memory_demand": 3.99550007427388,
+        "max_reference_node_cpu_capacity": 8,
+        "max_reference_node_memory_capacity": 16,
+        "every_task_fits_largest_node": true
+      }
+    },
+    {
+      "label": "1000genome-chameleon-14ch-100k-001.json",
+      "family": "1000genome",
+      "path": "datasets/pegasus/additional/1000genome/1000genome-chameleon-14ch-100k-001.json",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/1000genome/1000genome-chameleon-14ch-100k-001.json",
+      "source_commit_ref": "main",
+      "acquired_sha256": "acfb41c0a249318e40b137eff00c68f427366e45d9980822169311795b53d3dd",
+      "role": "reserved_test_candidate (final held-out test set only)",
+      "importer_compatible": true,
+      "source_sha256": "acfb41c0a249318e40b137eff00c68f427366e45d9980822169311795b53d3dd",
+      "workflow_name": "1000genome-20200401T153108Z-0",
+      "schema_version": "1.6",
+      "recorded_makespan_seconds": 2290.0,
+      "original_task_count": 364,
+      "excluded_task_count": 0,
+      "imported_task_count": 364,
+      "dependency_count": 532,
+      "dag_depth": 3,
+      "max_layer_width": 196,
+      "max_out_degree": 14,
+      "max_in_degree": 10,
+      "mean_out_degree": 1.4615384615384615,
+      "mean_in_degree": 1.4615384615384615,
+      "root_count": 154,
+      "leaf_count": 196,
+      "duration_seconds": {
+        "min": 0.311,
+        "max": 186.02,
+        "mean": 64.2920054945055,
+        "median": 57.6325,
+        "stdev": 49.21092278840931,
+        "zero_count": 0,
+        "missing_or_invalid_count": 0
+      },
+      "dependency_payload_bytes": {
+        "min": 24288.0,
+        "max": 2126612.0,
+        "mean": 368594.545112782,
+        "total": 196092298.0,
+        "zero_count": 0
+      },
+      "measured_vs_synthetic": {
+        "measured": [
+          "Task.duration (runtimeInSeconds)",
+          "Dependency.data_size (sum of shared file sizeInBytes)"
+        ],
+        "synthetic": [
+          "Task.cpu",
+          "Task.memory (assign_synthetic_resources, documented in Envs/wfcommons_importer.py)"
+        ]
+      },
+      "resource_feasibility_vs_reference_cluster": {
+        "max_task_cpu_demand": 3.996357172061262,
+        "max_task_memory_demand": 3.99550007427388,
+        "max_reference_node_cpu_capacity": 8,
+        "max_reference_node_memory_capacity": 16,
+        "every_task_fits_largest_node": true
+      }
+    }
+  ]
+}

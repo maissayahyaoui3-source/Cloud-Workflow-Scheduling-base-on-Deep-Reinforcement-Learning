@@ -1,0 +1,261 @@
+{
+  "note": "HELD-OUT TEST sub-workflow, extracted from an independent real Pegasus/WfCommons execution instance NOT used during PPO training or validation (Phase 9 dataset-preparation Task 4). This is one connected induced subgraph of ONE real execution trace, not an independent Pegasus execution itself. Task durations and dependency payloads are MEASURED (from the original trace); CPU/memory requirements are SYNTHETIC (see resource_profile), assigned with the same mechanism already used for the existing Montage development workloads.",
+  "source_family": "1000genome",
+  "source_filename": "1000genome-chameleon-14ch-100k-001.json",
+  "provenance": {
+    "source_dataset_name": "1000genome-20200401T153108Z-0",
+    "source_dataset_sha256": "acfb41c0a249318e40b137eff00c68f427366e45d9980822169311795b53d3dd",
+    "extraction_strategy": "connected_subgraph",
+    "extraction_seed": 1,
+    "target_task_count": 10,
+    "actual_task_count": 10,
+    "selected_task_ids": [
+      "frequency_ID0000296",
+      "frequency_ID0000300",
+      "frequency_ID0000302",
+      "frequency_ID0000306",
+      "individuals_merge_ID0000119",
+      "mutation_overlap_ID0000297",
+      "mutation_overlap_ID0000299",
+      "mutation_overlap_ID0000305",
+      "mutation_overlap_ID0000307",
+      "sifting_ID0000120"
+    ],
+    "preserved_edge_count": 16,
+    "boundary_dependencies": [
+      {
+        "parent": "individuals_ID0000109",
+        "child": "individuals_merge_ID0000119",
+        "data_size": 27753.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "individuals_ID0000110",
+        "child": "individuals_merge_ID0000119",
+        "data_size": 28139.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "individuals_ID0000111",
+        "child": "individuals_merge_ID0000119",
+        "data_size": 28199.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "individuals_ID0000112",
+        "child": "individuals_merge_ID0000119",
+        "data_size": 28328.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "individuals_ID0000113",
+        "child": "individuals_merge_ID0000119",
+        "data_size": 28303.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "individuals_ID0000114",
+        "child": "individuals_merge_ID0000119",
+        "data_size": 28372.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "individuals_ID0000115",
+        "child": "individuals_merge_ID0000119",
+        "data_size": 28470.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "individuals_ID0000116",
+        "child": "individuals_merge_ID0000119",
+        "data_size": 28308.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "individuals_ID0000117",
+        "child": "individuals_merge_ID0000119",
+        "data_size": 28154.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "individuals_ID0000118",
+        "child": "individuals_merge_ID0000119",
+        "data_size": 27693.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "individuals_merge_ID0000119",
+        "child": "mutation_overlap_ID0000295",
+        "data_size": 24615.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "individuals_merge_ID0000119",
+        "child": "frequency_ID0000298",
+        "data_size": 24615.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "individuals_merge_ID0000119",
+        "child": "mutation_overlap_ID0000301",
+        "data_size": 24615.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "individuals_merge_ID0000119",
+        "child": "mutation_overlap_ID0000303",
+        "data_size": 24615.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "individuals_merge_ID0000119",
+        "child": "frequency_ID0000304",
+        "data_size": 24615.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "individuals_merge_ID0000119",
+        "child": "frequency_ID0000308",
+        "data_size": 24615.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "sifting_ID0000120",
+        "child": "mutation_overlap_ID0000295",
+        "data_size": 797176.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "sifting_ID0000120",
+        "child": "frequency_ID0000298",
+        "data_size": 797176.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "sifting_ID0000120",
+        "child": "mutation_overlap_ID0000301",
+        "data_size": 797176.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "sifting_ID0000120",
+        "child": "mutation_overlap_ID0000303",
+        "data_size": 797176.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "sifting_ID0000120",
+        "child": "frequency_ID0000304",
+        "data_size": 797176.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "sifting_ID0000120",
+        "child": "frequency_ID0000308",
+        "data_size": 797176.0,
+        "direction": "external_output"
+      }
+    ],
+    "external_input_assumption": "Boundary parent tasks are not included in the extracted workflow. Any file an included child task would have received from an excluded parent is assumed already available at simulation start (time 0); no producer task and no transfer delay are simulated for that input. Boundary dependencies are recorded for documentation and are not converted into Dependency objects.",
+    "root_count": 2,
+    "leaf_count": 8,
+    "dag_depth": 2,
+    "total_reference_runtime_seconds": 575.825,
+    "weighted_critical_path_seconds": 166.678,
+    "total_dependency_payload_bytes": 6574328.0,
+    "resource_profile": {
+      "name": "default-synthetic-v1",
+      "cpu_min": 0.5,
+      "cpu_max": 4.0,
+      "memory_min": 0.5,
+      "memory_max": 4.0
+    },
+    "resource_assignment_seed": 7,
+    "connected_components": 1,
+    "size_limitation": null
+  },
+  "task_count": 10,
+  "dependency_count": 16,
+  "dependencies": [
+    {
+      "parent": "individuals_merge_ID0000119",
+      "child": "frequency_ID0000296",
+      "data_size": 24615.0
+    },
+    {
+      "parent": "individuals_merge_ID0000119",
+      "child": "mutation_overlap_ID0000297",
+      "data_size": 24615.0
+    },
+    {
+      "parent": "individuals_merge_ID0000119",
+      "child": "mutation_overlap_ID0000299",
+      "data_size": 24615.0
+    },
+    {
+      "parent": "individuals_merge_ID0000119",
+      "child": "frequency_ID0000300",
+      "data_size": 24615.0
+    },
+    {
+      "parent": "individuals_merge_ID0000119",
+      "child": "frequency_ID0000302",
+      "data_size": 24615.0
+    },
+    {
+      "parent": "individuals_merge_ID0000119",
+      "child": "mutation_overlap_ID0000305",
+      "data_size": 24615.0
+    },
+    {
+      "parent": "individuals_merge_ID0000119",
+      "child": "frequency_ID0000306",
+      "data_size": 24615.0
+    },
+    {
+      "parent": "individuals_merge_ID0000119",
+      "child": "mutation_overlap_ID0000307",
+      "data_size": 24615.0
+    },
+    {
+      "parent": "sifting_ID0000120",
+      "child": "frequency_ID0000296",
+      "data_size": 797176.0
+    },
+    {
+      "parent": "sifting_ID0000120",
+      "child": "mutation_overlap_ID0000297",
+      "data_size": 797176.0
+    },
+    {
+      "parent": "sifting_ID0000120",
+      "child": "mutation_overlap_ID0000299",
+      "data_size": 797176.0
+    },
+    {
+      "parent": "sifting_ID0000120",
+      "child": "frequency_ID0000300",
+      "data_size": 797176.0
+    },
+    {
+      "parent": "sifting_ID0000120",
+      "child": "frequency_ID0000302",
+      "data_size": 797176.0
+    },
+    {
+      "parent": "sifting_ID0000120",
+      "child": "mutation_overlap_ID0000305",
+      "data_size": 797176.0
+    },
+    {
+      "parent": "sifting_ID0000120",
+      "child": "frequency_ID0000306",
+      "data_size": 797176.0
+    },
+    {
+      "parent": "sifting_ID0000120",
+      "child": "mutation_overlap_ID0000307",
+      "data_size": 797176.0
+    }
+  ]
+}

@@ -1,0 +1,718 @@
+{
+  "note": "HELD-OUT TEST sub-workflow, extracted from an independent real Pegasus/WfCommons execution instance NOT used during PPO training or validation (Phase 9 dataset-preparation Task 4). This is one connected induced subgraph of ONE real execution trace, not an independent Pegasus execution itself. Task durations and dependency payloads are MEASURED (from the original trace); CPU/memory requirements are SYNTHETIC (see resource_profile), assigned with the same mechanism already used for the existing Montage development workloads.",
+  "source_family": "epigenomics",
+  "source_filename": "epigenomics-chameleon-hep-2seq-50k-001.json",
+  "provenance": {
+    "source_dataset_name": "genome-dax-0",
+    "source_dataset_sha256": "3566455435cbc197c1ac83b173a78dd1d0d282d88ff40eea291216e10b2e64b6",
+    "extraction_strategy": "connected_subgraph",
+    "extraction_seed": 1,
+    "target_task_count": 40,
+    "actual_task_count": 40,
+    "selected_task_ids": [
+      "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_2_sequence_25_ID0000036",
+      "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+      "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_25_ID0000092",
+      "mapMerge_mapMerge_HEP2_MSP1_Digests_ID0000112",
+      "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+      "map_map_HEP2_MSP1_Digests_s_2_sequence_10_ID0000133",
+      "map_map_HEP2_MSP1_Digests_s_2_sequence_11_ID0000134",
+      "map_map_HEP2_MSP1_Digests_s_2_sequence_12_ID0000135",
+      "map_map_HEP2_MSP1_Digests_s_2_sequence_13_ID0000136",
+      "map_map_HEP2_MSP1_Digests_s_2_sequence_14_ID0000137",
+      "map_map_HEP2_MSP1_Digests_s_2_sequence_15_ID0000138",
+      "map_map_HEP2_MSP1_Digests_s_2_sequence_16_ID0000139",
+      "map_map_HEP2_MSP1_Digests_s_2_sequence_17_ID0000140",
+      "map_map_HEP2_MSP1_Digests_s_2_sequence_18_ID0000141",
+      "map_map_HEP2_MSP1_Digests_s_2_sequence_19_ID0000142",
+      "map_map_HEP2_MSP1_Digests_s_2_sequence_1_ID0000132",
+      "map_map_HEP2_MSP1_Digests_s_2_sequence_20_ID0000144",
+      "map_map_HEP2_MSP1_Digests_s_2_sequence_21_ID0000145",
+      "map_map_HEP2_MSP1_Digests_s_2_sequence_22_ID0000146",
+      "map_map_HEP2_MSP1_Digests_s_2_sequence_23_ID0000147",
+      "map_map_HEP2_MSP1_Digests_s_2_sequence_24_ID0000148",
+      "map_map_HEP2_MSP1_Digests_s_2_sequence_25_ID0000149",
+      "map_map_HEP2_MSP1_Digests_s_2_sequence_26_ID0000150",
+      "map_map_HEP2_MSP1_Digests_s_2_sequence_27_ID0000151",
+      "map_map_HEP2_MSP1_Digests_s_2_sequence_28_ID0000152",
+      "map_map_HEP2_MSP1_Digests_s_2_sequence_29_ID0000153",
+      "map_map_HEP2_MSP1_Digests_s_2_sequence_2_ID0000143",
+      "map_map_HEP2_MSP1_Digests_s_2_sequence_30_ID0000155",
+      "map_map_HEP2_MSP1_Digests_s_2_sequence_32_ID0000157",
+      "map_map_HEP2_MSP1_Digests_s_2_sequence_33_ID0000158",
+      "map_map_HEP2_MSP1_Digests_s_2_sequence_34_ID0000159",
+      "map_map_HEP2_MSP1_Digests_s_2_sequence_36_ID0000161",
+      "map_map_HEP2_MSP1_Digests_s_2_sequence_3_ID0000154",
+      "map_map_HEP2_MSP1_Digests_s_2_sequence_4_ID0000163",
+      "map_map_HEP2_MSP1_Digests_s_2_sequence_5_ID0000164",
+      "map_map_HEP2_MSP1_Digests_s_2_sequence_6_ID0000165",
+      "map_map_HEP2_MSP1_Digests_s_2_sequence_7_ID0000166",
+      "map_map_HEP2_MSP1_Digests_s_2_sequence_8_ID0000167",
+      "map_map_HEP2_MSP1_Digests_s_2_sequence_9_ID0000168",
+      "sol2sanger_sol2sanger_HEP2_MSP1_Digests_s_2_sequence_25_ID0000204"
+    ],
+    "preserved_edge_count": 39,
+    "boundary_dependencies": [
+      {
+        "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_2_sequence_1_ID0000019",
+        "child": "map_map_HEP2_MSP1_Digests_s_2_sequence_1_ID0000132",
+        "data_size": 1079177.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_2_sequence_10_ID0000020",
+        "child": "map_map_HEP2_MSP1_Digests_s_2_sequence_10_ID0000133",
+        "data_size": 1009850.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_2_sequence_11_ID0000021",
+        "child": "map_map_HEP2_MSP1_Digests_s_2_sequence_11_ID0000134",
+        "data_size": 1004276.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_2_sequence_12_ID0000022",
+        "child": "map_map_HEP2_MSP1_Digests_s_2_sequence_12_ID0000135",
+        "data_size": 1012439.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_2_sequence_13_ID0000023",
+        "child": "map_map_HEP2_MSP1_Digests_s_2_sequence_13_ID0000136",
+        "data_size": 1024589.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_2_sequence_14_ID0000024",
+        "child": "map_map_HEP2_MSP1_Digests_s_2_sequence_14_ID0000137",
+        "data_size": 1026259.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_2_sequence_15_ID0000025",
+        "child": "map_map_HEP2_MSP1_Digests_s_2_sequence_15_ID0000138",
+        "data_size": 1027345.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_2_sequence_16_ID0000026",
+        "child": "map_map_HEP2_MSP1_Digests_s_2_sequence_16_ID0000139",
+        "data_size": 1029972.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_2_sequence_17_ID0000027",
+        "child": "map_map_HEP2_MSP1_Digests_s_2_sequence_17_ID0000140",
+        "data_size": 1035632.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_2_sequence_18_ID0000028",
+        "child": "map_map_HEP2_MSP1_Digests_s_2_sequence_18_ID0000141",
+        "data_size": 1041763.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_2_sequence_19_ID0000029",
+        "child": "map_map_HEP2_MSP1_Digests_s_2_sequence_19_ID0000142",
+        "data_size": 1051569.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_2_sequence_2_ID0000030",
+        "child": "map_map_HEP2_MSP1_Digests_s_2_sequence_2_ID0000143",
+        "data_size": 1077603.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_2_sequence_20_ID0000031",
+        "child": "map_map_HEP2_MSP1_Digests_s_2_sequence_20_ID0000144",
+        "data_size": 1064508.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_2_sequence_21_ID0000032",
+        "child": "map_map_HEP2_MSP1_Digests_s_2_sequence_21_ID0000145",
+        "data_size": 1071125.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_2_sequence_22_ID0000033",
+        "child": "map_map_HEP2_MSP1_Digests_s_2_sequence_22_ID0000146",
+        "data_size": 1081863.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_2_sequence_23_ID0000034",
+        "child": "map_map_HEP2_MSP1_Digests_s_2_sequence_23_ID0000147",
+        "data_size": 1090165.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_2_sequence_24_ID0000035",
+        "child": "map_map_HEP2_MSP1_Digests_s_2_sequence_24_ID0000148",
+        "data_size": 1103191.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_2_sequence_26_ID0000037",
+        "child": "map_map_HEP2_MSP1_Digests_s_2_sequence_26_ID0000150",
+        "data_size": 1127659.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_2_sequence_27_ID0000038",
+        "child": "map_map_HEP2_MSP1_Digests_s_2_sequence_27_ID0000151",
+        "data_size": 1120596.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_2_sequence_28_ID0000039",
+        "child": "map_map_HEP2_MSP1_Digests_s_2_sequence_28_ID0000152",
+        "data_size": 1128560.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_2_sequence_29_ID0000040",
+        "child": "map_map_HEP2_MSP1_Digests_s_2_sequence_29_ID0000153",
+        "data_size": 1126449.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_2_sequence_3_ID0000041",
+        "child": "map_map_HEP2_MSP1_Digests_s_2_sequence_3_ID0000154",
+        "data_size": 1069515.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_2_sequence_30_ID0000042",
+        "child": "map_map_HEP2_MSP1_Digests_s_2_sequence_30_ID0000155",
+        "data_size": 1115577.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_2_sequence_32_ID0000044",
+        "child": "map_map_HEP2_MSP1_Digests_s_2_sequence_32_ID0000157",
+        "data_size": 1091299.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_2_sequence_33_ID0000045",
+        "child": "map_map_HEP2_MSP1_Digests_s_2_sequence_33_ID0000158",
+        "data_size": 1086153.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_2_sequence_34_ID0000046",
+        "child": "map_map_HEP2_MSP1_Digests_s_2_sequence_34_ID0000159",
+        "data_size": 1076359.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_2_sequence_36_ID0000048",
+        "child": "map_map_HEP2_MSP1_Digests_s_2_sequence_36_ID0000161",
+        "data_size": 1064942.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_2_sequence_4_ID0000050",
+        "child": "map_map_HEP2_MSP1_Digests_s_2_sequence_4_ID0000163",
+        "data_size": 1061396.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_2_sequence_5_ID0000051",
+        "child": "map_map_HEP2_MSP1_Digests_s_2_sequence_5_ID0000164",
+        "data_size": 1054167.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_2_sequence_6_ID0000052",
+        "child": "map_map_HEP2_MSP1_Digests_s_2_sequence_6_ID0000165",
+        "data_size": 1043627.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_2_sequence_7_ID0000053",
+        "child": "map_map_HEP2_MSP1_Digests_s_2_sequence_7_ID0000166",
+        "data_size": 1026042.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_2_sequence_8_ID0000054",
+        "child": "map_map_HEP2_MSP1_Digests_s_2_sequence_8_ID0000167",
+        "data_size": 1016830.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_2_sequence_9_ID0000055",
+        "child": "map_map_HEP2_MSP1_Digests_s_2_sequence_9_ID0000168",
+        "data_size": 1008594.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_1_ID0000075",
+        "data_size": 6386176.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_10_ID0000076",
+        "data_size": 6484864.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_11_ID0000077",
+        "data_size": 6484914.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_12_ID0000078",
+        "data_size": 6548274.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_13_ID0000079",
+        "data_size": 6585794.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_14_ID0000080",
+        "data_size": 6585958.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_15_ID0000081",
+        "data_size": 6586354.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_16_ID0000082",
+        "data_size": 6586586.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_17_ID0000083",
+        "data_size": 6586802.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_18_ID0000084",
+        "data_size": 6586794.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_19_ID0000085",
+        "data_size": 6586672.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_2_ID0000086",
+        "data_size": 6472100.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_20_ID0000087",
+        "data_size": 6587274.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_21_ID0000088",
+        "data_size": 6587454.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_22_ID0000089",
+        "data_size": 6587500.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_23_ID0000090",
+        "data_size": 6587470.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_24_ID0000091",
+        "data_size": 6587612.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_26_ID0000093",
+        "data_size": 6591384.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_27_ID0000094",
+        "data_size": 6594654.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_28_ID0000095",
+        "data_size": 6595300.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_29_ID0000096",
+        "data_size": 6595388.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_3_ID0000097",
+        "data_size": 6485674.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_30_ID0000098",
+        "data_size": 6595678.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_31_ID0000099",
+        "data_size": 6595302.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_32_ID0000100",
+        "data_size": 6595016.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_33_ID0000101",
+        "data_size": 6594944.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_34_ID0000102",
+        "data_size": 6595348.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_35_ID0000103",
+        "data_size": 6594626.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_36_ID0000104",
+        "data_size": 6594692.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_37_ID0000105",
+        "data_size": 2479020.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_4_ID0000106",
+        "data_size": 6485944.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_5_ID0000107",
+        "data_size": 6485910.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_6_ID0000108",
+        "data_size": 6485600.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_7_ID0000109",
+        "data_size": 6485416.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_8_ID0000110",
+        "data_size": 6485626.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_9_ID0000111",
+        "data_size": 6484668.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "mapMerge_mapMerge_HEP2_MSP1_Digests_ID0000112",
+        "child": "chr21_chr21_ID0000001",
+        "data_size": 25685406.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_1_sequence_ID0000113",
+        "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_ID0000112",
+        "data_size": 8979769.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "map_map_HEP2_MSP1_Digests_s_2_sequence_31_ID0000156",
+        "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+        "data_size": 528403.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "map_map_HEP2_MSP1_Digests_s_2_sequence_35_ID0000160",
+        "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+        "data_size": 499393.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "map_map_HEP2_MSP1_Digests_s_2_sequence_37_ID0000162",
+        "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+        "data_size": 191992.0,
+        "direction": "external_input"
+      }
+    ],
+    "external_input_assumption": "Boundary parent tasks are not included in the extracted workflow. Any file an included child task would have received from an excluded parent is assumed already available at simulation start (time 0); no producer task and no transfer delay are simulated for that input. Boundary dependencies are recorded for documentation and are not converted into Dependency objects.",
+    "root_count": 34,
+    "leaf_count": 1,
+    "dag_depth": 7,
+    "total_reference_runtime_seconds": 1800.012,
+    "weighted_critical_path_seconds": 74.10499999999999,
+    "total_dependency_payload_bytes": 52276382.0,
+    "resource_profile": {
+      "name": "default-synthetic-v1",
+      "cpu_min": 0.5,
+      "cpu_max": 4.0,
+      "memory_min": 0.5,
+      "memory_max": 4.0
+    },
+    "resource_assignment_seed": 7,
+    "connected_components": 1,
+    "size_limitation": null
+  },
+  "task_count": 40,
+  "dependency_count": 39,
+  "dependencies": [
+    {
+      "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_2_sequence_25_ID0000036",
+      "child": "map_map_HEP2_MSP1_Digests_s_2_sequence_25_ID0000149",
+      "data_size": 1104926.0
+    },
+    {
+      "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_2_sequence_ID0000057",
+      "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_25_ID0000092",
+      "data_size": 6587564.0
+    },
+    {
+      "parent": "filterContams_filterContams_HEP2_MSP1_Digests_s_2_sequence_25_ID0000092",
+      "child": "sol2sanger_sol2sanger_HEP2_MSP1_Digests_s_2_sequence_25_ID0000204",
+      "data_size": 6570706.0
+    },
+    {
+      "parent": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_ID0000112",
+      "data_size": 16137507.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_2_sequence_1_ID0000132",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+      "data_size": 519190.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_2_sequence_10_ID0000133",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+      "data_size": 452532.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_2_sequence_11_ID0000134",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+      "data_size": 456903.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_2_sequence_12_ID0000135",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+      "data_size": 453122.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_2_sequence_13_ID0000136",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+      "data_size": 455205.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_2_sequence_14_ID0000137",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+      "data_size": 457365.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_2_sequence_15_ID0000138",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+      "data_size": 451755.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_2_sequence_16_ID0000139",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+      "data_size": 461370.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_2_sequence_17_ID0000140",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+      "data_size": 467262.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_2_sequence_18_ID0000141",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+      "data_size": 467942.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_2_sequence_19_ID0000142",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+      "data_size": 482635.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_2_sequence_2_ID0000143",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+      "data_size": 508404.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_2_sequence_20_ID0000144",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+      "data_size": 496386.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_2_sequence_21_ID0000145",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+      "data_size": 492675.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_2_sequence_22_ID0000146",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+      "data_size": 506028.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_2_sequence_23_ID0000147",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+      "data_size": 511439.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_2_sequence_24_ID0000148",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+      "data_size": 525715.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_2_sequence_25_ID0000149",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+      "data_size": 536319.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_2_sequence_26_ID0000150",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+      "data_size": 558399.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_2_sequence_27_ID0000151",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+      "data_size": 545525.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_2_sequence_28_ID0000152",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+      "data_size": 553530.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_2_sequence_29_ID0000153",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+      "data_size": 554486.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_2_sequence_3_ID0000154",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+      "data_size": 501818.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_2_sequence_30_ID0000155",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+      "data_size": 535867.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_2_sequence_32_ID0000157",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+      "data_size": 516863.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_2_sequence_33_ID0000158",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+      "data_size": 509153.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_2_sequence_34_ID0000159",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+      "data_size": 505101.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_2_sequence_36_ID0000161",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+      "data_size": 493773.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_2_sequence_4_ID0000163",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+      "data_size": 507608.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_2_sequence_5_ID0000164",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+      "data_size": 495759.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_2_sequence_6_ID0000165",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+      "data_size": 482587.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_2_sequence_7_ID0000166",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+      "data_size": 464621.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_2_sequence_8_ID0000167",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+      "data_size": 464699.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_2_sequence_9_ID0000168",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_2_sequence_ID0000114",
+      "data_size": 452770.0
+    },
+    {
+      "parent": "sol2sanger_sol2sanger_HEP2_MSP1_Digests_s_2_sequence_25_ID0000204",
+      "child": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_2_sequence_25_ID0000036",
+      "data_size": 5030873.0
+    }
+  ]
+}

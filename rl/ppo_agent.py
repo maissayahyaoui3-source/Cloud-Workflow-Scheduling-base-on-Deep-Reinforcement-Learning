@@ -65,6 +65,16 @@ class PPOAgent:
         with torch.no_grad():
             return self.network.act(candidate_features, global_features, deterministic)
 
+    def value_of(self, candidate_features, global_features) -> float:
+        """Critic-only value estimate of an observation, used to bootstrap
+        GAE after external truncation (Task 2, case 3). If
+        ``candidate_features`` has zero rows (no observed-feasible action
+        remains), the Critic's documented zero-embedding fallback applies
+        and the correct bootstrap is exactly 0.0, not an approximation."""
+        with torch.no_grad():
+            _, value = self.network.forward(candidate_features, global_features)
+            return float(value.item())
+
     def update(self, buffer: RolloutBuffer, bootstrap_value: float = 0.0) -> dict:
         cfg = self.config
         advantages, returns = buffer.compute_returns_and_advantages(

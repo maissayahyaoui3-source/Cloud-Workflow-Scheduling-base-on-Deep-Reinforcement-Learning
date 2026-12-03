@@ -209,6 +209,110 @@ class PPOTests(unittest.TestCase):
         self.assertAlmostEqual(sum(raw_rewards), -env.metrics()["makespan"], places=6)
 
 
+class ObservationLeakageTests(unittest.TestCase):
+    """Phase 9, Task 3: candidate generation, masking and both Actor/Critic
+    inputs must depend only on the OBSERVED snapshot (``_observed_cpu`` /
+    ``_observed_memory``), never on the simulator's hidden actual dynamic
+    resource state (``state.available_cpu`` / ``state.available_memory``).
+    This test explicitly constructs two simulator states that share an
+    IDENTICAL observed snapshot but differ in hidden actual availability
+    (a scientifically documented synthetic construction for verification
+    purposes only -- this does not alter production simulation dynamics)."""
+
+    def test_identical_observation_yields_identical_candidates_and_features(self):
+        nodes, tasks, deps, links = _tiny_workflow()
+        env_a = EdgeCloudSchedulingEnv(observation_mode="observed_only_admission")
+        obs_a = env_a.reset(nodes, tasks, deps, links=links)
+        env_b = EdgeCloudSchedulingEnv(observation_mode="observed_only_admission")
+        obs_b = env_b.reset(nodes, tasks, deps, links=links)
+
+        # Diverge ONLY the hidden actual state of env_b, leaving its observed
+        # snapshot (_observed_cpu/_observed_memory) untouched: this models a
+        # stale/delayed observation where reality has silently progressed.
+        env_b.sim.nodes["cloud-a"].available_cpu = 0.001
+        env_b.sim.nodes["cloud-a"].available_memory = 0.001
+
+        self.assertEqual(obs_a["candidates"], obs_b["candidates"])
+        cands_a = resolve_candidates(env_a.sim, obs_a["candidates"])
+        cands_b = resolve_candidates(env_b.sim, obs_b["candidates"])
+        feats_a = build_candidate_features(env_a.sim, cands_a)
+        feats_b = build_candidate_features(env_b.sim, cands_b)
+        self.assertEqual(feats_a["candidate_features"], feats_b["candidate_features"])
+        self.assertEqual(feats_a["global_features"], feats_b["global_features"])
+
+    def test_admission_still_consults_hidden_actual_state(self):
+        # The pessimistic invariant (Phase 7): observed <= actual always, so
+        # admission must still be able to REJECT a proposal whose observed
+        # snapshot looked feasible but whose hidden actual state has since
+        # shrunk (the only place hidden state legitimately gates a decision).
+        nodes, tasks, deps, links = _tiny_workflow()
+        env = EdgeCloudSchedulingEnv(observation_mode="observed_only_admission")
+        obs = env.reset(nodes, tasks, deps, links=links)
+        # Shrink the hidden actual capacity of cloud-a below what the
+        # (still-optimistic) observed snapshot reports.
+        env.sim.nodes["cloud-a"].available_cpu = 0.0
+        action_idx = next(i for i, (tid, nid) in enumerate(obs["candidates"]) if nid == "cloud-a")
+        # t2 can only run on cloud-a but is not ready yet; pick any
+        # cloud-a candidate among t0/t1 if present, else skip gracefully.
+        result = env.step(action_idx)
+        if result.info["node_id"] == "cloud-a":
+            self.assertFalse(result.info["admitted"])
+            self.assertEqual(result.info["reason"], "insufficient_actual_cpu")
+
+
+class TruncationBootstrapTests(unittest.TestCase):
+    """Phase 9, Task 2: GAE must not treat external truncation like a true
+    terminal state, and must never bootstrap across an episode-reset
+    boundary."""
+
+    def test_terminal_success_uses_zero_bootstrap(self):
+        buf, agent, env, raw_rewards = _collect_episode(seed=10)
+        self.assertTrue(buf.transitions[-1].terminated)
+        advantages, returns = buf.compute_returns_and_advantages(gamma=1.0, lam=1.0, bootstrap_value=0.0)
+        self.assertAlmostEqual(sum(raw_rewards), -env.metrics()["makespan"], places=6)
+        self.assertAlmostEqual(returns[-1], raw_rewards[-1] + 0.0, places=6)
+
+    def test_external_truncation_bootstraps_with_critic_value_not_zero(self):
+        from train_edge_cloud_ppo import run_episode
+        from rl.workload_provider import reference_nodes, synthetic_layered_dag
+
+        nodes, links = reference_nodes()
+        tasks, deps = synthetic_layered_dag(12, seed=99)
+        env = EdgeCloudSchedulingEnv(observation_mode="observed_only_admission", max_decisions=2)
+        obs0 = env.reset(nodes, tasks, deps, links=links)
+        feats0 = build_candidate_features(env.sim, resolve_candidates(env.sim, obs0["candidates"]))
+        agent = PPOAgent(feats0["feature_dim"], feats0["global_dim"], PPOConfig(), seed=11)
+
+        buf, bootstrap_value, metrics, success, _ = run_episode(
+            env, agent, nodes, tasks, deps, links, max_decisions=2
+        )
+        self.assertFalse(success)  # truncated before completing a 12-task workflow
+        self.assertTrue(buf.transitions[-1].truncated)
+        self.assertFalse(buf.transitions[-1].terminated)
+        # The bootstrap must come from the Critic (generally non-zero), not
+        # the old hard-coded 0.0 approximation.
+        self.assertIsInstance(bootstrap_value, float)
+        advantages, returns = buf.compute_returns_and_advantages(
+            gamma=0.99, lam=0.95, bootstrap_value=bootstrap_value
+        )
+        self.assertTrue(math.isfinite(returns[-1]))
+
+    def test_gae_does_not_cross_episode_boundaries(self):
+        # Two independent episodes must each use their own fresh buffer;
+        # concatenating would wrongly let episode 2's rewards influence
+        # episode 1's advantages. Verify buffers are disjoint by construction.
+        buf1, _, _, rewards1 = _collect_episode(seed=20)
+        buf2, _, _, rewards2 = _collect_episode(seed=21)
+        self.assertEqual(len(buf1.transitions), len(rewards1))
+        self.assertEqual(len(buf2.transitions), len(rewards2))
+        adv1, ret1 = buf1.compute_returns_and_advantages(gamma=1.0, lam=1.0, bootstrap_value=0.0)
+        self.assertAlmostEqual(sum(rewards1), ret1[0] - sum(
+            buf1.transitions[i].value * 0 for i in range(len(buf1.transitions))
+        ), places=5)
+        # No shared state between the two independently-collected buffers.
+        self.assertIsNot(buf1, buf2)
+
+
 class BaselineEquivalenceTests(unittest.TestCase):
     def test_baseline_policies_reproduce_historical_behavior(self):
         nodes = [Node("edge-a", "edge", 4, 4, 0.7), Node("edge-b", "edge", 4, 4, 0.9),

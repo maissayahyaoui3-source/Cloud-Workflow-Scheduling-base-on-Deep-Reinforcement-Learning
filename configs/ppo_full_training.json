@@ -1,0 +1,56 @@
+{
+  "description": "Phase 9, Tasks 6-7 -- proposed full PPO training protocol and hyperparameters. NOT YET LAUNCHED (Task 8 gate). Hyperparameters are unchanged from configs/ppo_smoke.json except where noted, since the smoke run already showed finite, stable losses with no divergence (Task 7: avoid excessive tuning without evidence of a problem).",
+  "training_seeds": [1234, 2345, 3456],
+  "hyperparameters": {
+    "learning_rate": 3e-4,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip_eps": 0.2,
+    "value_coef": 0.5,
+    "entropy_coef": 0.01,
+    "max_grad_norm": 0.5,
+    "update_epochs": 4,
+    "normalize_advantages": true,
+    "hidden_dim": 64,
+    "comment_hidden_dim": "Unchanged from Phase 8 ActorCritic (HIDDEN_DIM=64); feature_dim/global_dim are derived automatically from rl/features.py, not hardcoded.",
+    "comment_gamma": "gamma=0.99 slightly discounts long-horizon credit assignment; for a pure makespan-minimization objective gamma=1.0 would be the exact analogue of Task 6's 'sum(raw_rewards) == -makespan' property for ALL partial returns, not just gamma=1 full-episode sums. gamma=0.99 is kept (not 1.0) because PPO's value function is easier to fit with a finite discount and episodes here are short (tens to low hundreds of steps) so the discount bias on episode-level ordering is small; this is a documented design choice, not claimed to be exact makespan optimization at the per-step level.",
+    "reward_scale": 1.0,
+    "comment_reward_scale": "No reward normalization applied (Task 6: avoid introducing evaluation leakage via statistics fit on any particular workload set); raw -(elapsed time) reward is used directly, consistent with the validated sum(raw_rewards) == -makespan property."
+  },
+  "rollout": {
+    "rollout_unit": "one full episode per PPO update (ragged, Task 7: candidate ordering preserved exactly per transition)",
+    "comment": "Not a fixed-length rollout buffer across multiple parallel episodes; this is a deliberate simplicity choice carried over from Phase 8, acceptable at this scale (measured wall-clock below) and documented as a scalability limitation for later phases."
+  },
+  "curriculum": {
+    "stage_1": {"workflow_size": "~10 tasks", "episodes": 200, "generator": "synthetic_layered_dag (narrow+wide mix)"},
+    "stage_2": {"workflow_size": "20-30 tasks", "episodes": 300, "generator": "synthetic_layered_dag (narrow+wide mix)"},
+    "stage_3": {"workflow_size": "10-50 tasks mixed", "episodes": 500, "generator": "synthetic_layered_dag (narrow+wide mix)"},
+    "total_episodes_per_seed": 1000,
+    "machine_readable_stages": [
+      {"name": "stage1", "episodes": 200, "size_min": 10, "size_max": 10},
+      {"name": "stage2", "episodes": 300, "size_min": 20, "size_max": 30},
+      {"name": "stage3", "episodes": 500, "size_min": 10, "size_max": 50}
+    ],
+    "comment_machine_readable_stages": "Added in the dataset-preparation pass (Task 1) so train_full_ppo.py::build_curriculum reads the actual curriculum from this file instead of a hardcoded Python literal duplicating it; values are identical to stage_1/2/3 above, just in a form the runner can consume directly.",
+    "reserved_validation_seed_range": [90000, 90009],
+    "comment_reserved_validation_seed_range": "Training episode seeds are drawn from a disjoint range and explicitly re-rolled if they ever collide with this reserved validation range (configs/ppo_dataset_manifest.json), even though such a collision is only possible, not guaranteed, under the training RNG's draw range of [0, 1000000).",
+    "resource_configuration_diversity": [
+      "configs/edge_cloud_pegasus_c_constrained.json (reference, used throughout Phase 4-7)",
+      "A generous-capacity variant and a tightly-constrained variant are recommended for stage 3 (to be derived from the same JSON schema, not yet created in this phase -- flagged as follow-up before launch)"
+    ],
+    "observation_delay_diversity": [0.0, 5.0, 20.0],
+    "comment": "Mirrors the Phase 7 experimental grid (sizes/delays) for consistency; resource-configuration diversity beyond the single reference config is a recommendation, not yet implemented as of this report."
+  },
+  "evaluation": {
+    "frequency_episodes": 25,
+    "fixed_validation_workloads": "configs/ppo_dataset_manifest.json -> validation (synthetic seed_range 90000-90009 + montage_dev sizes 10/20/30/40/50 seed=1)",
+    "policies_compared": ["fcfs", "sjf", "independent_fcfs_min_finish", "independent_sjf_min_finish", "joint_min_finish", "random_feasible(seed=0)"],
+    "checkpoint_selection_criterion": "lowest mean validation makespan across the fixed validation collection, deterministic policy evaluation only; ties broken by earliest episode"
+  },
+  "checkpointing": {
+    "last_checkpoint_frequency_episodes": 25,
+    "best_checkpoint_metric": "validation makespan",
+    "paths": "results/ppo_training/seed_<seed>/checkpoints/"
+  },
+  "estimated_budget": "See PHASE9_PRETRAINING_GATE_REPORT.md for measured per-episode wall-clock on 10/30/50-task workloads and the resulting full-campaign estimate."
+}

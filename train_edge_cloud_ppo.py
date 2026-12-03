@@ -59,9 +59,23 @@ def _source_hashes():
 
 
 def run_episode(env, agent, nodes, tasks, deps, links, max_decisions, deterministic=False):
+    """Returns (buffer, bootstrap_value, metrics, success, total_raw_reward).
+
+    ``bootstrap_value`` (Phase 9, Task 2) is the correct GAE bootstrap for
+    this episode's LAST transition:
+      - 0.0 if the episode ended by true termination (success or explicit
+        terminal failure -- ``result.terminated`` was True on the last step);
+      - the Critic's own value estimate of the final (post-truncation)
+        observation if the episode ended by external truncation while
+        candidates remained (``result.truncated`` True, ``terminated``
+        False) -- or 0.0 if that final observation itself has zero
+        candidates (nothing left to bootstrap from, an exact value, not an
+        approximation).
+    """
     obs = env.reset(nodes, tasks, deps, links=links)
     buf = RolloutBuffer()
     raw_rewards = []
+    result = None
     while not obs["done"]:
         cands = resolve_candidates(env.sim, obs["candidates"])
         feats = build_candidate_features(env.sim, cands)
@@ -73,9 +87,20 @@ def run_episode(env, agent, nodes, tasks, deps, links, max_decisions, determinis
                             result.reward, result.terminated, result.truncated))
         raw_rewards.append(result.raw_reward)
         obs = result.observation
+
+    bootstrap_value = 0.0
+    if result is not None and result.truncated and not result.terminated:
+        if obs["candidates"]:
+            final_cands = resolve_candidates(env.sim, obs["candidates"])
+            final_feats = build_candidate_features(env.sim, final_cands)
+            cf = torch.tensor(final_feats["candidate_features"], dtype=torch.float32)
+            gf = torch.tensor(final_feats["global_features"], dtype=torch.float32)
+            bootstrap_value = agent.value_of(cf, gf)
+        # else: no candidates left at truncation -> exact bootstrap is 0.0.
+
     metrics = env.metrics()
     success = metrics["completed_tasks"] == metrics["task_count"]
-    return buf, metrics, success, sum(raw_rewards)
+    return buf, bootstrap_value, metrics, success, sum(raw_rewards)
 
 
 def main():
@@ -111,10 +136,10 @@ def main():
             feats0 = build_candidate_features(env.sim, resolve_candidates(env.sim, obs0["candidates"]))
             agent = PPOAgent(feats0["feature_dim"], feats0["global_dim"], ppo_config, seed=config["seed"])
 
-        buf, metrics, success, episode_reward = run_episode(
+        buf, bootstrap_value, metrics, success, episode_reward = run_episode(
             env, agent, nodes, tasks, deps, links, config["max_decisions_per_episode"]
         )
-        stats = agent.update(buf)
+        stats = agent.update(buf, bootstrap_value=bootstrap_value)
         log.append({
             "episode": episode_index, "workload": name, "task_count": len(tasks),
             "makespan": metrics["makespan"], "completed": success,
