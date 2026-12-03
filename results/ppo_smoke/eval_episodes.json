@@ -1,0 +1,32 @@
+[
+  {
+    "workload": "synthetic-10-815965",
+    "task_count": 10,
+    "makespan": 16.223000000000003,
+    "success": true
+  },
+  {
+    "workload": "synthetic-10-462141",
+    "task_count": 10,
+    "makespan": 24.9965,
+    "success": true
+  },
+  {
+    "workload": "synthetic-20-122526",
+    "task_count": 20,
+    "makespan": 52.23957632533334,
+    "success": true
+  },
+  {
+    "workload": "synthetic-30-7855",
+    "task_count": 30,
+    "makespan": 77.73816672977779,
+    "success": true
+  },
+  {
+    "workload": "synthetic-30-95046",
+    "task_count": 30,
+    "makespan": 50.747,
+    "success": true
+  }
+]

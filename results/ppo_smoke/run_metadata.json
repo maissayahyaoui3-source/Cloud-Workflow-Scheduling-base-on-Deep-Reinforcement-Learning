@@ -1,0 +1,40 @@
+{
+  "command": "train_edge_cloud_ppo.py",
+  "python_version": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "torch_version": "2.11.0+cpu",
+  "git_commit": "06b9e8ffed6524081b137b779b24838a2f253da0",
+  "git_dirty": true,
+  "config": {
+    "seed": 1234,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip_eps": 0.2,
+    "value_coef": 0.5,
+    "entropy_coef": 0.01,
+    "learning_rate": 0.0003,
+    "max_grad_norm": 0.5,
+    "update_epochs": 4,
+    "normalize_advantages": true,
+    "num_episodes": 30,
+    "max_decisions_per_episode": 500,
+    "observation_mode": "observed_only_admission",
+    "observation_delay": 0.0,
+    "reference_cluster_config": "configs/edge_cloud_pegasus_c_constrained.json",
+    "training_workloads": "rl.workload_provider.training_curriculum",
+    "checkpoint_path": "results/ppo_smoke/checkpoint.pt",
+    "results_dir": "results/ppo_smoke",
+    "note": "Smoke-scale configuration only (Task 11). Not a scientific training campaign. Episode count and sizes chosen to stay within the requested 20-50 episode / bounded-transition budget."
+  },
+  "source_hashes": {
+    "Envs/edge_cloud_rl_env.py": "bc4eadd3dcf8c89b00463a1710d98ed4c4f549ec8b539397c05818bd4ef7b627",
+    "rl/features.py": "a9ba0d594033eae2cc1f7190bbc11e412a89f4a39738d6f460d015143c299a89",
+    "rl/actor_critic.py": "02f9b20ba671eed6f0a79bcbbfcc527ab36d9f10a6df748ccda52d9ed918873c",
+    "rl/ppo_agent.py": "64731d2e3c568392f9ba17401de7cf6e42749ba9f5af4bf6e319d5080ecc1054",
+    "rl/rollout_buffer.py": "d35fe88ca526cee97b1f608ddf64d88d42642d2d40d79e4ba96c91986054ded9",
+    "rl/workload_provider.py": "39da42f80fe33ed4cb8f8ec7e1e4707e0e4ded36fd680b4c4f0f957028cdf51e"
+  },
+  "wall_clock_seconds": 7.516478538513184,
+  "num_episodes": 30,
+  "checkpoint_path": "results/ppo_smoke/checkpoint.pt"
+}
