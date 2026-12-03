@@ -158,6 +158,7 @@ class EdgeCloudSimulator:
         self._observation_wait_time = 0.0
         self.communication_time = 0.0
         self.transferred_bytes = 0.0
+        self._candidate_pairs_evaluated = 0
 
     @staticmethod
     def _validate_unique(values, label):
@@ -260,9 +261,15 @@ class EdgeCloudSimulator:
     def run(self, policy="fcfs"):
         if self._has_run:
             raise RuntimeError("simulator instances are single-use; create a new instance")
-        if policy not in {"fcfs", "sjf", "min_finish", "stale_min_finish"}:
+        valid_policies = {
+            "fcfs", "sjf", "min_finish", "stale_min_finish",
+            # Phase 6: explicit independent (sequential) task->node strategies and a
+            # documented alias for the pre-existing joint strategy (see docstring below).
+            "independent_fcfs_min_finish", "independent_sjf_min_finish", "joint_min_finish",
+        }
+        if policy not in valid_policies:
             raise ValueError(
-                "policy must be 'fcfs', 'sjf', 'min_finish', or 'stale_min_finish'"
+                "policy must be one of: " + ", ".join(sorted(valid_policies))
             )
         self._has_run = True
         for task in self.tasks.values():
@@ -307,26 +314,37 @@ class EdgeCloudSimulator:
             if not feasible:
                 self._advance()
                 continue
-            if policy in {"min_finish", "stale_min_finish"}:
-                def estimated_finish(pair):
-                    task, node_id = pair
-                    transfer_ready = max(
-                        (
-                            self._finish_times[dep.parent]
-                            + self._transfer_delay(
-                                self.placements[dep.parent], node_id, dep.data_size
-                            )
-                            for dep in self.parents[task.task_id]
-                        ),
-                        default=self.time,
-                    )
-                    return (
-                        max(self.time, transfer_ready)
-                        + task.duration / self.nodes[node_id].spec.speed,
-                        self._task_order[task.task_id],
-                        node_id,
-                    )
+            self._candidate_pairs_evaluated += len(feasible)
 
+            def estimated_finish(pair):
+                # Estimated finish time of (task, node) under the existing resource and
+                # communication model. Shared, unmodified, by min_finish, stale_min_finish,
+                # joint_min_finish (joint task-node selection) and by the node-selection
+                # step of the independent_* strategies (sequential task selection, then
+                # finish-time-minimizing node selection restricted to that one task).
+                task, node_id = pair
+                transfer_ready = max(
+                    (
+                        self._finish_times[dep.parent]
+                        + self._transfer_delay(
+                            self.placements[dep.parent], node_id, dep.data_size
+                        )
+                        for dep in self.parents[task.task_id]
+                    ),
+                    default=self.time,
+                )
+                return (
+                    max(self.time, transfer_ready)
+                    + task.duration / self.nodes[node_id].spec.speed,
+                    self._task_order[task.task_id],
+                    node_id,
+                )
+
+            if policy in {"min_finish", "stale_min_finish", "joint_min_finish"}:
+                # Joint task-node selection: evaluate every feasible (task, node) pair and
+                # pick the global minimum estimated finish time. This is the pre-existing
+                # min_finish/stale_min_finish mechanism; joint_min_finish is a documented
+                # alias so Phase 6 experiments can refer to it explicitly.
                 feasible.sort(key=estimated_finish)
             elif policy == "sjf":
                 feasible.sort(key=lambda pair: (
@@ -334,6 +352,24 @@ class EdgeCloudSimulator:
                     self._task_order[pair[0].task_id],
                     pair[1],
                 ))
+            elif policy in {"independent_fcfs_min_finish", "independent_sjf_min_finish"}:
+                # Independent (sequential) strategy: first pick ONE ready task using a
+                # task-only priority rule (ignores node-dependent finish time), restricted
+                # to tasks that currently have at least one feasible node (this is exactly
+                # how existing fcfs/sjf already avoid head-of-line blocking: a ready task
+                # with zero feasible nodes simply does not appear in `feasible`). Only
+                # then is the destination node chosen, among the feasible nodes of that
+                # single task, by minimizing the estimated finish time.
+                if policy == "independent_fcfs_min_finish":
+                    task_priority = lambda t: self._task_order[t.task_id]
+                else:
+                    task_priority = lambda t: (t.duration, self._task_order[t.task_id])
+                chosen_task_id = min(
+                    {task.task_id for task, _ in feasible},
+                    key=lambda tid: task_priority(self.tasks[tid]),
+                )
+                feasible = [pair for pair in feasible if pair[0].task_id == chosen_task_id]
+                feasible.sort(key=estimated_finish)
             else:
                 feasible.sort(key=lambda pair: (
                     self._task_order[pair[0].task_id], pair[1]
@@ -391,6 +427,7 @@ class EdgeCloudSimulator:
             "stale_observation_decisions": self._stale_decisions,
             "observation_delay": self.observation_delay,
             "observation_wait_time": self._observation_wait_time,
+            "candidate_pairs_evaluated": self._candidate_pairs_evaluated,
             "node_utilization": {
                 node_id: {
                     "cpu": self._cpu_busy_time[node_id] / (state.spec.cpu_capacity * makespan)

@@ -19,6 +19,216 @@ from Envs.edge_cloud_simulator import (
 )
 
 
+class CoSchedulingPolicyTests(unittest.TestCase):
+    """Phase 6: independent (sequential) task->node selection vs. joint selection."""
+
+    def test_joint_min_finish_is_an_alias_of_min_finish(self):
+        # Same workflow, same resources: joint_min_finish must reproduce the
+        # pre-existing min_finish behavior exactly (it is a documented alias,
+        # not a new algorithm).
+        nodes = [
+            Node("edge-1", "edge", 4, 8, speed=1),
+            Node("cloud-1", "cloud", 8, 16, speed=2),
+        ]
+        tasks = [Task("a", 8, 2, 4), Task("b", 6, 2, 4), Task("c", 4, 2, 4)]
+        deps = [Dependency("a", "c"), Dependency("b", "c")]
+        metrics_min_finish = EdgeCloudSimulator(nodes, tasks, deps).run("min_finish")
+        metrics_joint = EdgeCloudSimulator(nodes, tasks, deps).run("joint_min_finish")
+        self.assertEqual(metrics_min_finish["makespan"], metrics_joint["makespan"])
+        self.assertEqual(
+            metrics_min_finish["placements"], metrics_joint["placements"]
+        )
+        self.assertEqual(
+            metrics_min_finish["task_start_times"], metrics_joint["task_start_times"]
+        )
+
+    def test_independent_fcfs_selects_task_by_order_then_minimizes_node_finish(self):
+        # Two ready tasks, only one feasible node fits both simultaneously.
+        # independent_fcfs_min_finish must pick the *first created* task
+        # (task_order) regardless of which task/node pair has the smallest
+        # possible finish time overall (that joint behavior is reserved for
+        # joint_min_finish).
+        nodes = [
+            Node("edge-1", "edge", 2, 8, speed=1.0),
+            Node("cloud-1", "cloud", 2, 8, speed=4.0),
+        ]
+        # task_order: "slow_first" is created before "fast_second".
+        tasks = [Task("slow_first", 10, 2, 2), Task("fast_second", 1, 2, 2)]
+        sim = EdgeCloudSimulator(nodes, tasks, [])
+        metrics = sim.run("independent_fcfs_min_finish")
+        # FCFS task priority must pick slow_first first, and node selection
+        # for that single task must prefer the faster node (cloud-1) because
+        # it minimizes slow_first's own finish time.
+        self.assertEqual(metrics["placements"]["slow_first"], "cloud-1")
+        self.assertEqual(metrics["task_start_times"]["slow_first"], 0)
+
+    def test_independent_sjf_selects_shortest_task_first(self):
+        # Single node with capacity for only one task at a time forces
+        # serialization, so SJF's choice of which task runs first is
+        # observable in the start times.
+        nodes = [Node("edge-1", "edge", 2, 2, speed=1.0)]
+        tasks = [Task("long", 10, 2, 2), Task("short", 1, 2, 2)]
+        sim = EdgeCloudSimulator(nodes, tasks, [])
+        metrics = sim.run("independent_sjf_min_finish")
+        self.assertEqual(metrics["task_start_times"]["short"], 0)
+        self.assertEqual(metrics["task_start_times"]["long"], 1)
+
+    def test_independent_and_joint_can_diverge_on_node_choice(self):
+        # Construct a case where FCFS task-first selection and joint
+        # global-minimum selection pick different (task, node) pairs.
+        nodes = [
+            Node("edge-1", "edge", 2, 8, speed=1.0),
+            Node("cloud-1", "cloud", 2, 8, speed=10.0),
+        ]
+        # task_order: "first" before "second". "second" finishes much sooner
+        # on cloud-1 than "first" would on any node, so a joint minimizer
+        # should schedule "second" immediately on cloud-1, while independent
+        # FCFS must schedule "first" immediately instead (on whichever node
+        # minimizes "first"'s own finish time, i.e. cloud-1).
+        tasks = [Task("first", 20, 2, 2), Task("second", 1, 2, 2)]
+        joint = EdgeCloudSimulator(nodes, tasks, []).run("joint_min_finish")
+        independent = EdgeCloudSimulator(nodes, tasks, []).run(
+            "independent_fcfs_min_finish"
+        )
+        # Joint picks the globally fastest finishing pair first: "second" on
+        # cloud-1 (finish 0.1), independent picks "first" (task_order 0) on
+        # whichever node is best for it (cloud-1 as well, since it is faster).
+        self.assertEqual(joint["placements"]["second"], "cloud-1")
+        self.assertEqual(independent["placements"]["first"], "cloud-1")
+        # Both must still complete every task.
+        self.assertEqual(joint["completed_tasks"], 2)
+        self.assertEqual(independent["completed_tasks"], 2)
+
+    def test_independent_task_without_feasible_node_is_skipped_not_blocked(self):
+        # "big" never fits anywhere until "small" release its resources is
+        # irrelevant here; this test uses a task with impossible per-node fit
+        # at the time it becomes ready, ensuring no artificial head-of-line
+        # blocking occurs: the simulator advances in time and keeps making
+        # progress on tasks that ARE currently feasible.
+        nodes = [Node("edge-1", "edge", 4, 8, speed=1.0)]
+        tasks = [Task("first", 4, 2, 2), Task("second", 2, 2, 2)]
+        deps = [Dependency("first", "second")]
+        sim = EdgeCloudSimulator(nodes, tasks, deps)
+        metrics = sim.run("independent_fcfs_min_finish")
+        self.assertEqual(metrics["completed_tasks"], 2)
+        self.assertEqual(metrics["makespan"], 6)
+
+    def test_independent_respects_cpu_and_memory_feasibility(self):
+        nodes = [
+            Node("edge-1", "edge", 2, 2, speed=1.0),
+            Node("cloud-1", "cloud", 8, 8, speed=1.0),
+        ]
+        tasks = [Task("heavy", 1, 4, 4)]
+        metrics = EdgeCloudSimulator(nodes, tasks, []).run("independent_sjf_min_finish")
+        self.assertEqual(metrics["placements"]["heavy"], "cloud-1")
+
+    def test_joint_evaluates_candidate_pairs_and_counter_is_consistent(self):
+        nodes = [
+            Node("edge-1", "edge", 4, 8, speed=1.0),
+            Node("cloud-1", "cloud", 4, 8, speed=2.0),
+        ]
+        tasks = [Task("a", 2, 1, 1), Task("b", 2, 1, 1)]
+        metrics = EdgeCloudSimulator(nodes, tasks, []).run("joint_min_finish")
+        # Two ready tasks x two feasible nodes evaluated on the first
+        # decision, then fewer as tasks complete: the counter must be a
+        # strictly positive, deterministic integer, consistent across runs.
+        self.assertGreaterEqual(metrics["candidate_pairs_evaluated"], 4)
+        repeat = EdgeCloudSimulator(nodes, tasks, []).run("joint_min_finish")
+        self.assertEqual(
+            metrics["candidate_pairs_evaluated"], repeat["candidate_pairs_evaluated"]
+        )
+
+    def test_deterministic_tie_breaking_for_equal_estimated_finish_times(self):
+        # Two tasks with identical duration/resources and two symmetric nodes
+        # of identical speed: every (task, node) pair has an equal estimated
+        # finish time. Joint selection must still be fully deterministic
+        # (task_order, then node_id) and reproducible across runs.
+        nodes = [
+            Node("node-a", "edge", 4, 8, speed=1.0),
+            Node("node-b", "edge", 4, 8, speed=1.0),
+        ]
+        tasks = [Task("t1", 2, 1, 1), Task("t2", 2, 1, 1)]
+        runs = [
+            EdgeCloudSimulator(nodes, tasks, []).run("joint_min_finish")
+            for _ in range(3)
+        ]
+        for metrics in runs[1:]:
+            self.assertEqual(metrics["placements"], runs[0]["placements"])
+            self.assertEqual(metrics["task_start_times"], runs[0]["task_start_times"])
+        # Deterministic tie break picks task_order first, so "t1" is placed
+        # before "t2" on the lowest sorted node id.
+        self.assertEqual(runs[0]["placements"]["t1"], "node-a")
+
+    def test_validated_counterexample_greedy_joint_can_be_worse_than_independent(self):
+        # See validate_coscheduling_examples.py for the full derivation. Greedy
+        # joint min_finish "steals" the fast node for a short unrelated task,
+        # delaying a critical dependency chain, and ends up with a strictly
+        # worse makespan than independent_fcfs_min_finish on this workflow.
+        nodes = [Node("fast", "cloud", 1, 8, speed=10.0), Node("slow", "edge", 1, 8, speed=1.0)]
+        tasks = [Task("A_head", 1, 1, 1), Task("A_tail", 5, 1, 1), Task("B", 0.5, 1, 1)]
+        deps = [Dependency("A_head", "A_tail")]
+        joint = EdgeCloudSimulator(nodes, tasks, deps).run("joint_min_finish")
+        independent = EdgeCloudSimulator(nodes, tasks, deps).run("independent_fcfs_min_finish")
+        self.assertEqual(joint["makespan"], 1.5)
+        self.assertEqual(independent["makespan"], 0.6)
+        self.assertGreater(joint["makespan"], independent["makespan"])
+
+    def test_unknown_policy_name_is_still_rejected(self):
+        nodes = [Node("edge-1", "edge", 4, 8)]
+        tasks = [Task("a", 1, 1, 1)]
+        with self.assertRaises(ValueError):
+            EdgeCloudSimulator(nodes, tasks, []).run("not_a_real_policy")
+
+    def test_communication_dependency_handled_identically_across_strategies(self):
+        nodes = [
+            Node("edge-1", "edge", 4, 8, speed=1.0),
+            Node("cloud-1", "cloud", 4, 8, speed=1.0),
+        ]
+        tasks = [Task("a", 2, 1, 1), Task("b", 2, 1, 1)]
+        deps = [Dependency("a", "b", data_size=10)]
+        links = {("edge-1", "cloud-1"): Link(latency=1, bandwidth=10)}
+        for policy in (
+            "fcfs", "sjf", "min_finish", "stale_min_finish",
+            "independent_fcfs_min_finish", "independent_sjf_min_finish",
+            "joint_min_finish",
+        ):
+            metrics = EdgeCloudSimulator(nodes, tasks, deps, links).run(policy)
+            self.assertEqual(metrics["completed_tasks"], 2)
+            # "b" cannot start before "a" finishes plus the transfer delay,
+            # whichever node it lands on, for every strategy.
+            self.assertGreaterEqual(
+                metrics["task_start_times"]["b"], metrics["task_finish_times"]["a"]
+            )
+
+    def test_resource_reservation_and_release_backward_compatible_for_new_policies(self):
+        nodes = [Node("edge-1", "edge", 4, 8, speed=1.0)]
+        tasks = [Task("a", 2, 2, 4), Task("b", 2, 2, 4)]
+        sim = EdgeCloudSimulator(nodes, tasks, [])
+        sim.run("independent_fcfs_min_finish")
+        # After completion both tasks' resources must be fully released.
+        self.assertEqual(sim.nodes["edge-1"].available_cpu, 4)
+        self.assertEqual(sim.nodes["edge-1"].available_memory, 8)
+
+    def test_simulation_terminates_for_all_new_policies_on_a_small_dag(self):
+        nodes = [
+            Node("edge-1", "edge", 4, 8, speed=1.0),
+            Node("cloud-1", "cloud", 4, 8, speed=2.0),
+        ]
+        tasks = [Task("a", 2, 1, 1), Task("b", 2, 1, 1), Task("c", 2, 1, 1)]
+        deps = [Dependency("a", "c"), Dependency("b", "c")]
+        for policy in (
+            "independent_fcfs_min_finish", "independent_sjf_min_finish", "joint_min_finish"
+        ):
+            metrics = EdgeCloudSimulator(nodes, tasks, deps).run(policy)
+            self.assertEqual(metrics["completed_tasks"], 3)
+            self.assertTrue(math_isfinite(metrics["makespan"]))
+
+
+def math_isfinite(value):
+    import math
+    return math.isfinite(value)
+
+
 class EdgeCloudSimulatorTests(unittest.TestCase):
     def setUp(self):
         self.nodes = [
