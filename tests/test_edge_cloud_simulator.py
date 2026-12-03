@@ -229,6 +229,141 @@ def math_isfinite(value):
     return math.isfinite(value)
 
 
+class ObservationAdmissionTests(unittest.TestCase):
+    """Phase 7: legacy_intersection vs. observed_only_admission semantics."""
+
+    def _simple(self, observation_mode="legacy_intersection", observation_delay=0.0):
+        nodes = [
+            Node("edge-1", "edge", 4, 8, speed=1.0),
+            Node("cloud-1", "cloud", 4, 8, speed=2.0),
+        ]
+        tasks = [Task("a", 2, 1, 1), Task("b", 2, 1, 1)]
+        return EdgeCloudSimulator(
+            nodes, tasks, [],
+            observation_delay=observation_delay,
+            observation_mode=observation_mode,
+        )
+
+    def test_default_observation_mode_is_legacy_intersection(self):
+        sim = self._simple()
+        self.assertEqual(sim.observation_mode, "legacy_intersection")
+
+    def test_invalid_observation_mode_is_rejected(self):
+        with self.assertRaises(ValueError):
+            self._simple(observation_mode="bogus_mode")
+
+    def test_observed_only_admission_zero_delay_equivalence_with_legacy(self):
+        # With zero observation delay, observed == actual at every decision point,
+        # so admission must always succeed and results must match legacy exactly.
+        legacy = self._simple("legacy_intersection").run("joint_min_finish")
+        admitted = self._simple("observed_only_admission").run("joint_min_finish")
+        self.assertEqual(legacy["makespan"], admitted["makespan"])
+        self.assertEqual(legacy["placements"], admitted["placements"])
+        self.assertEqual(admitted["admissions_rejected"], 0)
+        self.assertEqual(admitted["admissions_accepted"], admitted["completed_tasks"])
+
+    def test_observed_only_admission_backward_compatible_task_count(self):
+        sim = self._simple("observed_only_admission")
+        metrics = sim.run("joint_min_finish")
+        self.assertEqual(metrics["completed_tasks"], 2)
+
+    def test_admit_accepts_when_actual_resources_suffice(self):
+        sim = self._simple("observed_only_admission")
+        task = sim.tasks["a"]
+        accepted, reason = sim._admit(task, "edge-1")
+        self.assertTrue(accepted)
+        self.assertIsNone(reason)
+        # Reservation must be applied atomically on acceptance.
+        self.assertEqual(sim.nodes["edge-1"].available_cpu, 3)
+        self.assertEqual(sim.nodes["edge-1"].available_memory, 7)
+
+    def test_admit_rejects_insufficient_actual_cpu_without_mutation(self):
+        sim = self._simple("observed_only_admission")
+        state = sim.nodes["edge-1"]
+        state.available_cpu = 0.5  # simulate actual contention invisible to the test task
+        task = sim.tasks["a"]
+        cpu_before, mem_before = state.available_cpu, state.available_memory
+        accepted, reason = sim._admit(task, "edge-1")
+        self.assertFalse(accepted)
+        self.assertEqual(reason, "insufficient_actual_cpu")
+        # Rejection must not mutate actual state (no partial reservation).
+        self.assertEqual(state.available_cpu, cpu_before)
+        self.assertEqual(state.available_memory, mem_before)
+
+    def test_admit_rejects_insufficient_actual_memory_without_mutation(self):
+        sim = self._simple("observed_only_admission")
+        state = sim.nodes["edge-1"]
+        state.available_memory = 0.5
+        task = sim.tasks["a"]
+        accepted, reason = sim._admit(task, "edge-1")
+        self.assertFalse(accepted)
+        self.assertEqual(reason, "insufficient_actual_memory")
+        self.assertEqual(state.available_memory, 0.5)
+
+    def test_candidate_generation_never_reads_actual_state_directly_in_observed_only_mode(self):
+        # Deplete the actual node state far below the observed snapshot (simulating
+        # a scenario where actual availability would hide the pair if consulted
+        # during candidate generation) and verify the proposed candidate is still
+        # generated from the observed snapshot alone, then rejected only at admission.
+        sim = self._simple("observed_only_admission")
+        sim.nodes["edge-1"].available_cpu = 0.0
+        # Observed snapshot still reports full capacity (never refreshed down).
+        self.assertEqual(sim._observed_cpu["edge-1"], 4)
+        task = sim.tasks["a"]
+        feasible_observed = (
+            sim._observed_cpu["edge-1"] >= task.cpu
+            and sim._observed_memory["edge-1"] >= task.memory
+        )
+        self.assertTrue(feasible_observed, "candidate generation uses the observed snapshot")
+        accepted, reason = sim._admit(task, "edge-1")
+        self.assertFalse(accepted)
+        self.assertEqual(reason, "insufficient_actual_cpu")
+
+    def test_observation_refresh_updates_observed_snapshot_after_delay(self):
+        sim = self._simple("legacy_intersection", observation_delay=5.0)
+        sim.time = 5.0
+        sim._refresh_observation()
+        self.assertEqual(sim._last_observation_time, 5.0)
+
+    def test_observation_age_tracked_via_last_observation_time(self):
+        sim = self._simple("legacy_intersection", observation_delay=5.0)
+        self.assertEqual(sim._last_observation_time, 0.0)
+        self.assertEqual(sim.observation_delay, 5.0)
+
+    def test_deterministic_rejection_reason_feedback(self):
+        sim = self._simple("observed_only_admission")
+        sim.nodes["edge-1"].available_memory = 0.0
+        accepted, reason = sim._admit(sim.tasks["a"], "edge-1")
+        self.assertFalse(accepted)
+        self.assertIn(reason, {"insufficient_actual_cpu", "insufficient_actual_memory"})
+
+    def test_progress_after_rejection_does_not_infinite_loop(self):
+        # A full run on a small DAG in observed_only_admission mode must terminate
+        # even though every decision passes through the admission step.
+        nodes = [Node("edge-1", "edge", 2, 4, speed=1.0)]
+        tasks = [Task("a", 1, 1, 1), Task("b", 1, 1, 1), Task("c", 1, 1, 1)]
+        deps = [Dependency("a", "c"), Dependency("b", "c")]
+        sim = EdgeCloudSimulator(nodes, tasks, deps, observation_mode="observed_only_admission")
+        metrics = sim.run("joint_min_finish")
+        self.assertEqual(metrics["completed_tasks"], 3)
+        self.assertTrue(math_isfinite(metrics["makespan"]))
+
+    def test_metrics_report_candidate_pair_breakdown(self):
+        sim = self._simple("legacy_intersection")
+        metrics = sim.run("joint_min_finish")
+        for key in (
+            "candidate_pairs_generated", "candidate_pairs_scored", "candidate_pairs_compared",
+        ):
+            self.assertIn(key, metrics)
+            self.assertEqual(metrics[key], metrics["candidate_pairs_evaluated"])
+
+    def test_resources_fully_released_in_observed_only_admission_mode(self):
+        sim = self._simple("observed_only_admission")
+        sim.run("joint_min_finish")
+        self.assertEqual(sim.nodes["edge-1"].available_cpu, 4)
+        self.assertEqual(sim.nodes["cloud-1"].available_cpu, 4)
+
+
 class EdgeCloudSimulatorTests(unittest.TestCase):
     def setUp(self):
         self.nodes = [

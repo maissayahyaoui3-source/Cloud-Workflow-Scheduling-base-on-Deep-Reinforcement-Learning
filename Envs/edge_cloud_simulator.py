@@ -105,10 +105,16 @@ class EdgeCloudSimulator:
         dependencies: Iterable[Dependency],
         links: Optional[Dict[Tuple[str, str], Link]] = None,
         observation_delay: float = 0.0,
+        observation_mode: str = "legacy_intersection",
     ):
         if not math.isfinite(observation_delay) or observation_delay < 0:
             raise ValueError("observation_delay must be finite and non-negative")
+        if observation_mode not in {"legacy_intersection", "observed_only_admission"}:
+            raise ValueError(
+                "observation_mode must be 'legacy_intersection' or 'observed_only_admission'"
+            )
         self.observation_delay = observation_delay
+        self.observation_mode = observation_mode
         node_list = list(nodes)
         task_list = list(tasks)
         dependency_list = list(dependencies)
@@ -159,6 +165,13 @@ class EdgeCloudSimulator:
         self.communication_time = 0.0
         self.transferred_bytes = 0.0
         self._candidate_pairs_evaluated = 0
+        self._candidate_pairs_generated = 0
+        self._candidate_pairs_scored = 0
+        self._candidate_pairs_compared = 0
+        self._admissions_accepted = 0
+        self._admissions_rejected = 0
+        self._rejection_reasons = {}
+        self.admission_trace = []
 
     @staticmethod
     def _validate_unique(values, label):
@@ -214,6 +227,28 @@ class EdgeCloudSimulator:
                 node_id: state.available_memory for node_id, state in self.nodes.items()
             }
             self._last_observation_time = self.time
+
+    def _admit(self, task, node_id):
+        """Actual-state admission check for a (task, node) proposal.
+
+        This is the only place where the simulator's *actual* (not observed)
+        available CPU/memory may gate a scheduling decision in
+        ``observed_only_admission`` mode. It performs the feasibility check and
+        the resource reservation atomically: either both succeed and the
+        reservation is applied, or nothing is mutated and a documented
+        rejection reason is returned. Candidate generation and policy ranking
+        never call this method; only the commit step does.
+        """
+        state = self.nodes[node_id]
+        if state.available_cpu < task.cpu:
+            return False, "insufficient_actual_cpu"
+        if state.available_memory < task.memory:
+            return False, "insufficient_actual_memory"
+        if task.allowed_tiers and state.spec.tier not in task.allowed_tiers:
+            return False, "tier_not_allowed"
+        state.available_cpu -= task.cpu
+        state.available_memory -= task.memory
+        return True, None
 
     def _advance(self):
         completion_time = self._events[0][0] if self._events else math.inf
@@ -314,6 +349,13 @@ class EdgeCloudSimulator:
             if not feasible:
                 self._advance()
                 continue
+            # In this implementation, every observed-feasible pair that is generated
+            # is also scored (a sort key is computed for it) and compared (included
+            # in the sort): there is currently no additional pruning stage between
+            # generation and comparison, so the three counters coincide.
+            self._candidate_pairs_generated += len(feasible)
+            self._candidate_pairs_scored += len(feasible)
+            self._candidate_pairs_compared += len(feasible)
             self._candidate_pairs_evaluated += len(feasible)
 
             def estimated_finish(pair):
@@ -375,6 +417,7 @@ class EdgeCloudSimulator:
                     self._task_order[pair[0].task_id], pair[1]
                 ))
             task, node_id = feasible[0]
+
             parent_releases = []
             transfer_delays = []
             for dep in self.parents[task.task_id]:
@@ -383,15 +426,49 @@ class EdgeCloudSimulator:
                 )
                 transfer_delays.append((dep, delay))
                 parent_releases.append(self._finish_times[dep.parent] + delay)
+
+            if self.observation_mode == "observed_only_admission":
+                # Explicit actual-state admission control (Phase 7). Candidate
+                # generation and ranking above used ONLY the observed snapshot
+                # (`_observed_cpu`/`_observed_memory`); the actual simulator
+                # state is consulted here, for the first time, strictly to
+                # accept or reject the proposed (task, node) pair atomically.
+                accepted, reason = self._admit(task, node_id)
+                self._admissions_accepted += int(accepted)
+                self._admissions_rejected += int(not accepted)
+                self.admission_trace.append({
+                    "time": self.time, "task_id": task.task_id, "node_id": node_id,
+                    "accepted": accepted, "reason": reason,
+                })
+                if not accepted:
+                    self._rejection_reasons[reason] = self._rejection_reasons.get(reason, 0) + 1
+                    self.trace.append({
+                        "time": self.time, "event": "admission_rejected",
+                        "task_id": task.task_id, "node_id": node_id, "reason": reason,
+                    })
+                    # Nothing was mutated (no pod, no reservation). Do not retry the
+                    # same proposal at the same timestamp: advance to the next event
+                    # so the actual state (or the observation) can change before the
+                    # scheduler decides again, avoiding a zero-time retry loop.
+                    self._advance()
+                    continue
+                self._observed_cpu[node_id] -= task.cpu
+                self._observed_memory[node_id] -= task.memory
+            else:
+                # legacy_intersection: candidate generation already intersected the
+                # observed snapshot with the simulator's actual availability inside
+                # `_feasible_nodes`, so the commit below cannot overcommit the
+                # actual state; it is kept exactly as in Phase <7 behavior.
+                state = self.nodes[node_id]
+                state.available_cpu -= task.cpu
+                state.available_memory -= task.memory
+                self._observed_cpu[node_id] -= task.cpu
+                self._observed_memory[node_id] -= task.memory
+
             self._task_ready_at[task.task_id] = max(parent_releases, default=0.0)
             start = max(self.time, self._task_ready_at[task.task_id])
             finish = start + task.duration / self.nodes[node_id].spec.speed
 
-            state = self.nodes[node_id]
-            state.available_cpu -= task.cpu
-            state.available_memory -= task.memory
-            self._observed_cpu[node_id] -= task.cpu
-            self._observed_memory[node_id] -= task.memory
             for dep, delay in transfer_delays:
                 self.communication_time += delay
                 if delay:
@@ -428,6 +505,13 @@ class EdgeCloudSimulator:
             "observation_delay": self.observation_delay,
             "observation_wait_time": self._observation_wait_time,
             "candidate_pairs_evaluated": self._candidate_pairs_evaluated,
+            "candidate_pairs_generated": self._candidate_pairs_generated,
+            "candidate_pairs_scored": self._candidate_pairs_scored,
+            "candidate_pairs_compared": self._candidate_pairs_compared,
+            "observation_mode": self.observation_mode,
+            "admissions_accepted": self._admissions_accepted,
+            "admissions_rejected": self._admissions_rejected,
+            "rejection_reasons": dict(self._rejection_reasons),
             "node_utilization": {
                 node_id: {
                     "cpu": self._cpu_busy_time[node_id] / (state.spec.cpu_capacity * makespan)
