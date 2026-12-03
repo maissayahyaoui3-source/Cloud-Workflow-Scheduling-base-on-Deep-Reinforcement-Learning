@@ -1,0 +1,27 @@
+{
+  "seed": 2345,
+  "command": "train_full_ppo.py",
+  "python_version": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "torch_version": "2.11.0+cpu",
+  "git_commit": "972e97781a44e3b01d70cb46ff65eb0f10552cb1",
+  "git_dirty": true,
+  "config_path": "configs\\ppo_full_training.json",
+  "manifest_path": "configs\\ppo_dataset_manifest.json",
+  "source_hashes": {
+    "Envs/edge_cloud_rl_env.py": "bc4eadd3dcf8c89b00463a1710d98ed4c4f549ec8b539397c05818bd4ef7b627",
+    "rl/features.py": "a9ba0d594033eae2cc1f7190bbc11e412a89f4a39738d6f460d015143c299a89",
+    "rl/actor_critic.py": "02f9b20ba671eed6f0a79bcbbfcc527ab36d9f10a6df748ccda52d9ed918873c",
+    "rl/ppo_agent.py": "b11dade8c2148898c3935a3f1b0919235a03cdde49bc0b5088619e657672ada8",
+    "rl/rollout_buffer.py": "c47f085481b3ef6642517fe813b7502ab062b12cc33f32ac7006b0079e51fd6e",
+    "rl/workload_provider.py": "e49b0c7f9c28b4f9015fa9fd089ba1c18f96073a51d3558b4f00fc226f657977",
+    "rl/baselines.py": "0284459bdec66cd33c22aa4165fe01d9194f997f2f291841c74e75015d160719",
+    "train_full_ppo.py": "cad4fff63e59a7c23e9885f96c3f5f0f73743afbe4b82c1892d4526a76524bc0"
+  },
+  "num_episodes": 1000,
+  "wall_clock_seconds": 264.27321195602417,
+  "best_episode": 349,
+  "best_validation_mean_makespan": 62.47400563461772,
+  "last_checkpoint": "results\\ppo_training\\seed_2345\\checkpoints\\last.pt",
+  "best_checkpoint": "results\\ppo_training\\seed_2345\\checkpoints\\best.pt"
+}

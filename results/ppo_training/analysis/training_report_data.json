@@ -1,0 +1,130 @@
+{
+  "seeds": [
+    1234,
+    2345,
+    3456
+  ],
+  "stage_boundaries": [
+    [
+      "stage1",
+      0,
+      200
+    ],
+    [
+      "stage2",
+      200,
+      500
+    ],
+    [
+      "stage3",
+      500,
+      1000
+    ]
+  ],
+  "best_baseline_name": "independent_fcfs_min_finish",
+  "best_baseline_makespan": 63.839028453035496,
+  "baseline_summaries": {
+    "fcfs": {
+      "n_workloads": 55,
+      "n_completed": 55,
+      "completion_rate": 1.0,
+      "mean_makespan_completed": 65.62747352779682
+    },
+    "sjf": {
+      "n_workloads": 55,
+      "n_completed": 55,
+      "completion_rate": 1.0,
+      "mean_makespan_completed": 71.39995726728311
+    },
+    "independent_fcfs_min_finish": {
+      "n_workloads": 55,
+      "n_completed": 55,
+      "completion_rate": 1.0,
+      "mean_makespan_completed": 63.839028453035496
+    },
+    "independent_sjf_min_finish": {
+      "n_workloads": 55,
+      "n_completed": 55,
+      "completion_rate": 1.0,
+      "mean_makespan_completed": 68.21036223165598
+    },
+    "joint_min_finish": {
+      "n_workloads": 55,
+      "n_completed": 55,
+      "completion_rate": 1.0,
+      "mean_makespan_completed": 68.21036223165598
+    },
+    "random_feasible_seed0": {
+      "n_workloads": 55,
+      "n_completed": 55,
+      "completion_rate": 1.0,
+      "mean_makespan_completed": 113.4574526501719
+    }
+  },
+  "per_seed": {
+    "1234": {
+      "wall_clock_seconds": 273.04031920433044,
+      "git_commit": "972e97781a44e3b01d70cb46ff65eb0f10552cb1",
+      "git_dirty": true,
+      "num_episodes": 1000,
+      "best_episode": 99,
+      "best_validation_mean_makespan": 61.00522460241039,
+      "first_validation_mean_makespan": 64.96296297039885,
+      "last_validation_mean_makespan": 147.03861155960544,
+      "last_validation_completion_rate": 1.0,
+      "source_hashes": {
+        "Envs/edge_cloud_rl_env.py": "bc4eadd3dcf8c89b00463a1710d98ed4c4f549ec8b539397c05818bd4ef7b627",
+        "rl/features.py": "a9ba0d594033eae2cc1f7190bbc11e412a89f4a39738d6f460d015143c299a89",
+        "rl/actor_critic.py": "02f9b20ba671eed6f0a79bcbbfcc527ab36d9f10a6df748ccda52d9ed918873c",
+        "rl/ppo_agent.py": "b11dade8c2148898c3935a3f1b0919235a03cdde49bc0b5088619e657672ada8",
+        "rl/rollout_buffer.py": "c47f085481b3ef6642517fe813b7502ab062b12cc33f32ac7006b0079e51fd6e",
+        "rl/workload_provider.py": "e49b0c7f9c28b4f9015fa9fd089ba1c18f96073a51d3558b4f00fc226f657977",
+        "rl/baselines.py": "0284459bdec66cd33c22aa4165fe01d9194f997f2f291841c74e75015d160719",
+        "train_full_ppo.py": "cad4fff63e59a7c23e9885f96c3f5f0f73743afbe4b82c1892d4526a76524bc0"
+      }
+    },
+    "2345": {
+      "wall_clock_seconds": 264.27321195602417,
+      "git_commit": "972e97781a44e3b01d70cb46ff65eb0f10552cb1",
+      "git_dirty": true,
+      "num_episodes": 1000,
+      "best_episode": 349,
+      "best_validation_mean_makespan": 62.47400563461772,
+      "first_validation_mean_makespan": 84.60617322942545,
+      "last_validation_mean_makespan": 143.02897270677425,
+      "last_validation_completion_rate": 1.0,
+      "source_hashes": {
+        "Envs/edge_cloud_rl_env.py": "bc4eadd3dcf8c89b00463a1710d98ed4c4f549ec8b539397c05818bd4ef7b627",
+        "rl/features.py": "a9ba0d594033eae2cc1f7190bbc11e412a89f4a39738d6f460d015143c299a89",
+        "rl/actor_critic.py": "02f9b20ba671eed6f0a79bcbbfcc527ab36d9f10a6df748ccda52d9ed918873c",
+        "rl/ppo_agent.py": "b11dade8c2148898c3935a3f1b0919235a03cdde49bc0b5088619e657672ada8",
+        "rl/rollout_buffer.py": "c47f085481b3ef6642517fe813b7502ab062b12cc33f32ac7006b0079e51fd6e",
+        "rl/workload_provider.py": "e49b0c7f9c28b4f9015fa9fd089ba1c18f96073a51d3558b4f00fc226f657977",
+        "rl/baselines.py": "0284459bdec66cd33c22aa4165fe01d9194f997f2f291841c74e75015d160719",
+        "train_full_ppo.py": "cad4fff63e59a7c23e9885f96c3f5f0f73743afbe4b82c1892d4526a76524bc0"
+      }
+    },
+    "3456": {
+      "wall_clock_seconds": 250.75786089897156,
+      "git_commit": "972e97781a44e3b01d70cb46ff65eb0f10552cb1",
+      "git_dirty": true,
+      "num_episodes": 1000,
+      "best_episode": 74,
+      "best_validation_mean_makespan": 61.950710691486286,
+      "first_validation_mean_makespan": 130.13678833275128,
+      "last_validation_mean_makespan": 82.42036603966707,
+      "last_validation_completion_rate": 1.0,
+      "source_hashes": {
+        "Envs/edge_cloud_rl_env.py": "bc4eadd3dcf8c89b00463a1710d98ed4c4f549ec8b539397c05818bd4ef7b627",
+        "rl/features.py": "a9ba0d594033eae2cc1f7190bbc11e412a89f4a39738d6f460d015143c299a89",
+        "rl/actor_critic.py": "02f9b20ba671eed6f0a79bcbbfcc527ab36d9f10a6df748ccda52d9ed918873c",
+        "rl/ppo_agent.py": "b11dade8c2148898c3935a3f1b0919235a03cdde49bc0b5088619e657672ada8",
+        "rl/rollout_buffer.py": "c47f085481b3ef6642517fe813b7502ab062b12cc33f32ac7006b0079e51fd6e",
+        "rl/workload_provider.py": "e49b0c7f9c28b4f9015fa9fd089ba1c18f96073a51d3558b4f00fc226f657977",
+        "rl/baselines.py": "0284459bdec66cd33c22aa4165fe01d9194f997f2f291841c74e75015d160719",
+        "train_full_ppo.py": "cad4fff63e59a7c23e9885f96c3f5f0f73743afbe4b82c1892d4526a76524bc0"
+      }
+    }
+  },
+  "failed_or_truncated_count": 0
+}
