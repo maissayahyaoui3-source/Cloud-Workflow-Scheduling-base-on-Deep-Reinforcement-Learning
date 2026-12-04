@@ -1,0 +1,1320 @@
+{
+  "validation_manifest_sha256": "009aff8b2eb3a08dfefa9d3026fb7dcfc3c9c171be3004ddf920610eb359299c",
+  "strongest_heuristic": "independent_fcfs_min_finish",
+  "runs": [
+    {
+      "directory": "C:\\Users\\myahyaoui\\Desktop\\cloud\\Cloud-Workflow-Scheduling-base-on-Deep-Reinforcement-Learning\\results\\phase10_ablations\\campaign_20261204T130620149819Z_462faf24\\A_control\\seed_1234_20261204T130624314229Z_d4cbb2ce",
+      "experiment": "A_control",
+      "seed": 1234,
+      "best_checkpoint_episode": 100,
+      "best": {
+        "cases": 96,
+        "completed": 96,
+        "completion_rate": 1.0,
+        "truncation_rate": 0.0,
+        "mean_makespan_completed": 71.269806736734
+      },
+      "final": {
+        "cases": 96,
+        "completed": 96,
+        "completion_rate": 1.0,
+        "truncation_rate": 0.0,
+        "mean_makespan_completed": 106.14972699396719
+      },
+      "median_final_nine_mean_makespan": 83.32737345224933,
+      "final_nine_checkpoint_count": 9,
+      "full_prespecified_schedule": true,
+      "best_to_final_degradation_seconds": 34.879920257233195,
+      "best_to_final_degradation_percent": 48.94066906351709,
+      "paired_vs_strongest_heuristic": {
+        "total_cases": 96,
+        "paired_completed_cases": 96,
+        "mean_difference_seconds": 31.86478929327513,
+        "improvement_percent": -42.89535709333746
+      },
+      "subgroups_vs_strongest_heuristic": {
+        "size": {
+          "10": {
+            "total_cases": 12,
+            "paired_completed_cases": 12,
+            "mean_difference_seconds": 29.407328236178838,
+            "improvement_percent": -92.02101126485579
+          },
+          "20": {
+            "total_cases": 21,
+            "paired_completed_cases": 21,
+            "mean_difference_seconds": 23.21301176922086,
+            "improvement_percent": -42.51782706835502
+          },
+          "30": {
+            "total_cases": 21,
+            "paired_completed_cases": 21,
+            "mean_difference_seconds": 19.30377128321996,
+            "improvement_percent": -28.492522963631117
+          },
+          "40": {
+            "total_cases": 21,
+            "paired_completed_cases": 21,
+            "mean_difference_seconds": 41.26331460290914,
+            "improvement_percent": -44.38628089109367
+          },
+          "50": {
+            "total_cases": 21,
+            "paired_completed_cases": 21,
+            "mean_difference_seconds": 45.08332297894845,
+            "improvement_percent": -42.524752298609485
+          }
+        },
+        "topology": {
+          "narrow": {
+            "total_cases": 45,
+            "paired_completed_cases": 45,
+            "mean_difference_seconds": 57.559331188692205,
+            "improvement_percent": -69.41069041291698
+          },
+          "trace": {
+            "total_cases": 15,
+            "paired_completed_cases": 15,
+            "mean_difference_seconds": 5.975191175475136,
+            "improvement_percent": -9.290488815396222
+          },
+          "wide": {
+            "total_cases": 36,
+            "paired_completed_cases": 36,
+            "mean_difference_seconds": 10.533944473087125,
+            "improvement_percent": -15.57400086156006
+          }
+        },
+        "delay": {
+          "0": {
+            "total_cases": 32,
+            "paired_completed_cases": 32,
+            "mean_difference_seconds": 47.94120764676667,
+            "improvement_percent": -88.95301996448772
+          },
+          "20": {
+            "total_cases": 32,
+            "paired_completed_cases": 32,
+            "mean_difference_seconds": 16.78581197617738,
+            "improvement_percent": -16.508213953029294
+          },
+          "5": {
+            "total_cases": 32,
+            "paired_completed_cases": 32,
+            "mean_difference_seconds": 30.867348256881343,
+            "improvement_percent": -45.880120540276245
+          }
+        },
+        "source": {
+          "montage_dev": {
+            "total_cases": 15,
+            "paired_completed_cases": 15,
+            "mean_difference_seconds": 5.975191175475136,
+            "improvement_percent": -9.290488815396222
+          },
+          "synthetic": {
+            "total_cases": 81,
+            "paired_completed_cases": 81,
+            "mean_difference_seconds": 36.659159315089944,
+            "improvement_percent": -48.15261188529061
+          }
+        }
+      },
+      "training_completion_rate": 1.0,
+      "training_truncation_rate": 0.0,
+      "validation_all_checkpoints": {
+        "cases_across_checkpoints": 3840,
+        "completion_rate": 1.0,
+        "truncation_rate": 0.0
+      },
+      "episodes": 1000,
+      "environment_transitions": 24736,
+      "ppo_updates": 1000,
+      "wall_clock_seconds": 402.1879874999868,
+      "baseline_wall_clock_seconds": 1.6316159999696538,
+      "training_and_validation_wall_clock_seconds": 398.2822181000374,
+      "environment_transitions_per_total_second": 61.50357735386319
+    },
+    {
+      "directory": "C:\\Users\\myahyaoui\\Desktop\\cloud\\Cloud-Workflow-Scheduling-base-on-Deep-Reinforcement-Learning\\results\\phase10_ablations\\campaign_20261204T130620149819Z_462faf24\\A_control\\seed_2345_20261204T131313774935Z_e2ec8cf8",
+      "experiment": "A_control",
+      "seed": 2345,
+      "best_checkpoint_episode": 350,
+      "best": {
+        "cases": 96,
+        "completed": 96,
+        "completion_rate": 1.0,
+        "truncation_rate": 0.0,
+        "mean_makespan_completed": 77.36521711488095
+      },
+      "final": {
+        "cases": 96,
+        "completed": 96,
+        "completion_rate": 1.0,
+        "truncation_rate": 0.0,
+        "mean_makespan_completed": 105.60626274630145
+      },
+      "median_final_nine_mean_makespan": 105.78982042884735,
+      "final_nine_checkpoint_count": 9,
+      "full_prespecified_schedule": true,
+      "best_to_final_degradation_seconds": 28.241045631420505,
+      "best_to_final_degradation_percent": 36.503543432812826,
+      "paired_vs_strongest_heuristic": {
+        "total_cases": 96,
+        "paired_completed_cases": 96,
+        "mean_difference_seconds": 31.32132504560939,
+        "improvement_percent": -42.16376295798871
+      },
+      "subgroups_vs_strongest_heuristic": {
+        "size": {
+          "10": {
+            "total_cases": 12,
+            "paired_completed_cases": 12,
+            "mean_difference_seconds": 27.52215425659048,
+            "improvement_percent": -86.12195050630336
+          },
+          "20": {
+            "total_cases": 21,
+            "paired_completed_cases": 21,
+            "mean_difference_seconds": 22.29752938264792,
+            "improvement_percent": -40.84099503193462
+          },
+          "30": {
+            "total_cases": 21,
+            "paired_completed_cases": 21,
+            "mean_difference_seconds": 19.332589312318067,
+            "improvement_percent": -28.53505860828819
+          },
+          "40": {
+            "total_cases": 21,
+            "paired_completed_cases": 21,
+            "mean_difference_seconds": 41.406757555665,
+            "improvement_percent": -44.54058015798825
+          },
+          "50": {
+            "total_cases": 21,
+            "paired_completed_cases": 21,
+            "mean_difference_seconds": 44.419378668388816,
+            "improvement_percent": -41.89848818405424
+          }
+        },
+        "topology": {
+          "narrow": {
+            "total_cases": 45,
+            "paired_completed_cases": 45,
+            "mean_difference_seconds": 54.53148504525884,
+            "improvement_percent": -65.75941638072175
+          },
+          "trace": {
+            "total_cases": 15,
+            "paired_completed_cases": 15,
+            "mean_difference_seconds": 9.221657928152384,
+            "improvement_percent": -14.338237442937883
+          },
+          "wide": {
+            "total_cases": 36,
+            "paired_completed_cases": 36,
+            "mean_difference_seconds": 11.51681967832134,
+            "improvement_percent": -17.027141167381103
+          }
+        },
+        "delay": {
+          "0": {
+            "total_cases": 32,
+            "paired_completed_cases": 32,
+            "mean_difference_seconds": 43.8629961987623,
+            "improvement_percent": -81.3860594693196
+          },
+          "20": {
+            "total_cases": 32,
+            "paired_completed_cases": 32,
+            "mean_difference_seconds": 19.66399864388135,
+            "improvement_percent": -19.338802153030915
+          },
+          "5": {
+            "total_cases": 32,
+            "paired_completed_cases": 32,
+            "mean_difference_seconds": 30.436980294184526,
+            "improvement_percent": -45.24043701965503
+          }
+        },
+        "source": {
+          "montage_dev": {
+            "total_cases": 15,
+            "paired_completed_cases": 15,
+            "mean_difference_seconds": 9.221657928152384,
+            "improvement_percent": -14.338237442937883
+          },
+          "synthetic": {
+            "total_cases": 81,
+            "paired_completed_cases": 81,
+            "mean_difference_seconds": 35.41385599328662,
+            "improvement_percent": -46.51687858822136
+          }
+        }
+      },
+      "training_completion_rate": 1.0,
+      "training_truncation_rate": 0.0,
+      "validation_all_checkpoints": {
+        "cases_across_checkpoints": 3840,
+        "completion_rate": 1.0,
+        "truncation_rate": 0.0
+      },
+      "episodes": 1000,
+      "environment_transitions": 24351,
+      "ppo_updates": 1000,
+      "wall_clock_seconds": 1101.915801800089,
+      "baseline_wall_clock_seconds": 2.2510009999386966,
+      "training_and_validation_wall_clock_seconds": 1099.6172281000763,
+      "environment_transitions_per_total_second": 22.098784644180817
+    },
+    {
+      "directory": "C:\\Users\\myahyaoui\\Desktop\\cloud\\Cloud-Workflow-Scheduling-base-on-Deep-Reinforcement-Learning\\results\\phase10_ablations\\campaign_20261204T130620149819Z_462faf24\\A_control\\seed_3456_20261204T133146552421Z_da1dafcf",
+      "experiment": "A_control",
+      "seed": 3456,
+      "best_checkpoint_episode": 75,
+      "best": {
+        "cases": 96,
+        "completed": 96,
+        "completion_rate": 1.0,
+        "truncation_rate": 0.0,
+        "mean_makespan_completed": 71.50137725006786
+      },
+      "final": {
+        "cases": 96,
+        "completed": 96,
+        "completion_rate": 1.0,
+        "truncation_rate": 0.0,
+        "mean_makespan_completed": 86.36003457276124
+      },
+      "median_final_nine_mean_makespan": 83.95042759229061,
+      "final_nine_checkpoint_count": 9,
+      "full_prespecified_schedule": true,
+      "best_to_final_degradation_seconds": 14.858657322693375,
+      "best_to_final_degradation_percent": 20.780938625457416,
+      "paired_vs_strongest_heuristic": {
+        "total_cases": 96,
+        "paired_completed_cases": 96,
+        "mean_difference_seconds": 12.075096872069178,
+        "improvement_percent": -16.255108028389287
+      },
+      "subgroups_vs_strongest_heuristic": {
+        "size": {
+          "10": {
+            "total_cases": 12,
+            "paired_completed_cases": 12,
+            "mean_difference_seconds": 5.098784068137567,
+            "improvement_percent": -15.95504570843397
+          },
+          "20": {
+            "total_cases": 21,
+            "paired_completed_cases": 21,
+            "mean_difference_seconds": 4.96862307863764,
+            "improvement_percent": -9.100717258303602
+          },
+          "30": {
+            "total_cases": 21,
+            "paired_completed_cases": 21,
+            "mean_difference_seconds": 9.456838778160545,
+            "improvement_percent": -13.958370729574414
+          },
+          "40": {
+            "total_cases": 21,
+            "paired_completed_cases": 21,
+            "mean_difference_seconds": 13.820377780139074,
+            "improvement_percent": -14.866357103727053
+          },
+          "50": {
+            "total_cases": 21,
+            "paired_completed_cases": 21,
+            "mean_difference_seconds": 24.041012310728945,
+            "improvement_percent": -22.67663574841074
+          }
+        },
+        "topology": {
+          "narrow": {
+            "total_cases": 45,
+            "paired_completed_cases": 45,
+            "mean_difference_seconds": 16.996037729111247,
+            "improvement_percent": -20.495490282787653
+          },
+          "trace": {
+            "total_cases": 15,
+            "paired_completed_cases": 15,
+            "mean_difference_seconds": 1.167902422366142,
+            "improvement_percent": -1.815905813524702
+          },
+          "wide": {
+            "total_cases": 36,
+            "paired_completed_cases": 36,
+            "mean_difference_seconds": 10.468585154809523,
+            "improvement_percent": -15.477369814969018
+          }
+        },
+        "delay": {
+          "0": {
+            "total_cases": 32,
+            "paired_completed_cases": 32,
+            "mean_difference_seconds": 15.050024962206347,
+            "improvement_percent": -27.92472773721355
+          },
+          "20": {
+            "total_cases": 32,
+            "paired_completed_cases": 32,
+            "mean_difference_seconds": 12.127368061165871,
+            "improvement_percent": -11.926809791804418
+          },
+          "5": {
+            "total_cases": 32,
+            "paired_completed_cases": 32,
+            "mean_difference_seconds": 9.047897592835314,
+            "improvement_percent": -13.448470815850403
+          }
+        },
+        "source": {
+          "montage_dev": {
+            "total_cases": 15,
+            "paired_completed_cases": 15,
+            "mean_difference_seconds": 1.167902422366142,
+            "improvement_percent": -1.815905813524702
+          },
+          "synthetic": {
+            "total_cases": 81,
+            "paired_completed_cases": 81,
+            "mean_difference_seconds": 14.094947696088258,
+            "improvement_percent": -18.514023742869448
+          }
+        }
+      },
+      "training_completion_rate": 1.0,
+      "training_truncation_rate": 0.0,
+      "validation_all_checkpoints": {
+        "cases_across_checkpoints": 3840,
+        "completion_rate": 1.0,
+        "truncation_rate": 0.0
+      },
+      "episodes": 1000,
+      "environment_transitions": 24857,
+      "ppo_updates": 1000,
+      "wall_clock_seconds": 389.77596850006375,
+      "baseline_wall_clock_seconds": 1.92055350006558,
+      "training_and_validation_wall_clock_seconds": 387.8151046000421,
+      "environment_transitions_per_total_second": 63.77253091219228
+    },
+    {
+      "directory": "C:\\Users\\myahyaoui\\Desktop\\cloud\\Cloud-Workflow-Scheduling-base-on-Deep-Reinforcement-Learning\\results\\phase10_ablations\\campaign_20261204T130620149819Z_462faf24\\B_mixed\\seed_1234_20261204T133824208564Z_68bbc3ff",
+      "experiment": "B_mixed",
+      "seed": 1234,
+      "best_checkpoint_episode": 575,
+      "best": {
+        "cases": 96,
+        "completed": 96,
+        "completion_rate": 1.0,
+        "truncation_rate": 0.0,
+        "mean_makespan_completed": 70.74307471098837
+      },
+      "final": {
+        "cases": 96,
+        "completed": 96,
+        "completion_rate": 1.0,
+        "truncation_rate": 0.0,
+        "mean_makespan_completed": 72.46937569560079
+      },
+      "median_final_nine_mean_makespan": 72.49314922768545,
+      "final_nine_checkpoint_count": 9,
+      "full_prespecified_schedule": true,
+      "best_to_final_degradation_seconds": 1.726300984612422,
+      "best_to_final_degradation_percent": 2.4402402520176008,
+      "paired_vs_strongest_heuristic": {
+        "total_cases": 96,
+        "paired_completed_cases": 96,
+        "mean_difference_seconds": -1.81556200509127,
+        "improvement_percent": 2.444051326268199
+      },
+      "subgroups_vs_strongest_heuristic": {
+        "size": {
+          "10": {
+            "total_cases": 12,
+            "paired_completed_cases": 12,
+            "mean_difference_seconds": 4.166321334740743,
+            "improvement_percent": -13.037196014479013
+          },
+          "20": {
+            "total_cases": 21,
+            "paired_completed_cases": 21,
+            "mean_difference_seconds": -2.8357017801675006,
+            "improvement_percent": 5.19397823536429
+          },
+          "30": {
+            "total_cases": 21,
+            "paired_completed_cases": 21,
+            "mean_difference_seconds": -4.347569154777926,
+            "improvement_percent": 6.417047330340196
+          },
+          "40": {
+            "total_cases": 21,
+            "paired_completed_cases": 21,
+            "mean_difference_seconds": -3.4005329961251705,
+            "improvement_percent": 3.6578984068042564
+          },
+          "50": {
+            "total_cases": 21,
+            "paired_completed_cases": 21,
+            "mean_difference_seconds": -0.09666314062706116,
+            "improvement_percent": 0.09117730992213804
+          }
+        },
+        "topology": {
+          "narrow": {
+            "total_cases": 45,
+            "paired_completed_cases": 45,
+            "mean_difference_seconds": 0.4550106226282886,
+            "improvement_percent": -0.5486964634510084
+          },
+          "trace": {
+            "total_cases": 15,
+            "paired_completed_cases": 15,
+            "mean_difference_seconds": -11.021900239441266,
+            "improvement_percent": 17.137332997684286
+          },
+          "wide": {
+            "total_cases": 36,
+            "paired_completed_cases": 36,
+            "mean_difference_seconds": -0.8178035254282197,
+            "improvement_percent": 1.2090886602018835
+          }
+        },
+        "delay": {
+          "0": {
+            "total_cases": 32,
+            "paired_completed_cases": 32,
+            "mean_difference_seconds": -1.203801521460319,
+            "improvement_percent": 2.2336062445636458
+          },
+          "20": {
+            "total_cases": 32,
+            "paired_completed_cases": 32,
+            "mean_difference_seconds": -2.3229584374670633,
+            "improvement_percent": 2.2845421445280505
+          },
+          "5": {
+            "total_cases": 32,
+            "paired_completed_cases": 32,
+            "mean_difference_seconds": -1.9199260563464273,
+            "improvement_percent": 2.8537093034531704
+          }
+        },
+        "source": {
+          "montage_dev": {
+            "total_cases": 15,
+            "paired_completed_cases": 15,
+            "mean_difference_seconds": -11.021900239441266,
+            "improvement_percent": 17.137332997684286
+          },
+          "synthetic": {
+            "total_cases": 81,
+            "paired_completed_cases": 81,
+            "mean_difference_seconds": -0.11068455428571507,
+            "improvement_percent": 0.14538659597746262
+          }
+        }
+      },
+      "training_completion_rate": 1.0,
+      "training_truncation_rate": 0.0,
+      "validation_all_checkpoints": {
+        "cases_across_checkpoints": 3840,
+        "completion_rate": 1.0,
+        "truncation_rate": 0.0
+      },
+      "episodes": 1000,
+      "environment_transitions": 20626,
+      "ppo_updates": 1000,
+      "wall_clock_seconds": 1484.0022944000084,
+      "baseline_wall_clock_seconds": 2.134406599914655,
+      "training_and_validation_wall_clock_seconds": 1481.8212526999414,
+      "environment_transitions_per_total_second": 13.898900343910332
+    },
+    {
+      "directory": "C:\\Users\\myahyaoui\\Desktop\\cloud\\Cloud-Workflow-Scheduling-base-on-Deep-Reinforcement-Learning\\results\\phase10_ablations\\campaign_20261204T130620149819Z_462faf24\\B_mixed\\seed_2345_20261204T140316738779Z_b6164f82",
+      "experiment": "B_mixed",
+      "seed": 2345,
+      "best_checkpoint_episode": 675,
+      "best": {
+        "cases": 96,
+        "completed": 96,
+        "completion_rate": 1.0,
+        "truncation_rate": 0.0,
+        "mean_makespan_completed": 72.6861249536135
+      },
+      "final": {
+        "cases": 96,
+        "completed": 96,
+        "completion_rate": 1.0,
+        "truncation_rate": 0.0,
+        "mean_makespan_completed": 104.62129216813202
+      },
+      "median_final_nine_mean_makespan": 78.82112192227103,
+      "final_nine_checkpoint_count": 9,
+      "full_prespecified_schedule": true,
+      "best_to_final_degradation_seconds": 31.935167214518515,
+      "best_to_final_degradation_percent": 43.935712950578605,
+      "paired_vs_strongest_heuristic": {
+        "total_cases": 96,
+        "paired_completed_cases": 96,
+        "mean_difference_seconds": 30.33635446743995,
+        "improvement_percent": -40.837827164466106
+      },
+      "subgroups_vs_strongest_heuristic": {
+        "size": {
+          "10": {
+            "total_cases": 12,
+            "paired_completed_cases": 12,
+            "mean_difference_seconds": 26.459378468928044,
+            "improvement_percent": -82.79632697658114
+          },
+          "20": {
+            "total_cases": 21,
+            "paired_completed_cases": 21,
+            "mean_difference_seconds": 20.601033953199696,
+            "improvement_percent": -37.73363007607929
+          },
+          "30": {
+            "total_cases": 21,
+            "paired_completed_cases": 21,
+            "mean_difference_seconds": 17.735946201847927,
+            "improvement_percent": -26.178400428788382
+          },
+          "40": {
+            "total_cases": 21,
+            "paired_completed_cases": 21,
+            "mean_difference_seconds": 41.236221603325774,
+            "improvement_percent": -44.357137389141336
+          },
+          "50": {
+            "total_cases": 21,
+            "paired_completed_cases": 21,
+            "mean_difference_seconds": 43.98763096767891,
+            "improvement_percent": -41.49124304738238
+          }
+        },
+        "topology": {
+          "narrow": {
+            "total_cases": 45,
+            "paired_completed_cases": 45,
+            "mean_difference_seconds": 57.33561729203782,
+            "improvement_percent": -69.14091424107717
+          },
+          "trace": {
+            "total_cases": 15,
+            "paired_completed_cases": 15,
+            "mean_difference_seconds": -1.4734525232338596,
+            "improvement_percent": 2.2909884864115635
+          },
+          "wide": {
+            "total_cases": 36,
+            "paired_completed_cases": 36,
+            "mean_difference_seconds": 9.841362182806701,
+            "improvement_percent": -14.550046614118745
+          }
+        },
+        "delay": {
+          "0": {
+            "total_cases": 32,
+            "paired_completed_cases": 32,
+            "mean_difference_seconds": 49.23412761903968,
+            "improvement_percent": -91.35198197966012
+          },
+          "20": {
+            "total_cases": 32,
+            "paired_completed_cases": 32,
+            "mean_difference_seconds": 15.728732355073415,
+            "improvement_percent": -15.468615953520105
+          },
+          "5": {
+            "total_cases": 32,
+            "paired_completed_cases": 32,
+            "mean_difference_seconds": 26.046203428206745,
+            "improvement_percent": -38.714143597880216
+          }
+        },
+        "source": {
+          "montage_dev": {
+            "total_cases": 15,
+            "paired_completed_cases": 15,
+            "mean_difference_seconds": -1.4734525232338596,
+            "improvement_percent": 2.2909884864115635
+          },
+          "synthetic": {
+            "total_cases": 81,
+            "paired_completed_cases": 81,
+            "mean_difference_seconds": 36.22705946571288,
+            "improvement_percent": -47.58503923137594
+          }
+        }
+      },
+      "training_completion_rate": 1.0,
+      "training_truncation_rate": 0.0,
+      "validation_all_checkpoints": {
+        "cases_across_checkpoints": 3840,
+        "completion_rate": 1.0,
+        "truncation_rate": 0.0
+      },
+      "episodes": 1000,
+      "environment_transitions": 20164,
+      "ppo_updates": 1000,
+      "wall_clock_seconds": 356.3140970999375,
+      "baseline_wall_clock_seconds": 2.848730899975635,
+      "training_and_validation_wall_clock_seconds": 353.40934240003116,
+      "environment_transitions_per_total_second": 56.59051989274644
+    },
+    {
+      "directory": "C:\\Users\\myahyaoui\\Desktop\\cloud\\Cloud-Workflow-Scheduling-base-on-Deep-Reinforcement-Learning\\results\\phase10_ablations\\campaign_20261204T130620149819Z_462faf24\\B_mixed\\seed_3456_20261204T140921892715Z_b7b32687",
+      "experiment": "B_mixed",
+      "seed": 3456,
+      "best_checkpoint_episode": 75,
+      "best": {
+        "cases": 96,
+        "completed": 96,
+        "completion_rate": 1.0,
+        "truncation_rate": 0.0,
+        "mean_makespan_completed": 71.50137725006786
+      },
+      "final": {
+        "cases": 96,
+        "completed": 96,
+        "completion_rate": 1.0,
+        "truncation_rate": 0.0,
+        "mean_makespan_completed": 103.84961813153386
+      },
+      "median_final_nine_mean_makespan": 105.26025110346667,
+      "final_nine_checkpoint_count": 9,
+      "full_prespecified_schedule": true,
+      "best_to_final_degradation_seconds": 32.348240881466,
+      "best_to_final_degradation_percent": 45.24142348801442,
+      "paired_vs_strongest_heuristic": {
+        "total_cases": 96,
+        "paired_completed_cases": 96,
+        "mean_difference_seconds": 29.564680430841797,
+        "improvement_percent": -39.79902433244735
+      },
+      "subgroups_vs_strongest_heuristic": {
+        "size": {
+          "10": {
+            "total_cases": 12,
+            "paired_completed_cases": 12,
+            "mean_difference_seconds": 25.33413106978201,
+            "improvement_percent": -79.27521813048145
+          },
+          "20": {
+            "total_cases": 21,
+            "paired_completed_cases": 21,
+            "mean_difference_seconds": 17.347488825500832,
+            "improvement_percent": -31.774314220219
+          },
+          "30": {
+            "total_cases": 21,
+            "paired_completed_cases": 21,
+            "mean_difference_seconds": 17.200260686887383,
+            "improvement_percent": -25.38772426440772
+          },
+          "40": {
+            "total_cases": 21,
+            "paired_completed_cases": 21,
+            "mean_difference_seconds": 41.299549687143156,
+            "improvement_percent": -44.425258385810245
+          },
+          "50": {
+            "total_cases": 21,
+            "paired_completed_cases": 21,
+            "mean_difference_seconds": 44.828879301584266,
+            "improvement_percent": -42.284748819741885
+          }
+        },
+        "topology": {
+          "narrow": {
+            "total_cases": 45,
+            "paired_completed_cases": 45,
+            "mean_difference_seconds": 56.23020385513481,
+            "improvement_percent": -67.80789823372255
+          },
+          "trace": {
+            "total_cases": 15,
+            "paired_completed_cases": 15,
+            "mean_difference_seconds": 5.892167137066672,
+            "improvement_percent": -9.161399405937868
+          },
+          "wide": {
+            "total_cases": 36,
+            "paired_completed_cases": 36,
+            "mean_difference_seconds": 6.096323356215168,
+            "improvement_percent": -9.013161731069863
+          }
+        },
+        "delay": {
+          "0": {
+            "total_cases": 32,
+            "paired_completed_cases": 32,
+            "mean_difference_seconds": 42.00538523516151,
+            "improvement_percent": -77.93933559142044
+          },
+          "20": {
+            "total_cases": 32,
+            "paired_completed_cases": 32,
+            "mean_difference_seconds": 17.867169138981744,
+            "improvement_percent": -17.5716880005493
+          },
+          "5": {
+            "total_cases": 32,
+            "paired_completed_cases": 32,
+            "mean_difference_seconds": 28.82148691838214,
+            "improvement_percent": -42.83922554541355
+          }
+        },
+        "source": {
+          "montage_dev": {
+            "total_cases": 15,
+            "paired_completed_cases": 15,
+            "mean_difference_seconds": 5.892167137066672,
+            "improvement_percent": -9.161399405937868
+          },
+          "synthetic": {
+            "total_cases": 81,
+            "paired_completed_cases": 81,
+            "mean_difference_seconds": 33.948479188948305,
+            "improvement_percent": -44.59207393248653
+          }
+        }
+      },
+      "training_completion_rate": 1.0,
+      "training_truncation_rate": 0.0,
+      "validation_all_checkpoints": {
+        "cases_across_checkpoints": 3840,
+        "completion_rate": 1.0,
+        "truncation_rate": 0.0
+      },
+      "episodes": 1000,
+      "environment_transitions": 20805,
+      "ppo_updates": 1000,
+      "wall_clock_seconds": 407.0504105000291,
+      "baseline_wall_clock_seconds": 2.8316710999934003,
+      "training_and_validation_wall_clock_seconds": 404.1554764000466,
+      "environment_transitions_per_total_second": 51.11160549977756
+    },
+    {
+      "directory": "C:\\Users\\myahyaoui\\Desktop\\cloud\\Cloud-Workflow-Scheduling-base-on-Deep-Reinforcement-Learning\\results\\phase10_ablations\\campaign_20261204T130620149819Z_462faf24\\C_decay\\seed_1234_20261204T141620037286Z_2c8005ec",
+      "experiment": "C_decay",
+      "seed": 1234,
+      "best_checkpoint_episode": 575,
+      "best": {
+        "cases": 96,
+        "completed": 96,
+        "completion_rate": 1.0,
+        "truncation_rate": 0.0,
+        "mean_makespan_completed": 77.25413886482711
+      },
+      "final": {
+        "cases": 96,
+        "completed": 96,
+        "completion_rate": 1.0,
+        "truncation_rate": 0.0,
+        "mean_makespan_completed": 77.66161465034722
+      },
+      "median_final_nine_mean_makespan": 77.96140627847447,
+      "final_nine_checkpoint_count": 9,
+      "full_prespecified_schedule": true,
+      "best_to_final_degradation_seconds": 0.40747578552010566,
+      "best_to_final_degradation_percent": 0.5274484856184508,
+      "paired_vs_strongest_heuristic": {
+        "total_cases": 96,
+        "paired_completed_cases": 96,
+        "mean_difference_seconds": 3.3766769496551583,
+        "improvement_percent": -4.545574182562315
+      },
+      "subgroups_vs_strongest_heuristic": {
+        "size": {
+          "10": {
+            "total_cases": 12,
+            "paired_completed_cases": 12,
+            "mean_difference_seconds": 0.41723011661375864,
+            "improvement_percent": -1.305590802149684
+          },
+          "20": {
+            "total_cases": 21,
+            "paired_completed_cases": 21,
+            "mean_difference_seconds": 0.016035684005440014,
+            "improvement_percent": -0.029371563080414945
+          },
+          "30": {
+            "total_cases": 21,
+            "paired_completed_cases": 21,
+            "mean_difference_seconds": 1.897991375437645,
+            "improvement_percent": -2.8014506624640423
+          },
+          "40": {
+            "total_cases": 21,
+            "paired_completed_cases": 21,
+            "mean_difference_seconds": 1.7510936543993936,
+            "improvement_percent": -1.8836231543382473
+          },
+          "50": {
+            "total_cases": 21,
+            "paired_completed_cases": 21,
+            "mean_difference_seconds": 11.532699560801813,
+            "improvement_percent": -10.878195300430326
+          }
+        },
+        "topology": {
+          "narrow": {
+            "total_cases": 45,
+            "paired_completed_cases": 45,
+            "mean_difference_seconds": 7.599415367718094,
+            "improvement_percent": -9.164120856071905
+          },
+          "trace": {
+            "total_cases": 15,
+            "paired_completed_cases": 15,
+            "mean_difference_seconds": -5.888901773324863,
+            "improvement_percent": 9.15632227544437
+          },
+          "wide": {
+            "total_cases": 36,
+            "paired_completed_cases": 36,
+            "mean_difference_seconds": 1.9589117283181656,
+            "improvement_percent": -2.896169903163196
+          }
+        },
+        "delay": {
+          "0": {
+            "total_cases": 32,
+            "paired_completed_cases": 32,
+            "mean_difference_seconds": 3.5631944655182513,
+            "improvement_percent": -6.611366796680473
+          },
+          "20": {
+            "total_cases": 32,
+            "paired_completed_cases": 32,
+            "mean_difference_seconds": 2.6807563626670645,
+            "improvement_percent": -2.636422929892161
+          },
+          "5": {
+            "total_cases": 32,
+            "paired_completed_cases": 32,
+            "mean_difference_seconds": 3.8860800207801596,
+            "improvement_percent": -5.776130113243706
+          }
+        },
+        "source": {
+          "montage_dev": {
+            "total_cases": 15,
+            "paired_completed_cases": 15,
+            "mean_difference_seconds": -5.888901773324863,
+            "improvement_percent": 9.15632227544437
+          },
+          "synthetic": {
+            "total_cases": 81,
+            "paired_completed_cases": 81,
+            "mean_difference_seconds": 5.092524861318125,
+            "improvement_percent": -6.6891433885748235
+          }
+        }
+      },
+      "training_completion_rate": 1.0,
+      "training_truncation_rate": 0.0,
+      "validation_all_checkpoints": {
+        "cases_across_checkpoints": 3840,
+        "completion_rate": 1.0,
+        "truncation_rate": 0.0
+      },
+      "episodes": 1000,
+      "environment_transitions": 24736,
+      "ppo_updates": 1000,
+      "wall_clock_seconds": 454.4068472000072,
+      "baseline_wall_clock_seconds": 2.282281699939631,
+      "training_and_validation_wall_clock_seconds": 452.06305980007164,
+      "environment_transitions_per_total_second": 54.435799443648015
+    },
+    {
+      "directory": "C:\\Users\\myahyaoui\\Desktop\\cloud\\Cloud-Workflow-Scheduling-base-on-Deep-Reinforcement-Learning\\results\\phase10_ablations\\campaign_20261204T130620149819Z_462faf24\\C_decay\\seed_2345_20261204T142401933058Z_7ef4cb39",
+      "experiment": "C_decay",
+      "seed": 2345,
+      "best_checkpoint_episode": 225,
+      "best": {
+        "cases": 96,
+        "completed": 96,
+        "completion_rate": 1.0,
+        "truncation_rate": 0.0,
+        "mean_makespan_completed": 73.833657761541
+      },
+      "final": {
+        "cases": 96,
+        "completed": 96,
+        "completion_rate": 1.0,
+        "truncation_rate": 0.0,
+        "mean_makespan_completed": 77.8937694161127
+      },
+      "median_final_nine_mean_makespan": 77.8937694161127,
+      "final_nine_checkpoint_count": 9,
+      "full_prespecified_schedule": true,
+      "best_to_final_degradation_seconds": 4.060111654571699,
+      "best_to_final_degradation_percent": 5.498998394044834,
+      "paired_vs_strongest_heuristic": {
+        "total_cases": 96,
+        "paired_completed_cases": 96,
+        "mean_difference_seconds": 3.6088317154206337,
+        "improvement_percent": -4.858093480486304
+      },
+      "subgroups_vs_strongest_heuristic": {
+        "size": {
+          "10": {
+            "total_cases": 12,
+            "paired_completed_cases": 12,
+            "mean_difference_seconds": 0.6276264580952399,
+            "improvement_percent": -1.9639601702901326
+          },
+          "20": {
+            "total_cases": 21,
+            "paired_completed_cases": 21,
+            "mean_difference_seconds": -0.16240628216840744,
+            "improvement_percent": 0.2974694662071671
+          },
+          "30": {
+            "total_cases": 21,
+            "paired_completed_cases": 21,
+            "mean_difference_seconds": 1.9099348564873795,
+            "improvement_percent": -2.8190793373526155
+          },
+          "40": {
+            "total_cases": 21,
+            "paired_completed_cases": 21,
+            "mean_difference_seconds": 2.025653293951319,
+            "improvement_percent": -2.1789625229707905
+          },
+          "50": {
+            "total_cases": 21,
+            "paired_completed_cases": 21,
+            "mean_difference_seconds": 12.365690854741041,
+            "improvement_percent": -11.663912636710183
+          }
+        },
+        "topology": {
+          "narrow": {
+            "total_cases": 45,
+            "paired_completed_cases": 45,
+            "mean_difference_seconds": 7.131166131968956,
+            "improvement_percent": -8.599459973683935
+          },
+          "trace": {
+            "total_cases": 15,
+            "paired_completed_cases": 15,
+            "mean_difference_seconds": -6.375672218979891,
+            "improvement_percent": 9.913174273684218
+          },
+          "wide": {
+            "total_cases": 36,
+            "paired_completed_cases": 36,
+            "mean_difference_seconds": 3.366123667402116,
+            "improvement_percent": -4.976674504994296
+          }
+        },
+        "delay": {
+          "0": {
+            "total_cases": 32,
+            "paired_completed_cases": 32,
+            "mean_difference_seconds": 2.849994674043648,
+            "improvement_percent": -5.288052712539174
+          },
+          "20": {
+            "total_cases": 32,
+            "paired_completed_cases": 32,
+            "mean_difference_seconds": 3.861571008375001,
+            "improvement_percent": -3.797709666445745
+          },
+          "5": {
+            "total_cases": 32,
+            "paired_completed_cases": 32,
+            "mean_difference_seconds": 4.114929463843253,
+            "improvement_percent": -6.116283726243783
+          }
+        },
+        "source": {
+          "montage_dev": {
+            "total_cases": 15,
+            "paired_completed_cases": 15,
+            "mean_difference_seconds": -6.375672218979891,
+            "improvement_percent": 9.913174273684218
+          },
+          "synthetic": {
+            "total_cases": 81,
+            "paired_completed_cases": 81,
+            "mean_difference_seconds": 5.457813925494805,
+            "improvement_percent": -7.168958606977835
+          }
+        }
+      },
+      "training_completion_rate": 1.0,
+      "training_truncation_rate": 0.0,
+      "validation_all_checkpoints": {
+        "cases_across_checkpoints": 3840,
+        "completion_rate": 1.0,
+        "truncation_rate": 0.0
+      },
+      "episodes": 1000,
+      "environment_transitions": 24351,
+      "ppo_updates": 1000,
+      "wall_clock_seconds": 467.9153387999395,
+      "baseline_wall_clock_seconds": 2.3511717999354005,
+      "training_and_validation_wall_clock_seconds": 465.4888883999083,
+      "environment_transitions_per_total_second": 52.04146558318201
+    },
+    {
+      "directory": "C:\\Users\\myahyaoui\\Desktop\\cloud\\Cloud-Workflow-Scheduling-base-on-Deep-Reinforcement-Learning\\results\\phase10_ablations\\campaign_20261204T130620149819Z_462faf24\\C_decay\\seed_3456_20261204T143157086447Z_51733ba9",
+      "experiment": "C_decay",
+      "seed": 3456,
+      "best_checkpoint_episode": 550,
+      "best": {
+        "cases": 96,
+        "completed": 96,
+        "completion_rate": 1.0,
+        "truncation_rate": 0.0,
+        "mean_makespan_completed": 72.53731290520648
+      },
+      "final": {
+        "cases": 96,
+        "completed": 96,
+        "completion_rate": 1.0,
+        "truncation_rate": 0.0,
+        "mean_makespan_completed": 74.0609801352795
+      },
+      "median_final_nine_mean_makespan": 76.77532344122116,
+      "final_nine_checkpoint_count": 9,
+      "full_prespecified_schedule": true,
+      "best_to_final_degradation_seconds": 1.5236672300730163,
+      "best_to_final_degradation_percent": 2.1005289127048057,
+      "paired_vs_strongest_heuristic": {
+        "total_cases": 96,
+        "paired_completed_cases": 96,
+        "mean_difference_seconds": -0.22395756541256473,
+        "improvement_percent": 0.30148448978301867
+      },
+      "subgroups_vs_strongest_heuristic": {
+        "size": {
+          "10": {
+            "total_cases": 12,
+            "paired_completed_cases": 12,
+            "mean_difference_seconds": 1.4509088410793674,
+            "improvement_percent": -4.540164197745291
+          },
+          "20": {
+            "total_cases": 21,
+            "paired_completed_cases": 21,
+            "mean_difference_seconds": -3.95568898831202,
+            "improvement_percent": 7.2453890091183055
+          },
+          "30": {
+            "total_cases": 21,
+            "paired_completed_cases": 21,
+            "mean_difference_seconds": 2.23650981177748,
+            "improvement_percent": -3.3011066198162466
+          },
+          "40": {
+            "total_cases": 21,
+            "paired_completed_cases": 21,
+            "mean_difference_seconds": -2.4469476398355234,
+            "improvement_percent": 2.632142044640325
+          },
+          "50": {
+            "total_cases": 21,
+            "paired_completed_cases": 21,
+            "mean_difference_seconds": 2.3132300367244145,
+            "improvement_percent": -2.1819495064137677
+          }
+        },
+        "topology": {
+          "narrow": {
+            "total_cases": 45,
+            "paired_completed_cases": 45,
+            "mean_difference_seconds": -0.40142996261050934,
+            "improvement_percent": 0.48408364520227126
+          },
+          "trace": {
+            "total_cases": 15,
+            "paired_completed_cases": 15,
+            "mean_difference_seconds": -4.849753087813755,
+            "improvement_percent": 7.540608408430408
+          },
+          "wide": {
+            "total_cases": 36,
+            "paired_completed_cases": 36,
+            "mean_difference_seconds": 1.925297732085362,
+            "improvement_percent": -2.846473001150123
+          }
+        },
+        "delay": {
+          "0": {
+            "total_cases": 32,
+            "paired_completed_cases": 32,
+            "mean_difference_seconds": -1.0090353342404765,
+            "improvement_percent": 1.8722252658485161
+          },
+          "20": {
+            "total_cases": 32,
+            "paired_completed_cases": 32,
+            "mean_difference_seconds": -0.8853519066285687,
+            "improvement_percent": 0.8707102593004988
+          },
+          "5": {
+            "total_cases": 32,
+            "paired_completed_cases": 32,
+            "mean_difference_seconds": 1.222514544631351,
+            "improvement_percent": -1.8171018191503772
+          }
+        },
+        "source": {
+          "montage_dev": {
+            "total_cases": 15,
+            "paired_completed_cases": 15,
+            "mean_difference_seconds": -4.849753087813755,
+            "improvement_percent": 7.540608408430408
+          },
+          "synthetic": {
+            "total_cases": 81,
+            "paired_completed_cases": 81,
+            "mean_difference_seconds": 0.6326712350321001,
+            "improvement_percent": -0.8310275794826542
+          }
+        }
+      },
+      "training_completion_rate": 1.0,
+      "training_truncation_rate": 0.0,
+      "validation_all_checkpoints": {
+        "cases_across_checkpoints": 3840,
+        "completion_rate": 1.0,
+        "truncation_rate": 0.0
+      },
+      "episodes": 1000,
+      "environment_transitions": 24857,
+      "ppo_updates": 1000,
+      "wall_clock_seconds": 461.9255088000791,
+      "baseline_wall_clock_seconds": 2.4690183999482542,
+      "training_and_validation_wall_clock_seconds": 459.4064148000907,
+      "environment_transitions_per_total_second": 53.81170670693158
+    }
+  ],
+  "cross_seed_variability": {
+    "A_control": {
+      "seeds": [
+        1234,
+        2345,
+        3456
+      ],
+      "complete_seed_count": 3,
+      "mean_final_makespan": 99.3720081043433,
+      "sample_standard_deviation": 11.271975414143999,
+      "range_seconds": [
+        86.36003457276124,
+        106.14972699396719
+      ]
+    },
+    "B_mixed": {
+      "seeds": [
+        1234,
+        2345,
+        3456
+      ],
+      "complete_seed_count": 3,
+      "mean_final_makespan": 93.64676199842222,
+      "sample_standard_deviation": 18.344212661460467,
+      "range_seconds": [
+        72.46937569560079,
+        104.62129216813202
+      ]
+    },
+    "C_decay": {
+      "seeds": [
+        1234,
+        2345,
+        3456
+      ],
+      "complete_seed_count": 3,
+      "mean_final_makespan": 76.53878806724647,
+      "sample_standard_deviation": 2.148981868142624,
+      "range_seconds": [
+        74.0609801352795,
+        77.8937694161127
+      ]
+    }
+  },
+  "paired_vs_A_control": {
+    "B_mixed": {
+      "paired_seeds": [
+        {
+          "total_cases": 96,
+          "paired_completed_cases": 96,
+          "mean_difference_seconds": -33.6803512983664,
+          "improvement_percent": 31.729098370908254,
+          "seed": 1234,
+          "sustained_improvement": true,
+          "completion_not_worse": true
+        },
+        {
+          "total_cases": 96,
+          "paired_completed_cases": 96,
+          "mean_difference_seconds": -0.9849705781694436,
+          "improvement_percent": 0.9326819760070899,
+          "seed": 2345,
+          "sustained_improvement": true,
+          "completion_not_worse": true
+        },
+        {
+          "total_cases": 96,
+          "paired_completed_cases": 96,
+          "mean_difference_seconds": 17.48958355877262,
+          "improvement_percent": -20.25194135840353,
+          "seed": 3456,
+          "sustained_improvement": false,
+          "completion_not_worse": true
+        }
+      ],
+      "sufficient_full_campaign_evidence": true,
+      "mean_paired_seed_improvement_percent": 4.136612996170604,
+      "screening_pass": false,
+      "sustained_performance_pass": true
+    },
+    "C_decay": {
+      "paired_seeds": [
+        {
+          "total_cases": 96,
+          "paired_completed_cases": 96,
+          "mean_difference_seconds": -28.488112343619974,
+          "improvement_percent": 26.837668970395974,
+          "seed": 1234,
+          "sustained_improvement": true,
+          "completion_not_worse": true
+        },
+        {
+          "total_cases": 96,
+          "paired_completed_cases": 96,
+          "mean_difference_seconds": -27.71249333018876,
+          "improvement_percent": 26.241335134415888,
+          "seed": 2345,
+          "sustained_improvement": true,
+          "completion_not_worse": true
+        },
+        {
+          "total_cases": 96,
+          "paired_completed_cases": 96,
+          "mean_difference_seconds": -12.299054437481743,
+          "improvement_percent": 14.241604346648769,
+          "seed": 3456,
+          "sustained_improvement": true,
+          "completion_not_worse": true
+        }
+      ],
+      "sufficient_full_campaign_evidence": true,
+      "mean_paired_seed_improvement_percent": 22.440202817153544,
+      "screening_pass": true,
+      "sustained_performance_pass": true
+    }
+  },
+  "interpretation": "Descriptive development-only results; no forgetting or convergence claim."
+}

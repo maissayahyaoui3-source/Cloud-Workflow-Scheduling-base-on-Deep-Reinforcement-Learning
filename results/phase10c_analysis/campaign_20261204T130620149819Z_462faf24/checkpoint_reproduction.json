@@ -1,0 +1,146 @@
+[
+  {
+    "arm": "A_control",
+    "seed": 1234,
+    "checkpoint": "best.pt",
+    "episode": 100,
+    "cases": 96,
+    "exact_per_case_reproduction": true
+  },
+  {
+    "arm": "A_control",
+    "seed": 1234,
+    "checkpoint": "last.pt",
+    "episode": 1000,
+    "cases": 96,
+    "exact_per_case_reproduction": true
+  },
+  {
+    "arm": "A_control",
+    "seed": 2345,
+    "checkpoint": "best.pt",
+    "episode": 350,
+    "cases": 96,
+    "exact_per_case_reproduction": true
+  },
+  {
+    "arm": "A_control",
+    "seed": 2345,
+    "checkpoint": "last.pt",
+    "episode": 1000,
+    "cases": 96,
+    "exact_per_case_reproduction": true
+  },
+  {
+    "arm": "A_control",
+    "seed": 3456,
+    "checkpoint": "best.pt",
+    "episode": 75,
+    "cases": 96,
+    "exact_per_case_reproduction": true
+  },
+  {
+    "arm": "A_control",
+    "seed": 3456,
+    "checkpoint": "last.pt",
+    "episode": 1000,
+    "cases": 96,
+    "exact_per_case_reproduction": true
+  },
+  {
+    "arm": "B_mixed",
+    "seed": 1234,
+    "checkpoint": "best.pt",
+    "episode": 575,
+    "cases": 96,
+    "exact_per_case_reproduction": true
+  },
+  {
+    "arm": "B_mixed",
+    "seed": 1234,
+    "checkpoint": "last.pt",
+    "episode": 1000,
+    "cases": 96,
+    "exact_per_case_reproduction": true
+  },
+  {
+    "arm": "B_mixed",
+    "seed": 2345,
+    "checkpoint": "best.pt",
+    "episode": 675,
+    "cases": 96,
+    "exact_per_case_reproduction": true
+  },
+  {
+    "arm": "B_mixed",
+    "seed": 2345,
+    "checkpoint": "last.pt",
+    "episode": 1000,
+    "cases": 96,
+    "exact_per_case_reproduction": true
+  },
+  {
+    "arm": "B_mixed",
+    "seed": 3456,
+    "checkpoint": "best.pt",
+    "episode": 75,
+    "cases": 96,
+    "exact_per_case_reproduction": true
+  },
+  {
+    "arm": "B_mixed",
+    "seed": 3456,
+    "checkpoint": "last.pt",
+    "episode": 1000,
+    "cases": 96,
+    "exact_per_case_reproduction": true
+  },
+  {
+    "arm": "C_decay",
+    "seed": 1234,
+    "checkpoint": "best.pt",
+    "episode": 575,
+    "cases": 96,
+    "exact_per_case_reproduction": true
+  },
+  {
+    "arm": "C_decay",
+    "seed": 1234,
+    "checkpoint": "last.pt",
+    "episode": 1000,
+    "cases": 96,
+    "exact_per_case_reproduction": true
+  },
+  {
+    "arm": "C_decay",
+    "seed": 2345,
+    "checkpoint": "best.pt",
+    "episode": 225,
+    "cases": 96,
+    "exact_per_case_reproduction": true
+  },
+  {
+    "arm": "C_decay",
+    "seed": 2345,
+    "checkpoint": "last.pt",
+    "episode": 1000,
+    "cases": 96,
+    "exact_per_case_reproduction": true
+  },
+  {
+    "arm": "C_decay",
+    "seed": 3456,
+    "checkpoint": "best.pt",
+    "episode": 550,
+    "cases": 96,
+    "exact_per_case_reproduction": true
+  },
+  {
+    "arm": "C_decay",
+    "seed": 3456,
+    "checkpoint": "last.pt",
+    "episode": 1000,
+    "cases": 96,
+    "exact_per_case_reproduction": true
+  }
+]

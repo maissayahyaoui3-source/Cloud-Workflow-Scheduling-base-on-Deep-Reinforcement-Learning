@@ -1,0 +1,542 @@
+[
+  {
+    "arm": "A_control",
+    "seed": 1234,
+    "policy_loss": {
+      "mean": -6.819300546860749e-05,
+      "sample_standard_deviation": 0.004985188613865904,
+      "minimum": -0.030250656108061474,
+      "maximum": 0.02352028622320204,
+      "transition_weighted_mean": 0.00016741486990462008,
+      "final_update": 0.0026247381111202035
+    },
+    "value_loss": {
+      "mean": 117.80827100834378,
+      "sample_standard_deviation": 275.0427594470118,
+      "minimum": 1.3773657267272938,
+      "maximum": 6338.2827692908795,
+      "transition_weighted_mean": 129.92547102446514,
+      "final_update": 66.26126019794332
+    },
+    "entropy": {
+      "mean": 1.2907724533415372,
+      "sample_standard_deviation": 0.25649570931810395,
+      "minimum": 0.7742063537240028,
+      "maximum": 2.410680532017175,
+      "transition_weighted_mean": 1.2956196491138614,
+      "final_update": 1.3517522753580757
+    },
+    "approx_kl": {
+      "mean": 0.0006382109428250266,
+      "sample_standard_deviation": 0.0012520241951494914,
+      "minimum": 4.917383193969726e-08,
+      "maximum": 0.015659953044219452,
+      "transition_weighted_mean": 0.0008822297147278799,
+      "final_update": 0.0016195119723029759
+    },
+    "clip_fraction": {
+      "mean": 0.004038816868791508,
+      "sample_standard_deviation": 0.016015745437351868,
+      "minimum": 0.0,
+      "maximum": 0.20930232558139536,
+      "transition_weighted_mean": 0.00638745148771022,
+      "final_update": 0.0
+    },
+    "grad_norm": {
+      "mean": 581.205239533248,
+      "sample_standard_deviation": 631.0017443614373,
+      "minimum": 43.612022591754794,
+      "maximum": 12788.18298824787,
+      "transition_weighted_mean": 647.3827420356765,
+      "final_update": 445.5597110727559
+    },
+    "learning_rate": {
+      "mean": 0.0003,
+      "sample_standard_deviation": 0.0,
+      "minimum": 0.0003,
+      "maximum": 0.0003,
+      "transition_weighted_mean": 0.0003,
+      "final_update": 0.0003
+    }
+  },
+  {
+    "arm": "A_control",
+    "seed": 2345,
+    "policy_loss": {
+      "mean": -0.0007246029120440786,
+      "sample_standard_deviation": 0.0038022131869038206,
+      "minimum": -0.022050559077234494,
+      "maximum": 0.019072222902818962,
+      "transition_weighted_mean": -0.0009193822012128279,
+      "final_update": 0.00011362742028526358
+    },
+    "value_loss": {
+      "mean": 127.34256491757529,
+      "sample_standard_deviation": 228.4077348386635,
+      "minimum": 1.100073439697735,
+      "maximum": 2889.2566094676163,
+      "transition_weighted_mean": 132.13005274035893,
+      "final_update": 14.361408586609999
+    },
+    "entropy": {
+      "mean": 1.2903901162059501,
+      "sample_standard_deviation": 0.257289685111632,
+      "minimum": 0.5368630960583687,
+      "maximum": 2.635347618436327,
+      "transition_weighted_mean": 1.3048471106599304,
+      "final_update": 1.0998878410539112
+    },
+    "approx_kl": {
+      "mean": 0.00031664394271952167,
+      "sample_standard_deviation": 0.0005733061522558218,
+      "minimum": 4.6193599700927736e-08,
+      "maximum": 0.006853271424770355,
+      "transition_weighted_mean": 0.0004362858870740172,
+      "final_update": 0.00017987755504814354
+    },
+    "clip_fraction": {
+      "mean": 0.0008470870555570308,
+      "sample_standard_deviation": 0.004666816373992067,
+      "minimum": 0.0,
+      "maximum": 0.06818181818181818,
+      "transition_weighted_mean": 0.0013962465607161923,
+      "final_update": 0.0
+    },
+    "grad_norm": {
+      "mean": 627.1639680033153,
+      "sample_standard_deviation": 622.3342759480959,
+      "minimum": 48.30045787096024,
+      "maximum": 7652.373869053153,
+      "transition_weighted_mean": 679.2291144052024,
+      "final_update": 193.85584924752646
+    },
+    "learning_rate": {
+      "mean": 0.0003,
+      "sample_standard_deviation": 0.0,
+      "minimum": 0.0003,
+      "maximum": 0.0003,
+      "transition_weighted_mean": 0.0003,
+      "final_update": 0.0003
+    }
+  },
+  {
+    "arm": "A_control",
+    "seed": 3456,
+    "policy_loss": {
+      "mean": 0.00031372850402609694,
+      "sample_standard_deviation": 0.007193233873690041,
+      "minimum": -0.0300104389267896,
+      "maximum": 0.058204444168612014,
+      "transition_weighted_mean": 0.0008745601968686668,
+      "final_update": -0.0300104389267896
+    },
+    "value_loss": {
+      "mean": 107.73391339935351,
+      "sample_standard_deviation": 171.91063602354146,
+      "minimum": 2.1755206665722655,
+      "maximum": 2905.817735056005,
+      "transition_weighted_mean": 107.8060628587351,
+      "final_update": 17.497206719805643
+    },
+    "entropy": {
+      "mean": 1.2882362634820306,
+      "sample_standard_deviation": 0.26917299338529516,
+      "minimum": 0.7508035159629324,
+      "maximum": 2.34779882397164,
+      "transition_weighted_mean": 1.2958770625820497,
+      "final_update": 1.2935308685215812
+    },
+    "approx_kl": {
+      "mean": 0.0013534700531503908,
+      "sample_standard_deviation": 0.003385931513358544,
+      "minimum": 2.6226043701171877e-07,
+      "maximum": 0.05582779433046069,
+      "transition_weighted_mean": 0.0019715682335116097,
+      "final_update": 0.005048064514994621
+    },
+    "clip_fraction": {
+      "mean": 0.01210189372410684,
+      "sample_standard_deviation": 0.03095894306441064,
+      "minimum": 0.0,
+      "maximum": 0.2616279069767442,
+      "transition_weighted_mean": 0.017892344208874762,
+      "final_update": 0.052083333333333336
+    },
+    "grad_norm": {
+      "mean": 560.4869215731142,
+      "sample_standard_deviation": 487.19679117212274,
+      "minimum": 39.35233664512634,
+      "maximum": 8190.414257923762,
+      "transition_weighted_mean": 597.8705752123967,
+      "final_update": 287.7186582821111
+    },
+    "learning_rate": {
+      "mean": 0.0003,
+      "sample_standard_deviation": 0.0,
+      "minimum": 0.0003,
+      "maximum": 0.0003,
+      "transition_weighted_mean": 0.0003,
+      "final_update": 0.0003
+    }
+  },
+  {
+    "arm": "B_mixed",
+    "seed": 1234,
+    "policy_loss": {
+      "mean": -0.0004962883645225005,
+      "sample_standard_deviation": 0.004457670058281339,
+      "minimum": -0.03173060984268124,
+      "maximum": 0.03078615665435791,
+      "transition_weighted_mean": -0.0007876910589080475,
+      "final_update": -0.00602485413622597
+    },
+    "value_loss": {
+      "mean": 126.68391785884232,
+      "sample_standard_deviation": 204.39333629534892,
+      "minimum": 1.3773657267272938,
+      "maximum": 3500.5157061954906,
+      "transition_weighted_mean": 120.78106439375544,
+      "final_update": 41.83762248541208
+    },
+    "entropy": {
+      "mean": 1.298748182903623,
+      "sample_standard_deviation": 0.24161421586593376,
+      "minimum": 0.7077585393967836,
+      "maximum": 2.395394888381625,
+      "transition_weighted_mean": 1.3021924844432309,
+      "final_update": 1.2447926758424095
+    },
+    "approx_kl": {
+      "mean": 0.0003300715783214222,
+      "sample_standard_deviation": 0.0007271524471115968,
+      "minimum": 4.917383193969726e-08,
+      "maximum": 0.007244257256388664,
+      "transition_weighted_mean": 0.0004917873452720708,
+      "final_update": 0.0010146343189737072
+    },
+    "clip_fraction": {
+      "mean": 0.0013494785885645412,
+      "sample_standard_deviation": 0.007011619951707294,
+      "minimum": 0.0,
+      "maximum": 0.08333333333333333,
+      "transition_weighted_mean": 0.002278677397459517,
+      "final_update": 0.0
+    },
+    "grad_norm": {
+      "mean": 562.7724964723795,
+      "sample_standard_deviation": 513.9441520381368,
+      "minimum": 43.612022591754794,
+      "maximum": 7591.462886185873,
+      "transition_weighted_mean": 567.3336122476542,
+      "final_update": 299.409426720246
+    },
+    "learning_rate": {
+      "mean": 0.0003,
+      "sample_standard_deviation": 0.0,
+      "minimum": 0.0003,
+      "maximum": 0.0003,
+      "transition_weighted_mean": 0.0003,
+      "final_update": 0.0003
+    }
+  },
+  {
+    "arm": "B_mixed",
+    "seed": 2345,
+    "policy_loss": {
+      "mean": -0.0005955173253679931,
+      "sample_standard_deviation": 0.003572478895392265,
+      "minimum": -0.023903031219193276,
+      "maximum": 0.02982073157493557,
+      "transition_weighted_mean": -0.0007602544790101013,
+      "final_update": -0.005102378165198339
+    },
+    "value_loss": {
+      "mean": 144.0746013951711,
+      "sample_standard_deviation": 236.0052063014126,
+      "minimum": 1.100073439697735,
+      "maximum": 3556.467955879219,
+      "transition_weighted_mean": 147.69932152388878,
+      "final_update": 52.10693047991624
+    },
+    "entropy": {
+      "mean": 1.2924765134461478,
+      "sample_standard_deviation": 0.22282349516578592,
+      "minimum": 0.5368630960583687,
+      "maximum": 2.4361762046813964,
+      "transition_weighted_mean": 1.2989987646057932,
+      "final_update": 0.8389833448706446
+    },
+    "approx_kl": {
+      "mean": 0.00019384239666859744,
+      "sample_standard_deviation": 0.00047388124232031,
+      "minimum": 4.6193599700927736e-08,
+      "maximum": 0.008532651662826539,
+      "transition_weighted_mean": 0.0002925443102581069,
+      "final_update": 0.0011844079236726503
+    },
+    "clip_fraction": {
+      "mean": 0.0003716239467168971,
+      "sample_standard_deviation": 0.0027634220511741025,
+      "minimum": 0.0,
+      "maximum": 0.03571428571428571,
+      "transition_weighted_mean": 0.0007191033525094227,
+      "final_update": 0.0
+    },
+    "grad_norm": {
+      "mean": 629.3749575223973,
+      "sample_standard_deviation": 611.2656499755633,
+      "minimum": 48.30045787096024,
+      "maximum": 9100.450048425922,
+      "transition_weighted_mean": 665.8653836089193,
+      "final_update": 472.09445429170455
+    },
+    "learning_rate": {
+      "mean": 0.0003,
+      "sample_standard_deviation": 0.0,
+      "minimum": 0.0003,
+      "maximum": 0.0003,
+      "transition_weighted_mean": 0.0003,
+      "final_update": 0.0003
+    }
+  },
+  {
+    "arm": "B_mixed",
+    "seed": 3456,
+    "policy_loss": {
+      "mean": -0.0003459907499842201,
+      "sample_standard_deviation": 0.007167860148420345,
+      "minimum": -0.03901486806571484,
+      "maximum": 0.04054019972681999,
+      "transition_weighted_mean": -0.0003906679084668933,
+      "final_update": -0.006343205040320754
+    },
+    "value_loss": {
+      "mean": 151.96687689657028,
+      "sample_standard_deviation": 358.3297073187413,
+      "minimum": 2.1755206665722655,
+      "maximum": 8934.158933507457,
+      "transition_weighted_mean": 164.44106102282646,
+      "final_update": 373.98111859175066
+    },
+    "entropy": {
+      "mean": 1.252650990485258,
+      "sample_standard_deviation": 0.23301868154363453,
+      "minimum": 0.7272856727242469,
+      "maximum": 2.2975733994051466,
+      "transition_weighted_mean": 1.2448976401092806,
+      "final_update": 1.1496707173685232
+    },
+    "approx_kl": {
+      "mean": 0.0010175827248351285,
+      "sample_standard_deviation": 0.0019720643952548284,
+      "minimum": 2.6226043701171877e-07,
+      "maximum": 0.03437318497647842,
+      "transition_weighted_mean": 0.00147208537556351,
+      "final_update": 0.013899034758408865
+    },
+    "clip_fraction": {
+      "mean": 0.007722122518511571,
+      "sample_standard_deviation": 0.026000135643535663,
+      "minimum": 0.0,
+      "maximum": 0.34375,
+      "transition_weighted_mean": 0.012448930545541937,
+      "final_update": 0.11666666666666667
+    },
+    "grad_norm": {
+      "mean": 659.2173106613169,
+      "sample_standard_deviation": 838.6649774428805,
+      "minimum": 39.35233664512634,
+      "maximum": 19390.077663924545,
+      "transition_weighted_mean": 713.632428532413,
+      "final_update": 1221.8000083605448
+    },
+    "learning_rate": {
+      "mean": 0.0003,
+      "sample_standard_deviation": 0.0,
+      "minimum": 0.0003,
+      "maximum": 0.0003,
+      "transition_weighted_mean": 0.0003,
+      "final_update": 0.0003
+    }
+  },
+  {
+    "arm": "C_decay",
+    "seed": 1234,
+    "policy_loss": {
+      "mean": -0.00019412002278352677,
+      "sample_standard_deviation": 0.002683602980976663,
+      "minimum": -0.021786647137357958,
+      "maximum": 0.019717361331762124,
+      "transition_weighted_mean": -4.440370386532189e-05,
+      "final_update": -0.00048393176858434856
+    },
+    "value_loss": {
+      "mean": 171.4926528614379,
+      "sample_standard_deviation": 624.2261426976008,
+      "minimum": 4.030931355245412,
+      "maximum": 14746.477873142196,
+      "transition_weighted_mean": 208.52860553993585,
+      "final_update": 76.85715865501761
+    },
+    "entropy": {
+      "mean": 1.2984034380581027,
+      "sample_standard_deviation": 0.24798649324395583,
+      "minimum": 0.7036919578909874,
+      "maximum": 2.498404363480707,
+      "transition_weighted_mean": 1.303138080961086,
+      "final_update": 1.3095124247281447
+    },
+    "approx_kl": {
+      "mean": 0.00010563477772766494,
+      "sample_standard_deviation": 0.0002063824947492017,
+      "minimum": 9.238719940185547e-08,
+      "maximum": 0.0020783102760712304,
+      "transition_weighted_mean": 0.00011868034109935878,
+      "final_update": 4.886932995008386e-06
+    },
+    "clip_fraction": {
+      "mean": 4.375e-05,
+      "sample_standard_deviation": 0.0007237287695974605,
+      "minimum": 0.0,
+      "maximum": 0.016666666666666666,
+      "transition_weighted_mean": 5.0533635187580856e-05,
+      "final_update": 0.0
+    },
+    "grad_norm": {
+      "mean": 764.181742029776,
+      "sample_standard_deviation": 1225.640288801942,
+      "minimum": 61.12569375038147,
+      "maximum": 25784.141915153265,
+      "transition_weighted_mean": 883.7876081715535,
+      "final_update": 704.9152309026407
+    },
+    "learning_rate": {
+      "mean": 0.000165,
+      "sample_standard_deviation": 7.805930705290523e-05,
+      "minimum": 3.0000000000000024e-05,
+      "maximum": 0.0003,
+      "transition_weighted_mean": 0.00014474481880004196,
+      "final_update": 3.0000000000000024e-05
+    }
+  },
+  {
+    "arm": "C_decay",
+    "seed": 2345,
+    "policy_loss": {
+      "mean": -0.00014645939647470768,
+      "sample_standard_deviation": 0.0013150778947474287,
+      "minimum": -0.01071397177875042,
+      "maximum": 0.006112660849740838,
+      "transition_weighted_mean": -0.00015024382334752258,
+      "final_update": -0.0017058671628301207
+    },
+    "value_loss": {
+      "mean": 163.04127097036618,
+      "sample_standard_deviation": 459.7876611329774,
+      "minimum": 2.42333672423847,
+      "maximum": 7923.2728492459855,
+      "transition_weighted_mean": 187.194091916893,
+      "final_update": 12.610800794233738
+    },
+    "entropy": {
+      "mean": 1.2946066597304373,
+      "sample_standard_deviation": 0.25660177464797007,
+      "minimum": 0.6757895693182945,
+      "maximum": 2.5886708749458194,
+      "transition_weighted_mean": 1.3117832450607787,
+      "final_update": 1.1549999282972232
+    },
+    "approx_kl": {
+      "mean": 3.344423083159902e-05,
+      "sample_standard_deviation": 8.648016417801364e-05,
+      "minimum": 2.6822090148925782e-08,
+      "maximum": 0.0015785715853174527,
+      "transition_weighted_mean": 4.380695088277543e-05,
+      "final_update": 6.424011410893621e-06
+    },
+    "clip_fraction": {
+      "mean": 2.1059782608695652e-05,
+      "sample_standard_deviation": 0.0005229794260200831,
+      "minimum": 0.0,
+      "maximum": 0.015625,
+      "transition_weighted_mean": 4.1066075315182127e-05,
+      "final_update": 0.0
+    },
+    "grad_norm": {
+      "mean": 749.5916690129337,
+      "sample_standard_deviation": 1035.584817940198,
+      "minimum": 56.527425944805145,
+      "maximum": 15139.77574368399,
+      "transition_weighted_mean": 843.1479563082681,
+      "final_update": 234.73312108742223
+    },
+    "learning_rate": {
+      "mean": 0.000165,
+      "sample_standard_deviation": 7.805930705290523e-05,
+      "minimum": 3.0000000000000024e-05,
+      "maximum": 0.0003,
+      "transition_weighted_mean": 0.00014516076258591965,
+      "final_update": 3.0000000000000024e-05
+    }
+  },
+  {
+    "arm": "C_decay",
+    "seed": 3456,
+    "policy_loss": {
+      "mean": -0.0003128470764501828,
+      "sample_standard_deviation": 0.0018293083697864718,
+      "minimum": -0.015015735543177774,
+      "maximum": 0.0075232390314340595,
+      "transition_weighted_mean": -0.0003218077996944429,
+      "final_update": -0.0019915334899754575
+    },
+    "value_loss": {
+      "mean": 151.7869654097442,
+      "sample_standard_deviation": 417.2257657807113,
+      "minimum": 1.9278934311587363,
+      "maximum": 10249.2668401779,
+      "transition_weighted_mean": 176.1998361747371,
+      "final_update": 71.66491904932475
+    },
+    "entropy": {
+      "mean": 1.3079531179758344,
+      "sample_standard_deviation": 0.25789128221621316,
+      "minimum": 0.6872251465916633,
+      "maximum": 2.381160935217684,
+      "transition_weighted_mean": 1.321387987230616,
+      "final_update": 1.4272245947892468
+    },
+    "approx_kl": {
+      "mean": 5.709427245730151e-05,
+      "sample_standard_deviation": 9.683449032946861e-05,
+      "minimum": 5.513429641723633e-08,
+      "maximum": 0.0015521074334780376,
+      "transition_weighted_mean": 6.768725443458013e-05,
+      "final_update": 3.363036861022314e-05
+    },
+    "clip_fraction": {
+      "mean": 2.638888888888889e-05,
+      "sample_standard_deviation": 0.0005493058547906553,
+      "minimum": 0.0,
+      "maximum": 0.015625,
+      "transition_weighted_mean": 5.028764533129501e-05,
+      "final_update": 0.0
+    },
+    "grad_norm": {
+      "mean": 726.8112894628055,
+      "sample_standard_deviation": 987.4795669569181,
+      "minimum": 39.35233664512634,
+      "maximum": 21921.85016290347,
+      "transition_weighted_mean": 819.9798472062946,
+      "final_update": 687.256565630436
+    },
+    "learning_rate": {
+      "mean": 0.000165,
+      "sample_standard_deviation": 7.805930705290523e-05,
+      "minimum": 3.0000000000000024e-05,
+      "maximum": 0.0003,
+      "transition_weighted_mean": 0.00014461081711715336,
+      "final_update": 3.0000000000000024e-05
+    }
+  }
+]
