@@ -1,0 +1,18 @@
+{
+  "status": "PROPOSED ONLY: no Phase 10 training runner has been implemented or executed",
+  "seeds": [1234, 2345, 3456],
+  "episodes_per_seed": 1000,
+  "evaluation_frequency_episodes": 25,
+  "validation_protocol": "phase10_development_validation_v1",
+  "selection": "maximize completed cases first; then minimize mean makespan on the fixed set if all complete; earliest checkpoint breaks ties",
+  "validation_note": "For incomplete sets rank by completion count then mean over completed cases, with explicit counts; do not compare completed-only means between different completion counts.",
+  "arms": {
+    "A_control": {"curriculum": "phase9_original", "learning_rate": "constant 0.0003", "target_kl": null},
+    "B_mixed": {"curriculum": "stage1 original; stages2 and 3 use 25% 10 tasks, 25% 20-30 tasks, 50% original stage distribution, balanced by topology and delay", "learning_rate": "constant 0.0003", "target_kl": null},
+    "C_decay": {"curriculum": "phase9_original", "learning_rate": "linear 0.0003 to 0.00003 over 1000 episodes", "target_kl": null},
+    "D_combined": {"status": "conditional on B and C evidence and new approval", "curriculum": "B_mixed", "learning_rate": "C_decay", "target_kl": null}
+  },
+  "target_kl_note": "Not prespecified: Phase 9 KL was not recorded. Select any threshold only after prospective diagnostic evidence and document it before a further experiment.",
+  "output_rule": "Each arm and seed must write to a newly-created uniquely named run directory under results/phase10_ablation; fail rather than overwrite any existing run.",
+  "training_runner_status": "NOT IMPLEMENTED; original train_full_ppo.py cannot execute these ablation arms safely."
+}

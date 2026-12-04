@@ -1,0 +1,9 @@
+[
+  {
+    "episode": 0,
+    "workload": "stage1-synthetic-narrow-10-122526",
+    "workflow_size": 10,
+    "workflow_fingerprint": "f2733d9171c81a226d98ba95cda024675b495c55cbce7ebbb22fdac2ce0c942b",
+    "observation_delay_seconds": 0.0
+  }
+]

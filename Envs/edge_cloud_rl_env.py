@@ -4,7 +4,7 @@ This module does NOT reimplement the discrete-event simulation engine. It
 reuses an existing ``EdgeCloudSimulator`` instance (Phase 1-7,
 ``Envs/edge_cloud_simulator.py``) and its private helpers directly:
 
-  - ``_feasible_nodes``            (static + actual tier/capacity check)
+  - ``_feasible_nodes``            (legacy-intersection mode only)
   - ``_observed_cpu`` / ``_observed_memory`` (observation snapshot)
   - ``_admit``                     (actual-state admission control, Phase 7)
   - ``_transfer_delay``            (network model, unchanged)
@@ -26,6 +26,9 @@ never reads ``simulator.nodes[...].available_cpu`` (the actual/hidden state)
 directly. ``observed_only_admission`` is the default and recommended mode for
 training (Task 1): candidate generation uses only the observed snapshot, and
 the actual state is consulted exclusively inside ``_admit`` at commit time.
+The legacy-intersection mode retains ``_feasible_nodes`` filtering for
+backward compatibility; observed-only mode checks static tier compatibility
+and observed CPU/memory only.
 """
 
 from dataclasses import dataclass
@@ -138,7 +141,18 @@ class EdgeCloudSchedulingEnv:
         sim = self.sim
         pairs = []
         for task in self._ready_tasks():
-            for node_id in sim._feasible_nodes(task):
+            if self.observation_mode == "observed_only_admission":
+                compatible_nodes = (
+                    node_id for node_id, state in sim.nodes.items()
+                    if task.cpu <= state.spec.cpu_capacity
+                    and task.memory <= state.spec.memory_capacity
+                    and (
+                        not task.allowed_tiers or state.spec.tier in task.allowed_tiers
+                    )
+                )
+            else:
+                compatible_nodes = iter(sim._feasible_nodes(task))
+            for node_id in compatible_nodes:
                 if (
                     sim._observed_cpu[node_id] >= task.cpu
                     and sim._observed_memory[node_id] >= task.memory

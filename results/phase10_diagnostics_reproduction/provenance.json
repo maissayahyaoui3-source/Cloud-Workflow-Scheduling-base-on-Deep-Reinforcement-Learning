@@ -1,0 +1,25 @@
+{
+  "phase9_recorded_git_commit": "972e97781a44e3b01d70cb46ff65eb0f10552cb1",
+  "phase9_recorded_git_dirty": true,
+  "current_git_commit": "9e85c3343531fe81cb1d378a68c11872b86f2823",
+  "note": "Current hashes are not proof of unrecorded execution-time config hashes.",
+  "current_hashes": {
+    "configs\\ppo_full_training.json": "4b4575a7edad91f81a69da689deced5f8b863e7a3e57959d87d0e1006d71af52",
+    "configs\\ppo_dataset_manifest.json": "3b86ae031bd65ecd196739b7f5aea31b485f7804039757e60ee4bb59be689a6e",
+    "configs\\edge_cloud_pegasus_c_constrained.json": "a73874494f2615b398fde2be74cffb373858c55a761280a8b823f8869da66617",
+    "datasets\\pegasus\\montage.json": "dea50490fea75fc512d50469fcade29d27cec3b3b7a45b80422c86dd93092a08",
+    "train_full_ppo.py": "cad4fff63e59a7c23e9885f96c3f5f0f73743afbe4b82c1892d4526a76524bc0"
+  },
+  "phase9_checkpoints": {
+    "results\\ppo_training\\seed_1234\\checkpoints\\best.pt": "d84cfd24beaa1b4f52526cde799556781332996e1b76a2b72eaa156ce201c4ee",
+    "results\\ppo_training\\seed_1234\\checkpoints\\last.pt": "709929d5d918d8ad7cce50ed7b92a20660444203dbe162c48aec2be303fced07",
+    "results\\ppo_training\\seed_2345\\checkpoints\\best.pt": "802b2d1c4f953527d3d9e2dbd149e57093392b87d11aeb8bbcf5320291ae0bc3",
+    "results\\ppo_training\\seed_2345\\checkpoints\\last.pt": "d89469c15569d330fcd1dd4e848d85729efd1cee771b9fded01c346f92d75f66",
+    "results\\ppo_training\\seed_3456\\checkpoints\\best.pt": "804be84460adf06b8a5a1c59b5a3d81bd75df4a27fecf130ce3ab5fc873a4f49",
+    "results\\ppo_training\\seed_3456\\checkpoints\\last.pt": "42027c53d0000d3aa09a74576941d40b3f91374462e61689057fd525438614a8"
+  },
+  "training_fingerprints": 3000,
+  "phase9_episode_rows": 3000,
+  "phase9_failed_completion_count": 0,
+  "phase9_truncation_count": null
+}

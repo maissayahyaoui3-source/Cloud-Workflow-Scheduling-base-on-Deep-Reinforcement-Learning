@@ -1,0 +1,419 @@
+{
+  "name": "phase10_development_validation_corrected_v1",
+  "status": "development only; not a final test",
+  "correction": "Deduplicate by canonical structural+numeric workflow SHA-256 fingerprint; retain first source row.",
+  "source_manifest": {
+    "path": "configs\\phase10_validation.json",
+    "sha256": "be624952f47a206d63f19d83e8006d1f83590a69895c076af8314e2e3a8d4958"
+  },
+  "original_workload_count": 35,
+  "duplicate_groups": [
+    {
+      "fingerprint": "a42b4e6ba8fc411beff31bd3fdb4fb831747ddb900c007205ee48d74f681c8bd",
+      "workloads": [
+        "synthetic-narrow-10-90001",
+        "synthetic-wide-10-90001"
+      ]
+    },
+    {
+      "fingerprint": "fad6f87169622c23554856a231db402a4a26649bb00c83cb77523ab84a1790b6",
+      "workloads": [
+        "synthetic-narrow-10-90000",
+        "synthetic-wide-10-90000"
+      ]
+    },
+    {
+      "fingerprint": "fd0ed82fab7e7f5b713852f08da6f7bab83fd99d96ea436375fff420f42ee3a0",
+      "workloads": [
+        "synthetic-narrow-10-90002",
+        "synthetic-wide-10-90002"
+      ]
+    }
+  ],
+  "removed_duplicate_workloads": 3,
+  "original_case_count": 105,
+  "removed_duplicate_cases": 9,
+  "unique_workload_count": 32,
+  "unique_case_count": 96,
+  "observation_delays_seconds": [
+    0,
+    5,
+    20
+  ],
+  "resource_configuration": "configs/edge_cloud_pegasus_c_constrained.json",
+  "evaluation": "deterministic PPO, fixed identical cases and observation conditions for all policies",
+  "separation": "No held-out dataset or extracted held-out workload is read. Exact fingerprints are checked against reconstructed Phase 9 training workloads.",
+  "distribution": {
+    "original": {
+      "workflows_by_size": {
+        "10": 7,
+        "20": 7,
+        "30": 7,
+        "40": 7,
+        "50": 7
+      },
+      "workflows_by_topology": {
+        "narrow": 15,
+        "trace": 5,
+        "wide": 15
+      },
+      "cases_by_size": {
+        "10": 21,
+        "20": 21,
+        "30": 21,
+        "40": 21,
+        "50": 21
+      },
+      "cases_by_topology": {
+        "narrow": 45,
+        "trace": 15,
+        "wide": 45
+      }
+    },
+    "unique": {
+      "workflows_by_size": {
+        "10": 4,
+        "20": 7,
+        "30": 7,
+        "40": 7,
+        "50": 7
+      },
+      "workflows_by_topology": {
+        "narrow": 15,
+        "trace": 5,
+        "wide": 12
+      },
+      "cases_by_size": {
+        "10": 12,
+        "20": 21,
+        "30": 21,
+        "40": 21,
+        "50": 21
+      },
+      "cases_by_topology": {
+        "narrow": 45,
+        "trace": 15,
+        "wide": 36
+      }
+    }
+  },
+  "workloads": [
+    {
+      "workload": "synthetic-narrow-10-90000",
+      "source": "synthetic",
+      "topology": "narrow",
+      "size": 10,
+      "generator_seed": 90000,
+      "max_layer_width": 5,
+      "generator_definition": "max_layer_width=5",
+      "fingerprint": "fad6f87169622c23554856a231db402a4a26649bb00c83cb77523ab84a1790b6"
+    },
+    {
+      "workload": "synthetic-narrow-10-90001",
+      "source": "synthetic",
+      "topology": "narrow",
+      "size": 10,
+      "generator_seed": 90001,
+      "max_layer_width": 5,
+      "generator_definition": "max_layer_width=5",
+      "fingerprint": "a42b4e6ba8fc411beff31bd3fdb4fb831747ddb900c007205ee48d74f681c8bd"
+    },
+    {
+      "workload": "synthetic-narrow-10-90002",
+      "source": "synthetic",
+      "topology": "narrow",
+      "size": 10,
+      "generator_seed": 90002,
+      "max_layer_width": 5,
+      "generator_definition": "max_layer_width=5",
+      "fingerprint": "fd0ed82fab7e7f5b713852f08da6f7bab83fd99d96ea436375fff420f42ee3a0"
+    },
+    {
+      "workload": "montage-dev-10-1",
+      "source": "montage_dev",
+      "topology": "trace",
+      "size": 10,
+      "generator_seed": 1,
+      "fingerprint": "ceedbc60cfe55caeb3eee853fe504c3267d6612c08a6ec393122a415200b9609"
+    },
+    {
+      "workload": "synthetic-narrow-20-90000",
+      "source": "synthetic",
+      "topology": "narrow",
+      "size": 20,
+      "generator_seed": 90000,
+      "max_layer_width": 5,
+      "generator_definition": "max_layer_width=5",
+      "fingerprint": "8a4e01096913d6d31d6b6ece1d33fa76c1c15ce8bed339ccfe0df6cc8ef5e8c7"
+    },
+    {
+      "workload": "synthetic-narrow-20-90001",
+      "source": "synthetic",
+      "topology": "narrow",
+      "size": 20,
+      "generator_seed": 90001,
+      "max_layer_width": 5,
+      "generator_definition": "max_layer_width=5",
+      "fingerprint": "2511dc2bdb23c3c3c21b36a18dc639541c6c4e4300dc8742131619dbda6182d3"
+    },
+    {
+      "workload": "synthetic-narrow-20-90002",
+      "source": "synthetic",
+      "topology": "narrow",
+      "size": 20,
+      "generator_seed": 90002,
+      "max_layer_width": 5,
+      "generator_definition": "max_layer_width=5",
+      "fingerprint": "8e5fe65e2f6f494164e7a7242ff41205971f90f7508d2e2c6e3ce80453757261"
+    },
+    {
+      "workload": "synthetic-wide-20-90000",
+      "source": "synthetic",
+      "topology": "wide",
+      "size": 20,
+      "generator_seed": 90000,
+      "max_layer_width": 10,
+      "generator_definition": "max_layer_width=max(5, size // 2)",
+      "fingerprint": "e798870f1a46751b08b5d0ce7bcc69f0a3b5589af7abaca92fb33b43dc30778a"
+    },
+    {
+      "workload": "synthetic-wide-20-90001",
+      "source": "synthetic",
+      "topology": "wide",
+      "size": 20,
+      "generator_seed": 90001,
+      "max_layer_width": 10,
+      "generator_definition": "max_layer_width=max(5, size // 2)",
+      "fingerprint": "3b96d16b31fcd1b4944ea1212f9de44457d1917a91299989a253512b1d25f79f"
+    },
+    {
+      "workload": "synthetic-wide-20-90002",
+      "source": "synthetic",
+      "topology": "wide",
+      "size": 20,
+      "generator_seed": 90002,
+      "max_layer_width": 10,
+      "generator_definition": "max_layer_width=max(5, size // 2)",
+      "fingerprint": "3522116934ee88b69a5083cf675828192dd16bba3095a4d9122e08fe810b571d"
+    },
+    {
+      "workload": "montage-dev-20-1",
+      "source": "montage_dev",
+      "topology": "trace",
+      "size": 20,
+      "generator_seed": 1,
+      "fingerprint": "774c87a8077dd8ca667a0b764d8380b851608f2b9a2883d0fe88188d14a68af4"
+    },
+    {
+      "workload": "synthetic-narrow-30-90000",
+      "source": "synthetic",
+      "topology": "narrow",
+      "size": 30,
+      "generator_seed": 90000,
+      "max_layer_width": 5,
+      "generator_definition": "max_layer_width=5",
+      "fingerprint": "aed54ad081388fcf37ebbf9d4c764944c5aa5cdb7e64f4106267b8dabd884a14"
+    },
+    {
+      "workload": "synthetic-narrow-30-90001",
+      "source": "synthetic",
+      "topology": "narrow",
+      "size": 30,
+      "generator_seed": 90001,
+      "max_layer_width": 5,
+      "generator_definition": "max_layer_width=5",
+      "fingerprint": "910c53cff6a856261c703b8abf4d6e973d514ffb69911a6f526769138df92822"
+    },
+    {
+      "workload": "synthetic-narrow-30-90002",
+      "source": "synthetic",
+      "topology": "narrow",
+      "size": 30,
+      "generator_seed": 90002,
+      "max_layer_width": 5,
+      "generator_definition": "max_layer_width=5",
+      "fingerprint": "fd035c54f79303c0011edc4997b93ef3877265bd4768bdf368f62c2c6f6fbaea"
+    },
+    {
+      "workload": "synthetic-wide-30-90000",
+      "source": "synthetic",
+      "topology": "wide",
+      "size": 30,
+      "generator_seed": 90000,
+      "max_layer_width": 15,
+      "generator_definition": "max_layer_width=max(5, size // 2)",
+      "fingerprint": "f6b77a01c6f63ba8f6836554186849e0e415c0841ad0c6d69eecb90a25ad7caa"
+    },
+    {
+      "workload": "synthetic-wide-30-90001",
+      "source": "synthetic",
+      "topology": "wide",
+      "size": 30,
+      "generator_seed": 90001,
+      "max_layer_width": 15,
+      "generator_definition": "max_layer_width=max(5, size // 2)",
+      "fingerprint": "7282225dde9a164f816eb5ba3afe48572b9ddbfe2392801791a8bf4b39e7227e"
+    },
+    {
+      "workload": "synthetic-wide-30-90002",
+      "source": "synthetic",
+      "topology": "wide",
+      "size": 30,
+      "generator_seed": 90002,
+      "max_layer_width": 15,
+      "generator_definition": "max_layer_width=max(5, size // 2)",
+      "fingerprint": "4ce27d7775afd66651812efae6372cd797e12dfc773aaf02338692f96105ce12"
+    },
+    {
+      "workload": "montage-dev-30-1",
+      "source": "montage_dev",
+      "topology": "trace",
+      "size": 30,
+      "generator_seed": 1,
+      "fingerprint": "e7584f50ecf52c2474a5faec483a25842db082672362d70a20cb8cdfd372840b"
+    },
+    {
+      "workload": "synthetic-narrow-40-90000",
+      "source": "synthetic",
+      "topology": "narrow",
+      "size": 40,
+      "generator_seed": 90000,
+      "max_layer_width": 5,
+      "generator_definition": "max_layer_width=5",
+      "fingerprint": "bfad8b87155b40deef037d4b7c0cd8a02d25518f78c288f7c3d453b719382c81"
+    },
+    {
+      "workload": "synthetic-narrow-40-90001",
+      "source": "synthetic",
+      "topology": "narrow",
+      "size": 40,
+      "generator_seed": 90001,
+      "max_layer_width": 5,
+      "generator_definition": "max_layer_width=5",
+      "fingerprint": "2a9dbb9c06a8f6cf57ba71fabab489a279bf257be1c10e582625e44e2b0d4f8a"
+    },
+    {
+      "workload": "synthetic-narrow-40-90002",
+      "source": "synthetic",
+      "topology": "narrow",
+      "size": 40,
+      "generator_seed": 90002,
+      "max_layer_width": 5,
+      "generator_definition": "max_layer_width=5",
+      "fingerprint": "01820241c758dfe2890cf8a988d4efb0771719e1d9b2555d17516e3200792a27"
+    },
+    {
+      "workload": "synthetic-wide-40-90000",
+      "source": "synthetic",
+      "topology": "wide",
+      "size": 40,
+      "generator_seed": 90000,
+      "max_layer_width": 20,
+      "generator_definition": "max_layer_width=max(5, size // 2)",
+      "fingerprint": "5a3e2b19ea299734b326e2e28884505c688edf08a4150fb3b3ba7a23162c47cd"
+    },
+    {
+      "workload": "synthetic-wide-40-90001",
+      "source": "synthetic",
+      "topology": "wide",
+      "size": 40,
+      "generator_seed": 90001,
+      "max_layer_width": 20,
+      "generator_definition": "max_layer_width=max(5, size // 2)",
+      "fingerprint": "7e0c5454427648d52a58cd67dada0b91ae1cf8efc88d17f275a5749a3d74a705"
+    },
+    {
+      "workload": "synthetic-wide-40-90002",
+      "source": "synthetic",
+      "topology": "wide",
+      "size": 40,
+      "generator_seed": 90002,
+      "max_layer_width": 20,
+      "generator_definition": "max_layer_width=max(5, size // 2)",
+      "fingerprint": "72b43a62ac57f0d878d99ad96322c897ef6158733c820324006c082d99f4d555"
+    },
+    {
+      "workload": "montage-dev-40-1",
+      "source": "montage_dev",
+      "topology": "trace",
+      "size": 40,
+      "generator_seed": 1,
+      "fingerprint": "0080fa96e3e7d8cc458bc60d4d1d6c56eb23005f2687e9795021f048c83f04be"
+    },
+    {
+      "workload": "synthetic-narrow-50-90000",
+      "source": "synthetic",
+      "topology": "narrow",
+      "size": 50,
+      "generator_seed": 90000,
+      "max_layer_width": 5,
+      "generator_definition": "max_layer_width=5",
+      "fingerprint": "8ea1494113e7de92b9cec2855798b759a9ea41cab27b01a606839d8585be1f30"
+    },
+    {
+      "workload": "synthetic-narrow-50-90001",
+      "source": "synthetic",
+      "topology": "narrow",
+      "size": 50,
+      "generator_seed": 90001,
+      "max_layer_width": 5,
+      "generator_definition": "max_layer_width=5",
+      "fingerprint": "e04aced1ac4d019d35e16c787d46661a9e30429dc0bebbba51547b3113546a2c"
+    },
+    {
+      "workload": "synthetic-narrow-50-90002",
+      "source": "synthetic",
+      "topology": "narrow",
+      "size": 50,
+      "generator_seed": 90002,
+      "max_layer_width": 5,
+      "generator_definition": "max_layer_width=5",
+      "fingerprint": "66429d4848ec279964ee7bf47194a2a08db9774eca1da13427a1ba84ebdc4382"
+    },
+    {
+      "workload": "synthetic-wide-50-90000",
+      "source": "synthetic",
+      "topology": "wide",
+      "size": 50,
+      "generator_seed": 90000,
+      "max_layer_width": 25,
+      "generator_definition": "max_layer_width=max(5, size // 2)",
+      "fingerprint": "ed1b8bf17b0e5d9fc991e0f28091c8f3a6f130198ec444579cf7d750293606ae"
+    },
+    {
+      "workload": "synthetic-wide-50-90001",
+      "source": "synthetic",
+      "topology": "wide",
+      "size": 50,
+      "generator_seed": 90001,
+      "max_layer_width": 25,
+      "generator_definition": "max_layer_width=max(5, size // 2)",
+      "fingerprint": "6680ff52e614ee0a7b39e7d7ef283b6fd12b822f69fd34578eaf9a6eb197e638"
+    },
+    {
+      "workload": "synthetic-wide-50-90002",
+      "source": "synthetic",
+      "topology": "wide",
+      "size": 50,
+      "generator_seed": 90002,
+      "max_layer_width": 25,
+      "generator_definition": "max_layer_width=max(5, size // 2)",
+      "fingerprint": "7ff097bcef902ba065d572a7b587c8a15ed365501401aa7399018dae4b9f17e3"
+    },
+    {
+      "workload": "montage-dev-50-1",
+      "source": "montage_dev",
+      "topology": "trace",
+      "size": 50,
+      "generator_seed": 1,
+      "fingerprint": "e953fc0a0a6c638deb0da4c84ef3657ec63ee3525fe0f5bec97261b3202f5796"
+    }
+  ],
+  "provenance": {
+    "workflow_generator": "rl.workload_provider.synthetic_layered_dag",
+    "workflow_generator_sha256": "e49b0c7f9c28b4f9015fa9fd089ba1c18f96073a51d3558b4f00fc226f657977",
+    "montage_dev_source": "datasets/pegasus/montage.json",
+    "montage_dev_source_sha256": "dea50490fea75fc512d50469fcade29d27cec3b3b7a45b80422c86dd93092a08",
+    "montage_dev_extraction_seed": 1
+  }
+}

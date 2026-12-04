@@ -1,0 +1,17 @@
+{
+  "name": "phase10_development_validation_v1",
+  "status": "development only; not a final test",
+  "synthetic": {
+    "sizes": [10, 20, 30, 40, 50],
+    "seeds": [90000, 90001, 90002],
+    "topologies": {"narrow": "max_layer_width=5", "wide": "max_layer_width=max(5, size // 2)"},
+    "size_10_note": "The two width settings are both 5; each seed's 10-task DAG appears twice under distinct topology labels."
+  },
+  "montage_dev": {"sizes": [10, 20, 30, 40, 50], "extraction_seed": 1},
+  "observation_delays_seconds": [0, 5, 20],
+  "cases_per_policy": 105,
+  "resource_configuration": "configs/edge_cloud_pegasus_c_constrained.json",
+  "evaluation": "deterministic PPO, fixed identical cases and observation conditions for all policies",
+  "selection": "maximize count completed; among equal counts minimize mean completed makespan; earliest checkpoint wins exact ties",
+  "separation": "No held-out dataset or extracted held-out workload is read. Exact fingerprints are checked against reconstructed Phase 9 training workloads."
+}

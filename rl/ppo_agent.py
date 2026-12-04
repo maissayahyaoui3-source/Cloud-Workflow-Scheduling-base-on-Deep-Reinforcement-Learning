@@ -75,8 +75,17 @@ class PPOAgent:
             _, value = self.network.forward(candidate_features, global_features)
             return float(value.item())
 
-    def update(self, buffer: RolloutBuffer, bootstrap_value: float = 0.0) -> dict:
+    def update(
+        self,
+        buffer: RolloutBuffer,
+        bootstrap_value: float = 0.0,
+        complete_episodes: int = 1,
+    ) -> dict:
         cfg = self.config
+        if not buffer.transitions:
+            raise ValueError("PPO update requires at least one rollout transition")
+        if complete_episodes < 0:
+            raise ValueError("complete_episodes must be non-negative")
         advantages, returns = buffer.compute_returns_and_advantages(
             cfg.gamma, cfg.gae_lambda, bootstrap_value
         )
@@ -85,14 +94,15 @@ class PPOAgent:
             advantages_t = (advantages_t - advantages_t.mean()) / (advantages_t.std() + 1e-8)
         returns_t = torch.tensor(returns, dtype=torch.float32)
 
-        last_stats = {}
+        policy_losses, value_losses, entropies = [], [], []
+        approximate_kls, clip_fractions, grad_norms = [], [], []
         for _ in range(cfg.update_epochs):
-            policy_losses, value_losses, entropies, grad_norms = [], [], [], []
             for i, transition in enumerate(buffer.transitions):
                 log_prob, value, entropy = self.network.evaluate_actions(
                     transition.candidate_features, transition.global_features, transition.action_index
                 )
-                ratio = torch.exp(log_prob - transition.log_prob)
+                log_ratio = log_prob - transition.log_prob
+                ratio = torch.exp(log_ratio)
                 adv = advantages_t[i]
                 surr1 = ratio * adv
                 surr2 = torch.clamp(ratio, 1 - cfg.clip_eps, 1 + cfg.clip_eps) * adv
@@ -105,30 +115,52 @@ class PPOAgent:
                 grad_norm = nn.utils.clip_grad_norm_(self.network.parameters(), cfg.max_grad_norm)
                 self.optimizer.step()
 
-                policy_losses.append(policy_loss.item())
-                value_losses.append(value_loss.item())
-                entropies.append(entropy.item())
+                policy_losses.append(float(policy_loss.detach()))
+                value_losses.append(float(value_loss.detach()))
+                entropies.append(float(entropy.detach()))
+                approximate_kls.append(float((ratio - 1.0 - log_ratio).detach()))
+                clip_fractions.append(float((torch.abs(ratio - 1.0) > cfg.clip_eps).float()))
                 grad_norms.append(float(grad_norm))
-            last_stats = {
-                "policy_loss": sum(policy_losses) / len(policy_losses),
-                "value_loss": sum(value_losses) / len(value_losses),
-                "entropy": sum(entropies) / len(entropies),
-                "grad_norm": sum(grad_norms) / len(grad_norms),
-            }
-        return last_stats
+
+        return {
+            "policy_loss": sum(policy_losses) / len(policy_losses),
+            "value_loss": sum(value_losses) / len(value_losses),
+            "entropy": sum(entropies) / len(entropies),
+            "approx_kl": sum(approximate_kls) / len(approximate_kls),
+            "clip_fraction": sum(clip_fractions) / len(clip_fractions),
+            "grad_norm": sum(grad_norms) / len(grad_norms),
+            "learning_rate": float(self.optimizer.param_groups[0]["lr"]),
+            "rollout_transitions": len(buffer.transitions),
+            "complete_episodes": complete_episodes,
+        }
 
     def save(self, path: str):
+        import random
+
         torch.save({
             "model_state_dict": self.network.state_dict(),
             "optimizer_state_dict": self.optimizer.state_dict(),
             "feature_dim": self.network.feature_dim,
             "global_dim": self.network.global_dim,
+            "torch_rng_state": torch.random.get_rng_state(),
+            "python_rng_state": repr(random.getstate()),
         }, path)
 
     @classmethod
-    def load(cls, path: str, config: PPOConfig = None, seed: int = 0) -> "PPOAgent":
+    def load(
+        cls, path: str, config: PPOConfig = None, seed: int = 0,
+        restore_rng: bool = False,
+    ) -> "PPOAgent":
+        import ast
+        import random
+
         checkpoint = torch.load(path, weights_only=True)
         agent = cls(checkpoint["feature_dim"], checkpoint["global_dim"], config, seed)
         agent.network.load_state_dict(checkpoint["model_state_dict"])
         agent.optimizer.load_state_dict(checkpoint["optimizer_state_dict"])
+        if restore_rng:
+            if "torch_rng_state" not in checkpoint or "python_rng_state" not in checkpoint:
+                raise ValueError("Checkpoint does not contain restorable RNG states")
+            torch.random.set_rng_state(checkpoint["torch_rng_state"])
+            random.setstate(ast.literal_eval(checkpoint["python_rng_state"]))
         return agent

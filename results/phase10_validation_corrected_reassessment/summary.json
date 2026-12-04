@@ -1,0 +1,131 @@
+{
+  "validation_manifest": "C:\\Users\\myahyaoui\\Desktop\\cloud\\Cloud-Workflow-Scheduling-base-on-Deep-Reinforcement-Learning\\configs\\phase10_validation_corrected.json",
+  "validation_manifest_sha256": "009aff8b2eb3a08dfefa9d3026fb7dcfc3c9c171be3004ddf920610eb359299c",
+  "workload_count": 32,
+  "case_count": 96,
+  "policies": {
+    "fcfs": {
+      "cases": 96,
+      "completed": 96,
+      "completion_rate": 1.0,
+      "truncated": 0,
+      "mean_makespan_completed": 76.63357678217592
+    },
+    "sjf": {
+      "cases": 96,
+      "completed": 96,
+      "completion_rate": 1.0,
+      "truncated": 0,
+      "mean_makespan_completed": 79.05710568916454
+    },
+    "independent_fcfs_min_finish": {
+      "cases": 96,
+      "completed": 96,
+      "completion_rate": 1.0,
+      "truncated": 0,
+      "mean_makespan_completed": 74.28493770069207
+    },
+    "independent_sjf_min_finish": {
+      "cases": 96,
+      "completed": 96,
+      "completion_rate": 1.0,
+      "truncated": 0,
+      "mean_makespan_completed": 78.21541562924166
+    },
+    "joint_min_finish": {
+      "cases": 96,
+      "completed": 96,
+      "completion_rate": 1.0,
+      "truncated": 0,
+      "mean_makespan_completed": 78.21541562924166
+    },
+    "random_feasible_phase10b": {
+      "cases": 96,
+      "completed": 96,
+      "completion_rate": 1.0,
+      "truncated": 0,
+      "mean_makespan_completed": 94.96923282779734
+    },
+    "ppo_1234_best": {
+      "cases": 96,
+      "completed": 96,
+      "completion_rate": 1.0,
+      "truncated": 0,
+      "mean_makespan_completed": 71.269806736734
+    },
+    "ppo_1234_last": {
+      "cases": 96,
+      "completed": 96,
+      "completion_rate": 1.0,
+      "truncated": 0,
+      "mean_makespan_completed": 106.14972699396719
+    },
+    "ppo_2345_best": {
+      "cases": 96,
+      "completed": 96,
+      "completion_rate": 1.0,
+      "truncated": 0,
+      "mean_makespan_completed": 77.36521711488096
+    },
+    "ppo_2345_last": {
+      "cases": 96,
+      "completed": 96,
+      "completion_rate": 1.0,
+      "truncated": 0,
+      "mean_makespan_completed": 105.60626274630145
+    },
+    "ppo_3456_best": {
+      "cases": 96,
+      "completed": 96,
+      "completion_rate": 1.0,
+      "truncated": 0,
+      "mean_makespan_completed": 71.50137725006786
+    },
+    "ppo_3456_last": {
+      "cases": 96,
+      "completed": 96,
+      "completion_rate": 1.0,
+      "truncated": 0,
+      "mean_makespan_completed": 86.36003457276125
+    }
+  },
+  "ppo_comparisons": {
+    "ppo_1234_best": {
+      "strongest_heuristic": "independent_fcfs_min_finish",
+      "paired_cases": 96,
+      "mean_paired_difference_seconds": -3.0151309639580677,
+      "improvement_percent_vs_strongest_heuristic": 4.058872575361911
+    },
+    "ppo_1234_last": {
+      "strongest_heuristic": "independent_fcfs_min_finish",
+      "paired_cases": 96,
+      "mean_paired_difference_seconds": 31.86478929327513,
+      "improvement_percent_vs_strongest_heuristic": -42.89535709333746
+    },
+    "ppo_2345_best": {
+      "strongest_heuristic": "independent_fcfs_min_finish",
+      "paired_cases": 96,
+      "mean_paired_difference_seconds": 3.0802794141888894,
+      "improvement_percent_vs_strongest_heuristic": -4.14657332903733
+    },
+    "ppo_2345_last": {
+      "strongest_heuristic": "independent_fcfs_min_finish",
+      "paired_cases": 96,
+      "mean_paired_difference_seconds": 31.32132504560939,
+      "improvement_percent_vs_strongest_heuristic": -42.163762957988695
+    },
+    "ppo_3456_best": {
+      "strongest_heuristic": "independent_fcfs_min_finish",
+      "paired_cases": 96,
+      "mean_paired_difference_seconds": -2.7835604506242047,
+      "improvement_percent_vs_strongest_heuristic": 3.747139779317975
+    },
+    "ppo_3456_last": {
+      "strongest_heuristic": "independent_fcfs_min_finish",
+      "paired_cases": 96,
+      "mean_paired_difference_seconds": 12.075096872069178,
+      "improvement_percent_vs_strongest_heuristic": -16.255108028389294
+    }
+  },
+  "cache_policy": "No Phase 10 historical per-case scores were reused: the prior candidate generator consulted actual dynamic resources and is not equivalent under delayed observations."
+}
