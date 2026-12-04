@@ -1,0 +1,377 @@
+{
+  "protocol": "C_decay",
+  "selection_data": "fixed development validation only",
+  "selection_rule": "maximum completed cases; minimum completed mean; earliest episode tie",
+  "all_training_seeds": [
+    1234,
+    2345,
+    3456
+  ],
+  "last_checkpoint_sensitivity": false,
+  "feature_normalization": {
+    "implementation": {
+      "path": "rl/features.py",
+      "sha256": "a9ba0d594033eae2cc1f7190bbc11e412a89f4a39738d6f460d015143c299a89"
+    },
+    "fit_on_held_out": false,
+    "duration_reference": 300.0,
+    "payload_reference": 50000000.0,
+    "time_reference": 600.0,
+    "task_features": [
+      "duration_norm",
+      "cpu_norm",
+      "memory_norm",
+      "dag_level_norm",
+      "num_parents_norm",
+      "num_children_norm",
+      "downstream_work_norm",
+      "upward_rank_norm",
+      "incoming_payload_norm"
+    ],
+    "node_features": [
+      "observed_cpu_frac",
+      "observed_memory_frac",
+      "cpu_capacity_norm",
+      "memory_capacity_norm",
+      "speed_norm",
+      "is_cloud",
+      "observation_age_norm"
+    ],
+    "pair_features": [
+      "exec_duration_norm",
+      "comm_cost_norm",
+      "estimated_finish_norm",
+      "cpu_pressure",
+      "memory_pressure",
+      "tier_match"
+    ],
+    "global_features": [
+      "time_norm",
+      "fraction_completed",
+      "num_ready_norm",
+      "fraction_remaining"
+    ],
+    "note": "All scaling, capacity divisions and clipping remain exactly in hashed features.py."
+  },
+  "models": [
+    {
+      "seed": 1234,
+      "selected_episode": 575,
+      "development_validation": {
+        "cases": 96,
+        "completed": 96,
+        "completion_rate": 1.0,
+        "truncated": 0,
+        "mean_makespan_completed": 77.25413886482711
+      },
+      "checkpoint": {
+        "path": "results/phase10_ablations/campaign_20261204T130620149819Z_462faf24/C_decay/seed_1234_20261204T141620037286Z_2c8005ec/best.pt",
+        "sha256": "3284c4fcc1ee57cae6f90d6874ec2f3a4911f7e65e55c4901b2b700e26f95f19"
+      },
+      "parameter_sha256": "79f642371bbf7b044349ac027765a64816b30b87b7a5d3b650545416ca0ea5aa",
+      "training_source_commit": "d70564fe29b377cba8c9628d2df93b1762267362",
+      "training_source_sha256": {
+        "run_phase10_ablations.py": "f5ff19b7177ac82dfc583a9184f5b9aa5155e13d1771a344ca4bf9bd9d0456a7",
+        "train_full_ppo.py": "cad4fff63e59a7c23e9885f96c3f5f0f73743afbe4b82c1892d4526a76524bc0",
+        "Envs/edge_cloud_rl_env.py": "fe39de13ebce6a3872a652a3aa0f14f7e134e179b9c402b2f0628a6472e6f852",
+        "Envs/edge_cloud_simulator.py": "d2fca5cea68c15e7949338490e8c8e3c93a01c6946cee9e1ee6ab1f75fe341a6",
+        "rl/features.py": "a9ba0d594033eae2cc1f7190bbc11e412a89f4a39738d6f460d015143c299a89",
+        "rl/actor_critic.py": "02f9b20ba671eed6f0a79bcbbfcc527ab36d9f10a6df748ccda52d9ed918873c",
+        "rl/ppo_agent.py": "548e6a7e73d00efd06958b45e94b3f10902ca7c58dd1018a815a0bbb94b0fcb3",
+        "rl/rollout_buffer.py": "c47f085481b3ef6642517fe813b7502ab062b12cc33f32ac7006b0079e51fd6e",
+        "rl/baselines.py": "0284459bdec66cd33c22aa4165fe01d9194f997f2f291841c74e75015d160719",
+        "rl/workload_provider.py": "e49b0c7f9c28b4f9015fa9fd089ba1c18f96073a51d3558b4f00fc226f657977",
+        "rl/phase10_validation.py": "d3007c197a01e88125e53df36e660682f0f045f7db68c90a9ae1bb2ccad39044",
+        "rl/experiment_provenance.py": "f5159bfa04e341cddda87d9dfc28200fc23e2da3be3452bdc5c69f7aa964f799"
+      },
+      "training_configuration_sha256": {
+        "configs\\phase10_ablation_plan.json": "c985532f441f9c551119625b451abbc56c21fb05584c6acbf9a06b3eaa7792ec",
+        "configs\\ppo_full_training.json": "4b4575a7edad91f81a69da689deced5f8b863e7a3e57959d87d0e1006d71af52",
+        "configs\\phase10_validation.json": "be624952f47a206d63f19d83e8006d1f83590a69895c076af8314e2e3a8d4958",
+        "configs\\phase10_validation_corrected.json": "009aff8b2eb3a08dfefa9d3026fb7dcfc3c9c171be3004ddf920610eb359299c",
+        "configs\\edge_cloud_pegasus_c_constrained.json": "a73874494f2615b398fde2be74cffb373858c55a761280a8b823f8869da66617",
+        "effective_configuration.json": "f1cb81a6093d2b6bb00cad2622b35d00deb6cf766bd02047bdf481a062069677"
+      },
+      "effective_configuration": {
+        "arm_definition": {
+          "curriculum": "phase9_original",
+          "learning_rate": "linear 0.0003 to 0.00003 over 1000 episodes",
+          "target_kl": null
+        },
+        "hyperparameters": {
+          "learning_rate": 0.0003,
+          "gamma": 0.99,
+          "gae_lambda": 0.95,
+          "clip_eps": 0.2,
+          "value_coef": 0.5,
+          "entropy_coef": 0.01,
+          "max_grad_norm": 0.5,
+          "update_epochs": 4,
+          "normalize_advantages": true,
+          "hidden_dim": 64,
+          "comment_hidden_dim": "Unchanged from Phase 8 ActorCritic (HIDDEN_DIM=64); feature_dim/global_dim are derived automatically from rl/features.py, not hardcoded.",
+          "comment_gamma": "gamma=0.99 slightly discounts long-horizon credit assignment; for a pure makespan-minimization objective gamma=1.0 would be the exact analogue of Task 6's 'sum(raw_rewards) == -makespan' property for ALL partial returns, not just gamma=1 full-episode sums. gamma=0.99 is kept (not 1.0) because PPO's value function is easier to fit with a finite discount and episodes here are short (tens to low hundreds of steps) so the discount bias on episode-level ordering is small; this is a documented design choice, not claimed to be exact makespan optimization at the per-step level.",
+          "reward_scale": 1.0,
+          "comment_reward_scale": "No reward normalization applied (Task 6: avoid introducing evaluation leakage via statistics fit on any particular workload set); raw -(elapsed time) reward is used directly, consistent with the validated sum(raw_rewards) == -makespan property."
+        },
+        "curriculum": "phase9_original",
+        "learning_rate_schedule": "linear 0.0003 to 0.00003 over 1000 episodes",
+        "target_kl": null,
+        "controlled_variables": [
+          "Actor-Critic architecture and feature construction",
+          "reward, gamma, GAE lambda, clip epsilon, optimizer and update epochs",
+          "reference resource configuration and observation-delay set",
+          "fixed corrected development validation workloads and policy baselines",
+          "one independently reset episode per PPO update",
+          "deterministic validation and completion-first checkpoint ranking"
+        ]
+      },
+      "evidence": [
+        {
+          "path": "results/phase10_ablations/campaign_20261204T130620149819Z_462faf24/C_decay/seed_1234_20261204T141620037286Z_2c8005ec/validation_log.json",
+          "sha256": "d2305f812506c6be4ea39dc17a4513b787796be0dc40c887e86c304cacdf413d"
+        },
+        {
+          "path": "results/phase10_ablations/campaign_20261204T130620149819Z_462faf24/C_decay/seed_1234_20261204T141620037286Z_2c8005ec/run_summary.json",
+          "sha256": "03001ec7d1bc956523af51cf1af279d35483c0dd0ed7c957f23683ca29a0b312"
+        },
+        {
+          "path": "results/phase10_ablations/campaign_20261204T130620149819Z_462faf24/C_decay/seed_1234_20261204T141620037286Z_2c8005ec/pre_execution_metadata.json",
+          "sha256": "a8a1b3428f4fc79440318bf9c190454a9b281c2e7bae45862ec15c9aed943cf5"
+        },
+        {
+          "path": "results/phase10_ablations/campaign_20261204T130620149819Z_462faf24/C_decay/seed_1234_20261204T141620037286Z_2c8005ec/effective_configuration.json",
+          "sha256": "f1cb81a6093d2b6bb00cad2622b35d00deb6cf766bd02047bdf481a062069677"
+        },
+        {
+          "path": "results/phase10_ablations/campaign_20261204T130620149819Z_462faf24/C_decay/seed_1234_20261204T141620037286Z_2c8005ec/training_workloads.json",
+          "sha256": "aaf1c4381275e0758fa1530334ce7b8b108867e81bcea2721679fcb581ae6c13"
+        }
+      ],
+      "architecture": {
+        "name": "ActorCritic",
+        "hidden_dim": 64,
+        "activation": "ReLU",
+        "candidate_feature_dim": 22,
+        "global_feature_dim": 4,
+        "parameter_count": 10434,
+        "actor": "shared pair MLP(26,64,64), Linear(64,1), deterministic first argmax",
+        "critic": "mean candidate pooling, MLP(68,64,1)"
+      }
+    },
+    {
+      "seed": 2345,
+      "selected_episode": 225,
+      "development_validation": {
+        "cases": 96,
+        "completed": 96,
+        "completion_rate": 1.0,
+        "truncated": 0,
+        "mean_makespan_completed": 73.833657761541
+      },
+      "checkpoint": {
+        "path": "results/phase10_ablations/campaign_20261204T130620149819Z_462faf24/C_decay/seed_2345_20261204T142401933058Z_7ef4cb39/best.pt",
+        "sha256": "8efad13ed355df0da9fb97dcb794334f61b7c7aa00e891fac181f89e43b83855"
+      },
+      "parameter_sha256": "6def987296723c506e4d1d54e49eb02aa34aa133c779c1660e4dae82528bde19",
+      "training_source_commit": "d70564fe29b377cba8c9628d2df93b1762267362",
+      "training_source_sha256": {
+        "run_phase10_ablations.py": "f5ff19b7177ac82dfc583a9184f5b9aa5155e13d1771a344ca4bf9bd9d0456a7",
+        "train_full_ppo.py": "cad4fff63e59a7c23e9885f96c3f5f0f73743afbe4b82c1892d4526a76524bc0",
+        "Envs/edge_cloud_rl_env.py": "fe39de13ebce6a3872a652a3aa0f14f7e134e179b9c402b2f0628a6472e6f852",
+        "Envs/edge_cloud_simulator.py": "d2fca5cea68c15e7949338490e8c8e3c93a01c6946cee9e1ee6ab1f75fe341a6",
+        "rl/features.py": "a9ba0d594033eae2cc1f7190bbc11e412a89f4a39738d6f460d015143c299a89",
+        "rl/actor_critic.py": "02f9b20ba671eed6f0a79bcbbfcc527ab36d9f10a6df748ccda52d9ed918873c",
+        "rl/ppo_agent.py": "548e6a7e73d00efd06958b45e94b3f10902ca7c58dd1018a815a0bbb94b0fcb3",
+        "rl/rollout_buffer.py": "c47f085481b3ef6642517fe813b7502ab062b12cc33f32ac7006b0079e51fd6e",
+        "rl/baselines.py": "0284459bdec66cd33c22aa4165fe01d9194f997f2f291841c74e75015d160719",
+        "rl/workload_provider.py": "e49b0c7f9c28b4f9015fa9fd089ba1c18f96073a51d3558b4f00fc226f657977",
+        "rl/phase10_validation.py": "d3007c197a01e88125e53df36e660682f0f045f7db68c90a9ae1bb2ccad39044",
+        "rl/experiment_provenance.py": "f5159bfa04e341cddda87d9dfc28200fc23e2da3be3452bdc5c69f7aa964f799"
+      },
+      "training_configuration_sha256": {
+        "configs\\phase10_ablation_plan.json": "c985532f441f9c551119625b451abbc56c21fb05584c6acbf9a06b3eaa7792ec",
+        "configs\\ppo_full_training.json": "4b4575a7edad91f81a69da689deced5f8b863e7a3e57959d87d0e1006d71af52",
+        "configs\\phase10_validation.json": "be624952f47a206d63f19d83e8006d1f83590a69895c076af8314e2e3a8d4958",
+        "configs\\phase10_validation_corrected.json": "009aff8b2eb3a08dfefa9d3026fb7dcfc3c9c171be3004ddf920610eb359299c",
+        "configs\\edge_cloud_pegasus_c_constrained.json": "a73874494f2615b398fde2be74cffb373858c55a761280a8b823f8869da66617",
+        "effective_configuration.json": "f1cb81a6093d2b6bb00cad2622b35d00deb6cf766bd02047bdf481a062069677"
+      },
+      "effective_configuration": {
+        "arm_definition": {
+          "curriculum": "phase9_original",
+          "learning_rate": "linear 0.0003 to 0.00003 over 1000 episodes",
+          "target_kl": null
+        },
+        "hyperparameters": {
+          "learning_rate": 0.0003,
+          "gamma": 0.99,
+          "gae_lambda": 0.95,
+          "clip_eps": 0.2,
+          "value_coef": 0.5,
+          "entropy_coef": 0.01,
+          "max_grad_norm": 0.5,
+          "update_epochs": 4,
+          "normalize_advantages": true,
+          "hidden_dim": 64,
+          "comment_hidden_dim": "Unchanged from Phase 8 ActorCritic (HIDDEN_DIM=64); feature_dim/global_dim are derived automatically from rl/features.py, not hardcoded.",
+          "comment_gamma": "gamma=0.99 slightly discounts long-horizon credit assignment; for a pure makespan-minimization objective gamma=1.0 would be the exact analogue of Task 6's 'sum(raw_rewards) == -makespan' property for ALL partial returns, not just gamma=1 full-episode sums. gamma=0.99 is kept (not 1.0) because PPO's value function is easier to fit with a finite discount and episodes here are short (tens to low hundreds of steps) so the discount bias on episode-level ordering is small; this is a documented design choice, not claimed to be exact makespan optimization at the per-step level.",
+          "reward_scale": 1.0,
+          "comment_reward_scale": "No reward normalization applied (Task 6: avoid introducing evaluation leakage via statistics fit on any particular workload set); raw -(elapsed time) reward is used directly, consistent with the validated sum(raw_rewards) == -makespan property."
+        },
+        "curriculum": "phase9_original",
+        "learning_rate_schedule": "linear 0.0003 to 0.00003 over 1000 episodes",
+        "target_kl": null,
+        "controlled_variables": [
+          "Actor-Critic architecture and feature construction",
+          "reward, gamma, GAE lambda, clip epsilon, optimizer and update epochs",
+          "reference resource configuration and observation-delay set",
+          "fixed corrected development validation workloads and policy baselines",
+          "one independently reset episode per PPO update",
+          "deterministic validation and completion-first checkpoint ranking"
+        ]
+      },
+      "evidence": [
+        {
+          "path": "results/phase10_ablations/campaign_20261204T130620149819Z_462faf24/C_decay/seed_2345_20261204T142401933058Z_7ef4cb39/validation_log.json",
+          "sha256": "141f4a0c8f93a2fd893585e285e7b45b0c5a28e28e8333803e68d51816ab7453"
+        },
+        {
+          "path": "results/phase10_ablations/campaign_20261204T130620149819Z_462faf24/C_decay/seed_2345_20261204T142401933058Z_7ef4cb39/run_summary.json",
+          "sha256": "609903d2bf5e02ac154a5664c4ebed2d0f4f06371fbd2235e2208201d8c2d03e"
+        },
+        {
+          "path": "results/phase10_ablations/campaign_20261204T130620149819Z_462faf24/C_decay/seed_2345_20261204T142401933058Z_7ef4cb39/pre_execution_metadata.json",
+          "sha256": "af25690aa3949759bfc8301c21a17e0e98ef0763b8acf46604d3480f84d7e98f"
+        },
+        {
+          "path": "results/phase10_ablations/campaign_20261204T130620149819Z_462faf24/C_decay/seed_2345_20261204T142401933058Z_7ef4cb39/effective_configuration.json",
+          "sha256": "f1cb81a6093d2b6bb00cad2622b35d00deb6cf766bd02047bdf481a062069677"
+        },
+        {
+          "path": "results/phase10_ablations/campaign_20261204T130620149819Z_462faf24/C_decay/seed_2345_20261204T142401933058Z_7ef4cb39/training_workloads.json",
+          "sha256": "b983f017f13f361fbfe11720acb2b64bc0485efeba2a7cb37c431001879d87ae"
+        }
+      ],
+      "architecture": {
+        "name": "ActorCritic",
+        "hidden_dim": 64,
+        "activation": "ReLU",
+        "candidate_feature_dim": 22,
+        "global_feature_dim": 4,
+        "parameter_count": 10434,
+        "actor": "shared pair MLP(26,64,64), Linear(64,1), deterministic first argmax",
+        "critic": "mean candidate pooling, MLP(68,64,1)"
+      }
+    },
+    {
+      "seed": 3456,
+      "selected_episode": 550,
+      "development_validation": {
+        "cases": 96,
+        "completed": 96,
+        "completion_rate": 1.0,
+        "truncated": 0,
+        "mean_makespan_completed": 72.53731290520649
+      },
+      "checkpoint": {
+        "path": "results/phase10_ablations/campaign_20261204T130620149819Z_462faf24/C_decay/seed_3456_20261204T143157086447Z_51733ba9/best.pt",
+        "sha256": "93da7ef1946ee46e8241010aa4902222c7e20bfa23b03b2c210ec64107432f5c"
+      },
+      "parameter_sha256": "37baa29884d4efdf3db696386b5c7adc56d36ddf6a8e6dfe9282896fe7d4e035",
+      "training_source_commit": "d70564fe29b377cba8c9628d2df93b1762267362",
+      "training_source_sha256": {
+        "run_phase10_ablations.py": "f5ff19b7177ac82dfc583a9184f5b9aa5155e13d1771a344ca4bf9bd9d0456a7",
+        "train_full_ppo.py": "cad4fff63e59a7c23e9885f96c3f5f0f73743afbe4b82c1892d4526a76524bc0",
+        "Envs/edge_cloud_rl_env.py": "fe39de13ebce6a3872a652a3aa0f14f7e134e179b9c402b2f0628a6472e6f852",
+        "Envs/edge_cloud_simulator.py": "d2fca5cea68c15e7949338490e8c8e3c93a01c6946cee9e1ee6ab1f75fe341a6",
+        "rl/features.py": "a9ba0d594033eae2cc1f7190bbc11e412a89f4a39738d6f460d015143c299a89",
+        "rl/actor_critic.py": "02f9b20ba671eed6f0a79bcbbfcc527ab36d9f10a6df748ccda52d9ed918873c",
+        "rl/ppo_agent.py": "548e6a7e73d00efd06958b45e94b3f10902ca7c58dd1018a815a0bbb94b0fcb3",
+        "rl/rollout_buffer.py": "c47f085481b3ef6642517fe813b7502ab062b12cc33f32ac7006b0079e51fd6e",
+        "rl/baselines.py": "0284459bdec66cd33c22aa4165fe01d9194f997f2f291841c74e75015d160719",
+        "rl/workload_provider.py": "e49b0c7f9c28b4f9015fa9fd089ba1c18f96073a51d3558b4f00fc226f657977",
+        "rl/phase10_validation.py": "d3007c197a01e88125e53df36e660682f0f045f7db68c90a9ae1bb2ccad39044",
+        "rl/experiment_provenance.py": "f5159bfa04e341cddda87d9dfc28200fc23e2da3be3452bdc5c69f7aa964f799"
+      },
+      "training_configuration_sha256": {
+        "configs\\phase10_ablation_plan.json": "c985532f441f9c551119625b451abbc56c21fb05584c6acbf9a06b3eaa7792ec",
+        "configs\\ppo_full_training.json": "4b4575a7edad91f81a69da689deced5f8b863e7a3e57959d87d0e1006d71af52",
+        "configs\\phase10_validation.json": "be624952f47a206d63f19d83e8006d1f83590a69895c076af8314e2e3a8d4958",
+        "configs\\phase10_validation_corrected.json": "009aff8b2eb3a08dfefa9d3026fb7dcfc3c9c171be3004ddf920610eb359299c",
+        "configs\\edge_cloud_pegasus_c_constrained.json": "a73874494f2615b398fde2be74cffb373858c55a761280a8b823f8869da66617",
+        "effective_configuration.json": "f1cb81a6093d2b6bb00cad2622b35d00deb6cf766bd02047bdf481a062069677"
+      },
+      "effective_configuration": {
+        "arm_definition": {
+          "curriculum": "phase9_original",
+          "learning_rate": "linear 0.0003 to 0.00003 over 1000 episodes",
+          "target_kl": null
+        },
+        "hyperparameters": {
+          "learning_rate": 0.0003,
+          "gamma": 0.99,
+          "gae_lambda": 0.95,
+          "clip_eps": 0.2,
+          "value_coef": 0.5,
+          "entropy_coef": 0.01,
+          "max_grad_norm": 0.5,
+          "update_epochs": 4,
+          "normalize_advantages": true,
+          "hidden_dim": 64,
+          "comment_hidden_dim": "Unchanged from Phase 8 ActorCritic (HIDDEN_DIM=64); feature_dim/global_dim are derived automatically from rl/features.py, not hardcoded.",
+          "comment_gamma": "gamma=0.99 slightly discounts long-horizon credit assignment; for a pure makespan-minimization objective gamma=1.0 would be the exact analogue of Task 6's 'sum(raw_rewards) == -makespan' property for ALL partial returns, not just gamma=1 full-episode sums. gamma=0.99 is kept (not 1.0) because PPO's value function is easier to fit with a finite discount and episodes here are short (tens to low hundreds of steps) so the discount bias on episode-level ordering is small; this is a documented design choice, not claimed to be exact makespan optimization at the per-step level.",
+          "reward_scale": 1.0,
+          "comment_reward_scale": "No reward normalization applied (Task 6: avoid introducing evaluation leakage via statistics fit on any particular workload set); raw -(elapsed time) reward is used directly, consistent with the validated sum(raw_rewards) == -makespan property."
+        },
+        "curriculum": "phase9_original",
+        "learning_rate_schedule": "linear 0.0003 to 0.00003 over 1000 episodes",
+        "target_kl": null,
+        "controlled_variables": [
+          "Actor-Critic architecture and feature construction",
+          "reward, gamma, GAE lambda, clip epsilon, optimizer and update epochs",
+          "reference resource configuration and observation-delay set",
+          "fixed corrected development validation workloads and policy baselines",
+          "one independently reset episode per PPO update",
+          "deterministic validation and completion-first checkpoint ranking"
+        ]
+      },
+      "evidence": [
+        {
+          "path": "results/phase10_ablations/campaign_20261204T130620149819Z_462faf24/C_decay/seed_3456_20261204T143157086447Z_51733ba9/validation_log.json",
+          "sha256": "89d8d2b80baeed7ef7c031a5688eb820bb107b3e402814790332684f659821be"
+        },
+        {
+          "path": "results/phase10_ablations/campaign_20261204T130620149819Z_462faf24/C_decay/seed_3456_20261204T143157086447Z_51733ba9/run_summary.json",
+          "sha256": "b197f0090a7a7c332e84b1286c2e6a2df6106a5c3de119c43ae5eba9ea8fe8cf"
+        },
+        {
+          "path": "results/phase10_ablations/campaign_20261204T130620149819Z_462faf24/C_decay/seed_3456_20261204T143157086447Z_51733ba9/pre_execution_metadata.json",
+          "sha256": "5f9b08857dbcd766c6bd7b919779c76a7ea0e4046a6fa63d561b497999f3cec1"
+        },
+        {
+          "path": "results/phase10_ablations/campaign_20261204T130620149819Z_462faf24/C_decay/seed_3456_20261204T143157086447Z_51733ba9/effective_configuration.json",
+          "sha256": "f1cb81a6093d2b6bb00cad2622b35d00deb6cf766bd02047bdf481a062069677"
+        },
+        {
+          "path": "results/phase10_ablations/campaign_20261204T130620149819Z_462faf24/C_decay/seed_3456_20261204T143157086447Z_51733ba9/training_workloads.json",
+          "sha256": "2fe3efb828ff8b5c5815d95a66898d4fb98f126e22d4a4c17e72ea1487e34658"
+        }
+      ],
+      "architecture": {
+        "name": "ActorCritic",
+        "hidden_dim": 64,
+        "activation": "ReLU",
+        "candidate_feature_dim": 22,
+        "global_feature_dim": 4,
+        "parameter_count": 10434,
+        "actor": "shared pair MLP(26,64,64), Linear(64,1), deterministic first argmax",
+        "critic": "mean candidate pooling, MLP(68,64,1)"
+      }
+    }
+  ],
+  "phase10c_analysis": {
+    "path": "results/phase10c_analysis/campaign_20261204T130620149819Z_462faf24/scientific_comparison.json",
+    "sha256": "3cfddbe106b2939af7bed5c2d140500a4e3751fdb0f9129798d4e5c3b7969fd9"
+  }
+}
