@@ -1,0 +1,117 @@
+{
+  "family": "1000genome",
+  "source_instance": "1000genome-chameleon-10ch-100k-001.json",
+  "source_dataset_sha256": "c6c6df92ab866e31061c7d19ac2a7c10a9819fb1b126abf6b808fc5fe55c2c2c",
+  "workload_id": "1000genome/1000genome-chameleon-10ch-100k-001/target10",
+  "workflow_fingerprint": "a61d0178e5c12f2d3ead4d4e2f4255e737a07207fb0b848182cf0f5c74c9a8bf",
+  "task_count": 10,
+  "target_task_count": 10,
+  "dag_depth": 2,
+  "resource_configuration": "B_intermediate",
+  "observation_delay": 0,
+  "observation_mode": "observed_only_admission",
+  "policy": "sjf",
+  "ppo_seed": null,
+  "checkpoint_sha256": null,
+  "parameter_sha256_before": null,
+  "parameter_sha256_after": null,
+  "random_policy_seed": null,
+  "makespan": 202.8897409142857,
+  "simulation_time": 202.8897409142857,
+  "completed_tasks": 10,
+  "completion_rate": 1.0,
+  "completed": true,
+  "terminated": true,
+  "truncated": false,
+  "failure_reason": null,
+  "mean_active_cpu_utilization": 0.3847573884913331,
+  "mean_active_memory_utilization": 0.20774957465500746,
+  "active_node_utilization": {
+    "edge-a": {
+      "active_seconds": 185.2942857142857,
+      "cpu": 0.4959109334363047,
+      "memory": 0.1326216596352709
+    },
+    "cloud-a": {
+      "active_seconds": 65.622,
+      "cpu": 0.27360384354636147,
+      "memory": 0.282877489674744
+    }
+  },
+  "native_node_utilization": {
+    "edge-a": {
+      "cpu": 0.452903442899092,
+      "memory": 0.1211201492082459
+    },
+    "edge-b": {
+      "cpu": 0.0,
+      "memory": 0.0
+    },
+    "cloud-a": {
+      "cpu": 0.0884935400887741,
+      "memory": 0.09149297812587927
+    }
+  },
+  "edge_tasks": 1,
+  "cloud_tasks": 9,
+  "placements": {
+    "sifting_ID0000120": "cloud-a",
+    "individuals_merge_ID0000119": "cloud-a",
+    "mutation_overlap_ID0000249": "cloud-a",
+    "mutation_overlap_ID0000257": "cloud-a",
+    "mutation_overlap_ID0000259": "cloud-a",
+    "mutation_overlap_ID0000251": "cloud-a",
+    "frequency_ID0000258": "cloud-a",
+    "frequency_ID0000254": "cloud-a",
+    "frequency_ID0000252": "cloud-a",
+    "frequency_ID0000248": "edge-a"
+  },
+  "task_start_times": {
+    "sifting_ID0000120": 0.0,
+    "individuals_merge_ID0000119": 0.0,
+    "mutation_overlap_ID0000249": 17.5635,
+    "mutation_overlap_ID0000257": 17.5635,
+    "mutation_overlap_ID0000259": 17.5635,
+    "mutation_overlap_ID0000251": 17.5635,
+    "frequency_ID0000258": 17.5635,
+    "frequency_ID0000254": 17.5635,
+    "frequency_ID0000252": 17.5635,
+    "frequency_ID0000248": 17.5954552
+  },
+  "task_finish_times": {
+    "sifting_ID0000120": 2.552,
+    "individuals_merge_ID0000119": 17.5635,
+    "mutation_overlap_ID0000249": 18.5865,
+    "mutation_overlap_ID0000257": 19.181,
+    "mutation_overlap_ID0000259": 19.4985,
+    "mutation_overlap_ID0000251": 26.2975,
+    "frequency_ID0000258": 62.18600000000001,
+    "frequency_ID0000254": 63.68000000000001,
+    "frequency_ID0000252": 65.622,
+    "frequency_ID0000248": 202.8897409142857
+  },
+  "scheduled_finish_times": {
+    "sifting_ID0000120": 2.552,
+    "individuals_merge_ID0000119": 17.5635,
+    "mutation_overlap_ID0000249": 18.5865,
+    "mutation_overlap_ID0000257": 19.181,
+    "mutation_overlap_ID0000259": 19.4985,
+    "mutation_overlap_ID0000251": 26.2975,
+    "frequency_ID0000258": 62.18600000000001,
+    "frequency_ID0000254": 63.68000000000001,
+    "frequency_ID0000252": 65.622,
+    "frequency_ID0000248": 202.8897409142857
+  },
+  "communication_delay": 0.10040215999999999,
+  "transferred_bytes": 505027.0,
+  "scheduling_decisions": 10,
+  "admission_attempts": 10,
+  "admissions_accepted": 10,
+  "rejected_admissions": 0,
+  "rejection_reasons": {},
+  "observation_wait_time": 0.0,
+  "scheduling_computation_seconds": 5.2999472245574e-05,
+  "mean_scheduling_decision_seconds": 5.299947224557399e-06,
+  "simulation_wall_clock_seconds": 0.0007199998944997787,
+  "timing_note": "Policy time includes feature construction and tensor conversion, excludes env.step/reset; wall includes reset/steps, excludes hashing/loading/output."
+}

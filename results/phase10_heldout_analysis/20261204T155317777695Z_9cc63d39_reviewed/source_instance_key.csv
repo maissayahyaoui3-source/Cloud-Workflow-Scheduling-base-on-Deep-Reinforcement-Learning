@@ -1,0 +1,10 @@
+figure_label,source_instance
+1000genome-1,1000genome-chameleon-10ch-100k-001.json
+1000genome-2,1000genome-chameleon-12ch-100k-001.json
+1000genome-3,1000genome-chameleon-14ch-100k-001.json
+epigenomics-4,epigenomics-chameleon-hep-1seq-100k-001.json
+epigenomics-5,epigenomics-chameleon-hep-1seq-50k-001.json
+epigenomics-6,epigenomics-chameleon-hep-2seq-50k-001.json
+montage-7,montage-chameleon-2mass-005d-001.json
+montage-8,montage-chameleon-2mass-015d-001.json
+montage-9,montage-chameleon-2mass-01d-001.json

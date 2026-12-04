@@ -1,0 +1,71 @@
+{
+  "assessment": "PASS visualization scope; unavailable reservation timestamps explicitly documented",
+  "authoritative_package": "results\\phase10_lore_style_figures\\20261204T170808684637Z",
+  "earlier_package": {
+    "path": "results\\phase10_lore_style_figures\\20261204T165950739710Z",
+    "status": "Initial generation preserved without overwriting; use the authoritative package for final figures and explanations."
+  },
+  "original_article": {
+    "path": "descriptionFiles\\Haosong Peng-Lore.pdf",
+    "sha256": "ea63e44a22c55bcf27377f475ab117cf70e320dc9ba335afda1bd70a11cd0bc8",
+    "doi": "10.1145/3538641.3561487",
+    "inspected": "Section 4 and Table 1 on printed page 50; Figures 5-7 and Sections 4.2-4.3 on page 51; Figure 8 on page 52; original figure axes inspected visually."
+  },
+  "outputs": {
+    "png": 19,
+    "png_dpi": 320,
+    "vector_pdf": 19,
+    "figure_source_csv": 19,
+    "normalized_csv": 4,
+    "normalized_latex": 4,
+    "english_captions": "CAPTIONS_EN.md",
+    "french_figure_explanations_and_lore_mapping": "SUPERVISOR_GUIDE_FR.md",
+    "selection_and_availability": [
+      "selected_workflows.json",
+      "trace_availability_audit.json"
+    ],
+    "package_seal_sha256": "ddfc9a35f250da46ba2409ab4910765a50e464b0ac316aafd3f00f9011702db3"
+  },
+  "verification": {
+    "command": "python -B generate_lore_style_figures.py --verify-output results\\phase10_lore_style_figures\\20261204T170808684637Z",
+    "exit_code": 0,
+    "scatter_points_verified": 6080,
+    "interpretation": "Points across four presentations of the same original data; not 6080 independent workflows or new evaluations.",
+    "normalized_cells_verified": 240,
+    "event_interval_values_independently_verified": 3240,
+    "development_learning_points_verified": 360,
+    "all_hashes_verified": true,
+    "historical_result_files_preserved_during_final_generation": 3758
+  },
+  "regression": {
+    "command": "python -B -m unittest discover -s tests",
+    "tests": 199,
+    "passed": 199,
+    "seconds": 92.770,
+    "exit_code": 0,
+    "targeted_visualization_tests": 8,
+    "non_blocking_warning": "Historical test_ppo_agent.py:122 converts a requires_grad tensor to a scalar."
+  },
+  "reproduction": [
+    "python -B generate_lore_style_figures.py",
+    "python -B generate_lore_style_figures.py --verify-output results\\phase10_lore_style_figures\\20261204T170808684637Z",
+    "python -B -m unittest discover -s tests -p test_lore_figures.py"
+  ],
+  "limitations": [
+    "Reservation/admission timestamps were not stored. Running utilization is reconstructed exactly; reserved utilization is not fabricated.",
+    "No diagnostic replay, scheduling evaluation, training or checkpoint modification was performed.",
+    "observation_wait_time remains unavailable; raw zeros are not interpreted as measurements.",
+    "Lore's wording does not uniquely specify ratio of means versus mean of individual ratios. Both are published separately.",
+    "Overlapping extracted subgraphs and repeated resource/delay conditions are not independent scientific executions.",
+    "PPO cross-seed mean is descriptive, not an ensemble policy.",
+    "No causal explanation, statistical significance, convergence or real Kubernetes validation is claimed."
+  ],
+  "strict_scope": {
+    "historical_artifacts_overwritten": false,
+    "primary_campaign_replayed": false,
+    "ppo_retrained_or_tuned": false,
+    "checkpoints_modified": false,
+    "commit_or_push": false,
+    "chapter4_modified": false
+  }
+}

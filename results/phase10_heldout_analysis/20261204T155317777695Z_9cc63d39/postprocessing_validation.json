@@ -1,0 +1,14 @@
+{
+  "assessment": "PASS",
+  "all_policy_denominators_342": true,
+  "paired_better_equal_worse_denominators_verified": true,
+  "independent_numpy_mean_sd_difference_checks": true,
+  "figures_png": 10,
+  "figures_pdf": 10,
+  "dpi": 300,
+  "raw_case_count": 3078,
+  "paired_case_count": 6156,
+  "historical_results_preserved": true,
+  "campaign_source_unmodified": true,
+  "no_training_or_scheduling_in_analysis": true
+}

@@ -1,0 +1,211 @@
+[
+  {
+    "figure": "01_distribution_fixed_C_delay5_compact",
+    "caption_en": "Held-out simulated makespan distributions by actual DAG size. Fixed C_constrained; observation delay = 5 s. Data: original Phase 10D case records, with identical conditions for all methods. Boxes show Q25–Q75, horizontal lines medians, white diamonds arithmetic means, and whiskers the most extreme observations within 1.5 IQR; every actual observation is shown once with deterministic horizontal jitter, including outliers. Panel n is the number of observations per method; workflow counts denote distinct fingerprints, not independent source executions. PPO mean* is the per-condition arithmetic mean across all three frozen seeds, not an ensemble policy. There are nine original source executions; overlapping subgraphs and repeated conditions are dependent. No observations were manufactured. Different panels use separate zero-based y scales.",
+    "explication_fr": {
+      "representation": "Held-out simulated makespan distributions by actual DAG size. Fixed C_constrained; observation delay = 5 s. Data: original Phase 10D case records, with identical conditions for all methods. Boxes show Q25–Q75, horizontal lines medians, white diamonds arithmetic means, and whiskers the most extreme observations within 1.5 IQR; every actual observation is shown once with deterministic horizontal jitter, including outliers. Panel n is the number of observations per method; workflow counts denote distinct fingerprints, not independent source executions. PPO mean* is the per-condition arithmetic mean across all three frozen seeds, not an ensemble policy. There are nine original source executions; overlapping subgraphs and repeated conditions are dependent. No observations were manufactured. Different panels use separate zero-based y scales.",
+      "calcul": "Boxplots et points calculés directement sur les mêmes fingerprints/configurations/délais ; moyenne PPO par condition seulement.",
+      "resultat_observe": "Sur les conditions de cette figure, réduction agrégée du PPO cross-seed mean face à FCFS + MF : -6.606 %. Les distributions exposent aussi les cas défavorables, sans pooling de seeds en faux échantillons indépendants.",
+      "hypothese_non_demontree": "Les différences de priorisation et placement peuvent expliquer les écarts ; ce mécanisme n'est pas isolé causalement.",
+      "limites": "N réduit par taille ; chevauchement de subgraphs et répétitions non indépendantes ; tailles 26 uniquement 1000Genome."
+    }
+  },
+  {
+    "figure": "01_distribution_fixed_C_delay5_all9",
+    "caption_en": "Held-out simulated makespan distributions by actual DAG size. Fixed C_constrained; observation delay = 5 s. Data: original Phase 10D case records, with identical conditions for all methods. Boxes show Q25–Q75, horizontal lines medians, white diamonds arithmetic means, and whiskers the most extreme observations within 1.5 IQR; every actual observation is shown once with deterministic horizontal jitter, including outliers. Panel n is the number of observations per method; workflow counts denote distinct fingerprints, not independent source executions. All three frozen PPO seeds are shown individually. There are nine original source executions; overlapping subgraphs and repeated conditions are dependent. No observations were manufactured. Different panels use separate zero-based y scales.",
+    "explication_fr": {
+      "representation": "Held-out simulated makespan distributions by actual DAG size. Fixed C_constrained; observation delay = 5 s. Data: original Phase 10D case records, with identical conditions for all methods. Boxes show Q25–Q75, horizontal lines medians, white diamonds arithmetic means, and whiskers the most extreme observations within 1.5 IQR; every actual observation is shown once with deterministic horizontal jitter, including outliers. Panel n is the number of observations per method; workflow counts denote distinct fingerprints, not independent source executions. All three frozen PPO seeds are shown individually. There are nine original source executions; overlapping subgraphs and repeated conditions are dependent. No observations were manufactured. Different panels use separate zero-based y scales.",
+      "calcul": "Boxplots et points calculés directement sur les mêmes fingerprints/configurations/délais ; moyenne PPO par condition seulement.",
+      "resultat_observe": "Sur les conditions de cette figure, réduction agrégée du PPO cross-seed mean face à FCFS + MF : -6.606 %. Les distributions exposent aussi les cas défavorables, sans pooling de seeds en faux échantillons indépendants.",
+      "hypothese_non_demontree": "Les différences de priorisation et placement peuvent expliquer les écarts ; ce mécanisme n'est pas isolé causalement.",
+      "limites": "N réduit par taille ; chevauchement de subgraphs et répétitions non indépendantes ; tailles 26 uniquement 1000Genome."
+    }
+  },
+  {
+    "figure": "01_distribution_pooled_compact",
+    "caption_en": "Held-out simulated makespan distributions by actual DAG size. Pooled A/B/C × delays 0/5/20 s; repeated conditions. Data: original Phase 10D case records, with identical conditions for all methods. Boxes show Q25–Q75, horizontal lines medians, white diamonds arithmetic means, and whiskers the most extreme observations within 1.5 IQR; every actual observation is shown once with deterministic horizontal jitter, including outliers. Panel n is the number of observations per method; workflow counts denote distinct fingerprints, not independent source executions. PPO mean* is the per-condition arithmetic mean across all three frozen seeds, not an ensemble policy. There are nine original source executions; overlapping subgraphs and repeated conditions are dependent. No observations were manufactured. Different panels use separate zero-based y scales.",
+    "explication_fr": {
+      "representation": "Held-out simulated makespan distributions by actual DAG size. Pooled A/B/C × delays 0/5/20 s; repeated conditions. Data: original Phase 10D case records, with identical conditions for all methods. Boxes show Q25–Q75, horizontal lines medians, white diamonds arithmetic means, and whiskers the most extreme observations within 1.5 IQR; every actual observation is shown once with deterministic horizontal jitter, including outliers. Panel n is the number of observations per method; workflow counts denote distinct fingerprints, not independent source executions. PPO mean* is the per-condition arithmetic mean across all three frozen seeds, not an ensemble policy. There are nine original source executions; overlapping subgraphs and repeated conditions are dependent. No observations were manufactured. Different panels use separate zero-based y scales.",
+      "calcul": "Boxplots et points calculés directement sur les mêmes fingerprints/configurations/délais ; moyenne PPO par condition seulement.",
+      "resultat_observe": "Sur les conditions de cette figure, réduction agrégée du PPO cross-seed mean face à FCFS + MF : -16.571 %. Les distributions exposent aussi les cas défavorables, sans pooling de seeds en faux échantillons indépendants.",
+      "hypothese_non_demontree": "Les différences de priorisation et placement peuvent expliquer les écarts ; ce mécanisme n'est pas isolé causalement.",
+      "limites": "N réduit par taille ; chevauchement de subgraphs et répétitions non indépendantes ; tailles 26 uniquement 1000Genome."
+    }
+  },
+  {
+    "figure": "01_distribution_pooled_all9",
+    "caption_en": "Held-out simulated makespan distributions by actual DAG size. Pooled A/B/C × delays 0/5/20 s; repeated conditions. Data: original Phase 10D case records, with identical conditions for all methods. Boxes show Q25–Q75, horizontal lines medians, white diamonds arithmetic means, and whiskers the most extreme observations within 1.5 IQR; every actual observation is shown once with deterministic horizontal jitter, including outliers. Panel n is the number of observations per method; workflow counts denote distinct fingerprints, not independent source executions. All three frozen PPO seeds are shown individually. There are nine original source executions; overlapping subgraphs and repeated conditions are dependent. No observations were manufactured. Different panels use separate zero-based y scales.",
+    "explication_fr": {
+      "representation": "Held-out simulated makespan distributions by actual DAG size. Pooled A/B/C × delays 0/5/20 s; repeated conditions. Data: original Phase 10D case records, with identical conditions for all methods. Boxes show Q25–Q75, horizontal lines medians, white diamonds arithmetic means, and whiskers the most extreme observations within 1.5 IQR; every actual observation is shown once with deterministic horizontal jitter, including outliers. Panel n is the number of observations per method; workflow counts denote distinct fingerprints, not independent source executions. All three frozen PPO seeds are shown individually. There are nine original source executions; overlapping subgraphs and repeated conditions are dependent. No observations were manufactured. Different panels use separate zero-based y scales.",
+      "calcul": "Boxplots et points calculés directement sur les mêmes fingerprints/configurations/délais ; moyenne PPO par condition seulement.",
+      "resultat_observe": "Sur les conditions de cette figure, réduction agrégée du PPO cross-seed mean face à FCFS + MF : -16.571 %. Les distributions exposent aussi les cas défavorables, sans pooling de seeds en faux échantillons indépendants.",
+      "hypothese_non_demontree": "Les différences de priorisation et placement peuvent expliquer les écarts ; ce mécanisme n'est pas isolé causalement.",
+      "limites": "N réduit par taille ; chevauchement de subgraphs et répétitions non indépendantes ; tailles 26 uniquement 1000Genome."
+    }
+  },
+  {
+    "figure": "02_normalized_random",
+    "caption_en": "Normalized held-out makespan by actual task count, using Random feasible as reference. Data: Phase 10D original records; all A/B/C and 0/5/20 s conditions pooled and identically paired. Panel (a) is mean(M_policy)/mean(M_reference); panel (b) is mean(M_policy,i/M_reference,i). PPO mean* averages the three frozen seeds within each condition before normalization and is not an ensemble. Values below one favor the displayed method. No uncertainty or independence of repeated conditions is implied.",
+    "explication_fr": {
+      "representation": "Normalized held-out makespan by actual task count, using Random feasible as reference. Data: Phase 10D original records; all A/B/C and 0/5/20 s conditions pooled and identically paired. Panel (a) is mean(M_policy)/mean(M_reference); panel (b) is mean(M_policy,i/M_reference,i). PPO mean* averages the three frozen seeds within each condition before normalization and is not an ensemble. Values below one favor the displayed method. No uncertainty or independence of repeated conditions is implied.",
+      "calcul": "Division des moyennes appariées ou moyenne des ratios individuels, publiées séparément en CSV/LaTeX.",
+      "resultat_observe": "La normalisation change le repère mais pas les makespans ; les deux estimateurs ne sont pas interchangeables.",
+      "hypothese_non_demontree": "Les écarts entre estimateurs reflètent des pondérations différentes des cas courts et longs, pas une nouvelle performance.",
+      "limites": "Pas de test de significance ; N=26 est un groupe de provenance particulier, non un point interpolé."
+    }
+  },
+  {
+    "figure": "02_normalized_fcfs_mf",
+    "caption_en": "Normalized held-out makespan by actual task count, using Independent FCFS + Min-Finish as reference. Data: Phase 10D original records; all A/B/C and 0/5/20 s conditions pooled and identically paired. Panel (a) is mean(M_policy)/mean(M_reference); panel (b) is mean(M_policy,i/M_reference,i). PPO mean* averages the three frozen seeds within each condition before normalization and is not an ensemble. Values below one favor the displayed method. No uncertainty or independence of repeated conditions is implied.",
+    "explication_fr": {
+      "representation": "Normalized held-out makespan by actual task count, using Independent FCFS + Min-Finish as reference. Data: Phase 10D original records; all A/B/C and 0/5/20 s conditions pooled and identically paired. Panel (a) is mean(M_policy)/mean(M_reference); panel (b) is mean(M_policy,i/M_reference,i). PPO mean* averages the three frozen seeds within each condition before normalization and is not an ensemble. Values below one favor the displayed method. No uncertainty or independence of repeated conditions is implied.",
+      "calcul": "Division des moyennes appariées ou moyenne des ratios individuels, publiées séparément en CSV/LaTeX.",
+      "resultat_observe": "La normalisation change le repère mais pas les makespans ; les deux estimateurs ne sont pas interchangeables.",
+      "hypothese_non_demontree": "Les écarts entre estimateurs reflètent des pondérations différentes des cas courts et longs, pas une nouvelle performance.",
+      "limites": "Pas de test de significance ; N=26 est un groupe de provenance particulier, non un point interpolé."
+    }
+  },
+  {
+    "figure": "03_utilization_montage_cluster",
+    "caption_en": "Event-driven active CPU and memory utilization for montage/montage-chameleon-2mass-005d-001/target30 (30 tasks), C_constrained, delay 5 s; cluster capacity-weighted aggregation. Data: original Phase 10D start/finish/placement records and fingerprint-verified synthetic task demands, no policy replay. U(t)=100 sum_running demand / sum of static node capacities, including idle nodes in the denominator. Each curve ends at its own makespan T; the table gives T and exact time-weighted averages over [0,T]. Tasks are active on [start,finish), not on pre-execution reservation intervals. Selection uses median DAG depth proximity then identifier, never policy performance. This single dependent case is illustrative, not an average or a causal explanation.",
+    "explication_fr": {
+      "representation": "Event-driven active CPU and memory utilization for montage/montage-chameleon-2mass-005d-001/target30 (30 tasks), C_constrained, delay 5 s; cluster capacity-weighted aggregation. Data: original Phase 10D start/finish/placement records and fingerprint-verified synthetic task demands, no policy replay. U(t)=100 sum_running demand / sum of static node capacities, including idle nodes in the denominator. Each curve ends at its own makespan T; the table gives T and exact time-weighted averages over [0,T]. Tasks are active on [start,finish), not on pre-execution reservation intervals. Selection uses median DAG depth proximity then identifier, never policy performance. This single dependent case is illustrative, not an average or a causal explanation.",
+      "calcul": "Somme des demandes des tâches en cours sur chaque intervalle événementiel, divisée par la capacité totale du cluster/tier ; intégration exacte.",
+      "resultat_observe": "Makespans observés sur ce cas : FCFS + MF 35.59 s; Joint MF 35.62 s; Random 35.52 s; PPO 1234 30.10 s; PPO 2345 35.10 s; PPO 3456 35.05 s. Les tableaux de chaque figure donnent les moyennes temporelles par ressource/tier, sans inférer une causalité depuis une seule courbe.",
+      "hypothese_non_demontree": "Une occupation différente peut venir du parallélisme, placement ou temps d'attente ; la courbe ne départage pas causalement ces mécanismes.",
+      "limites": "Une seule extraction par famille ; resource demands synthétiques. Instants de réservation absents. Aucune courbe artificielle déduite d'un agrégat."
+    }
+  },
+  {
+    "figure": "03_utilization_montage_edge_cloud",
+    "caption_en": "Event-driven active CPU and memory utilization for montage/montage-chameleon-2mass-005d-001/target30 (30 tasks), C_constrained, delay 5 s; edge, cloud capacity-weighted aggregation. Data: original Phase 10D start/finish/placement records and fingerprint-verified synthetic task demands, no policy replay. U(t)=100 sum_running demand / sum of static node capacities, including idle nodes in the denominator. Each curve ends at its own makespan T; the table gives T and exact time-weighted averages over [0,T]. Tasks are active on [start,finish), not on pre-execution reservation intervals. Selection uses median DAG depth proximity then identifier, never policy performance. This single dependent case is illustrative, not an average or a causal explanation.",
+    "explication_fr": {
+      "representation": "Event-driven active CPU and memory utilization for montage/montage-chameleon-2mass-005d-001/target30 (30 tasks), C_constrained, delay 5 s; edge, cloud capacity-weighted aggregation. Data: original Phase 10D start/finish/placement records and fingerprint-verified synthetic task demands, no policy replay. U(t)=100 sum_running demand / sum of static node capacities, including idle nodes in the denominator. Each curve ends at its own makespan T; the table gives T and exact time-weighted averages over [0,T]. Tasks are active on [start,finish), not on pre-execution reservation intervals. Selection uses median DAG depth proximity then identifier, never policy performance. This single dependent case is illustrative, not an average or a causal explanation.",
+      "calcul": "Somme des demandes des tâches en cours sur chaque intervalle événementiel, divisée par la capacité totale du cluster/tier ; intégration exacte.",
+      "resultat_observe": "Makespans observés sur ce cas : FCFS + MF 35.59 s; Joint MF 35.62 s; Random 35.52 s; PPO 1234 30.10 s; PPO 2345 35.10 s; PPO 3456 35.05 s. Les tableaux de chaque figure donnent les moyennes temporelles par ressource/tier, sans inférer une causalité depuis une seule courbe.",
+      "hypothese_non_demontree": "Une occupation différente peut venir du parallélisme, placement ou temps d'attente ; la courbe ne départage pas causalement ces mécanismes.",
+      "limites": "Une seule extraction par famille ; resource demands synthétiques. Instants de réservation absents. Aucune courbe artificielle déduite d'un agrégat."
+    }
+  },
+  {
+    "figure": "03_utilization_epigenomics_cluster",
+    "caption_en": "Event-driven active CPU and memory utilization for epigenomics/epigenomics-chameleon-hep-1seq-50k-001/target30 (30 tasks), C_constrained, delay 5 s; cluster capacity-weighted aggregation. Data: original Phase 10D start/finish/placement records and fingerprint-verified synthetic task demands, no policy replay. U(t)=100 sum_running demand / sum of static node capacities, including idle nodes in the denominator. Each curve ends at its own makespan T; the table gives T and exact time-weighted averages over [0,T]. Tasks are active on [start,finish), not on pre-execution reservation intervals. Selection uses median DAG depth proximity then identifier, never policy performance. This single dependent case is illustrative, not an average or a causal explanation.",
+    "explication_fr": {
+      "representation": "Event-driven active CPU and memory utilization for epigenomics/epigenomics-chameleon-hep-1seq-50k-001/target30 (30 tasks), C_constrained, delay 5 s; cluster capacity-weighted aggregation. Data: original Phase 10D start/finish/placement records and fingerprint-verified synthetic task demands, no policy replay. U(t)=100 sum_running demand / sum of static node capacities, including idle nodes in the denominator. Each curve ends at its own makespan T; the table gives T and exact time-weighted averages over [0,T]. Tasks are active on [start,finish), not on pre-execution reservation intervals. Selection uses median DAG depth proximity then identifier, never policy performance. This single dependent case is illustrative, not an average or a causal explanation.",
+      "calcul": "Somme des demandes des tâches en cours sur chaque intervalle événementiel, divisée par la capacité totale du cluster/tier ; intégration exacte.",
+      "resultat_observe": "Makespans observés sur ce cas : FCFS + MF 143.04 s; Joint MF 155.70 s; Random 145.56 s; PPO 1234 146.02 s; PPO 2345 142.92 s; PPO 3456 137.83 s. Les tableaux de chaque figure donnent les moyennes temporelles par ressource/tier, sans inférer une causalité depuis une seule courbe.",
+      "hypothese_non_demontree": "Une occupation différente peut venir du parallélisme, placement ou temps d'attente ; la courbe ne départage pas causalement ces mécanismes.",
+      "limites": "Une seule extraction par famille ; resource demands synthétiques. Instants de réservation absents. Aucune courbe artificielle déduite d'un agrégat."
+    }
+  },
+  {
+    "figure": "03_utilization_epigenomics_edge_cloud",
+    "caption_en": "Event-driven active CPU and memory utilization for epigenomics/epigenomics-chameleon-hep-1seq-50k-001/target30 (30 tasks), C_constrained, delay 5 s; edge, cloud capacity-weighted aggregation. Data: original Phase 10D start/finish/placement records and fingerprint-verified synthetic task demands, no policy replay. U(t)=100 sum_running demand / sum of static node capacities, including idle nodes in the denominator. Each curve ends at its own makespan T; the table gives T and exact time-weighted averages over [0,T]. Tasks are active on [start,finish), not on pre-execution reservation intervals. Selection uses median DAG depth proximity then identifier, never policy performance. This single dependent case is illustrative, not an average or a causal explanation.",
+    "explication_fr": {
+      "representation": "Event-driven active CPU and memory utilization for epigenomics/epigenomics-chameleon-hep-1seq-50k-001/target30 (30 tasks), C_constrained, delay 5 s; edge, cloud capacity-weighted aggregation. Data: original Phase 10D start/finish/placement records and fingerprint-verified synthetic task demands, no policy replay. U(t)=100 sum_running demand / sum of static node capacities, including idle nodes in the denominator. Each curve ends at its own makespan T; the table gives T and exact time-weighted averages over [0,T]. Tasks are active on [start,finish), not on pre-execution reservation intervals. Selection uses median DAG depth proximity then identifier, never policy performance. This single dependent case is illustrative, not an average or a causal explanation.",
+      "calcul": "Somme des demandes des tâches en cours sur chaque intervalle événementiel, divisée par la capacité totale du cluster/tier ; intégration exacte.",
+      "resultat_observe": "Makespans observés sur ce cas : FCFS + MF 143.04 s; Joint MF 155.70 s; Random 145.56 s; PPO 1234 146.02 s; PPO 2345 142.92 s; PPO 3456 137.83 s. Les tableaux de chaque figure donnent les moyennes temporelles par ressource/tier, sans inférer une causalité depuis une seule courbe.",
+      "hypothese_non_demontree": "Une occupation différente peut venir du parallélisme, placement ou temps d'attente ; la courbe ne départage pas causalement ces mécanismes.",
+      "limites": "Une seule extraction par famille ; resource demands synthétiques. Instants de réservation absents. Aucune courbe artificielle déduite d'un agrégat."
+    }
+  },
+  {
+    "figure": "03_utilization_1000genome_cluster",
+    "caption_en": "Event-driven active CPU and memory utilization for 1000genome/1000genome-chameleon-10ch-100k-001/target30 (26 tasks), C_constrained, delay 5 s; cluster capacity-weighted aggregation. Data: original Phase 10D start/finish/placement records and fingerprint-verified synthetic task demands, no policy replay. U(t)=100 sum_running demand / sum of static node capacities, including idle nodes in the denominator. Each curve ends at its own makespan T; the table gives T and exact time-weighted averages over [0,T]. Tasks are active on [start,finish), not on pre-execution reservation intervals. Selection uses median DAG depth proximity then identifier, never policy performance. This single dependent case is illustrative, not an average or a causal explanation.",
+    "explication_fr": {
+      "representation": "Event-driven active CPU and memory utilization for 1000genome/1000genome-chameleon-10ch-100k-001/target30 (26 tasks), C_constrained, delay 5 s; cluster capacity-weighted aggregation. Data: original Phase 10D start/finish/placement records and fingerprint-verified synthetic task demands, no policy replay. U(t)=100 sum_running demand / sum of static node capacities, including idle nodes in the denominator. Each curve ends at its own makespan T; the table gives T and exact time-weighted averages over [0,T]. Tasks are active on [start,finish), not on pre-execution reservation intervals. Selection uses median DAG depth proximity then identifier, never policy performance. This single dependent case is illustrative, not an average or a causal explanation.",
+      "calcul": "Somme des demandes des tâches en cours sur chaque intervalle événementiel, divisée par la capacité totale du cluster/tier ; intégration exacte.",
+      "resultat_observe": "Makespans observés sur ce cas : FCFS + MF 270.90 s; Joint MF 335.29 s; Random 317.31 s; PPO 1234 330.29 s; PPO 2345 326.29 s; PPO 3456 284.79 s. Les tableaux de chaque figure donnent les moyennes temporelles par ressource/tier, sans inférer une causalité depuis une seule courbe.",
+      "hypothese_non_demontree": "Une occupation différente peut venir du parallélisme, placement ou temps d'attente ; la courbe ne départage pas causalement ces mécanismes.",
+      "limites": "Une seule extraction par famille ; resource demands synthétiques. Instants de réservation absents. Aucune courbe artificielle déduite d'un agrégat."
+    }
+  },
+  {
+    "figure": "03_utilization_1000genome_edge_cloud",
+    "caption_en": "Event-driven active CPU and memory utilization for 1000genome/1000genome-chameleon-10ch-100k-001/target30 (26 tasks), C_constrained, delay 5 s; edge, cloud capacity-weighted aggregation. Data: original Phase 10D start/finish/placement records and fingerprint-verified synthetic task demands, no policy replay. U(t)=100 sum_running demand / sum of static node capacities, including idle nodes in the denominator. Each curve ends at its own makespan T; the table gives T and exact time-weighted averages over [0,T]. Tasks are active on [start,finish), not on pre-execution reservation intervals. Selection uses median DAG depth proximity then identifier, never policy performance. This single dependent case is illustrative, not an average or a causal explanation.",
+    "explication_fr": {
+      "representation": "Event-driven active CPU and memory utilization for 1000genome/1000genome-chameleon-10ch-100k-001/target30 (26 tasks), C_constrained, delay 5 s; edge, cloud capacity-weighted aggregation. Data: original Phase 10D start/finish/placement records and fingerprint-verified synthetic task demands, no policy replay. U(t)=100 sum_running demand / sum of static node capacities, including idle nodes in the denominator. Each curve ends at its own makespan T; the table gives T and exact time-weighted averages over [0,T]. Tasks are active on [start,finish), not on pre-execution reservation intervals. Selection uses median DAG depth proximity then identifier, never policy performance. This single dependent case is illustrative, not an average or a causal explanation.",
+      "calcul": "Somme des demandes des tâches en cours sur chaque intervalle événementiel, divisée par la capacité totale du cluster/tier ; intégration exacte.",
+      "resultat_observe": "Makespans observés sur ce cas : FCFS + MF 270.90 s; Joint MF 335.29 s; Random 317.31 s; PPO 1234 330.29 s; PPO 2345 326.29 s; PPO 3456 284.79 s. Les tableaux de chaque figure donnent les moyennes temporelles par ressource/tier, sans inférer une causalité depuis une seule courbe.",
+      "hypothese_non_demontree": "Une occupation différente peut venir du parallélisme, placement ou temps d'attente ; la courbe ne départage pas causalement ces mécanismes.",
+      "limites": "Une seule extraction par famille ; resource demands synthétiques. Instants de réservation absents. Aucune courbe artificielle déduite d'un agrégat."
+    }
+  },
+  {
+    "figure": "04_random_utilization",
+    "caption_en": "Random feasible active cluster utilization for the same three representative workflows used in Figure 03. Original Phase 10D records and original frozen per-case random seeds, C_constrained and delay 5 s. Shaded event-step areas sum running demands over total cluster capacity. Dashed lines are exact own-makespan time-weighted averages, not aggregate Phase 10D active-node percentages. CPU and memory use separate capacities. The selected workflows and seeds are listed in selected_workflows.json and utilization_summary.csv. Random is not assumed to have lower utilization or worse makespan in every case.",
+    "explication_fr": {
+      "representation": "Random feasible active cluster utilization for the same three representative workflows used in Figure 03. Original Phase 10D records and original frozen per-case random seeds, C_constrained and delay 5 s. Shaded event-step areas sum running demands over total cluster capacity. Dashed lines are exact own-makespan time-weighted averages, not aggregate Phase 10D active-node percentages. CPU and memory use separate capacities. The selected workflows and seeds are listed in selected_workflows.json and utilization_summary.csv. Random is not assumed to have lower utilization or worse makespan in every case.",
+      "calcul": "Même reconstruction événementielle, mêmes workflows et conditions ; random seeds originales préservées.",
+      "resultat_observe": "Random (CPU/memory time-weighted, makespan) : montage 28.84/16.24 %, 35.52 s; epigenomics 71.65/35.59 %, 145.56 s; 1000genome 54.48/35.02 %, 317.31 s. Aucune hypothèse de moindre utilisation n'est imposée.",
+      "hypothese_non_demontree": "Le placement aléatoire peut concentrer ou disperser le travail ; une utilisation plus élevée ne garantit pas un meilleur makespan.",
+      "limites": "Une seule réalisation random par condition, pas une distribution de seeds random ; pas de mesures matérielles."
+    }
+  },
+  {
+    "figure": "05_controlled_ablations",
+    "caption_en": "Phase 10C controlled PPO ablations on the corrected 32-workflow development grid, three delays and C_constrained (96 conditions per checkpoint), seeds 1234/2345/3456. A_control uses the original curriculum and constant learning rate; B_mixed changes the curriculum; C_decay changes learning-rate decay only. (a) Final episode-1000 means paired by training seed; (b) intervention-minus-A differences for each fingerprint after averaging its three delays, 32 points per seed/arm; (c) final-minus-best development mean; (d) median of the final nine checkpoint means (episodes 800–1000). Dashed green lines show the fixed FCFS + Min-Finish mean. These are not MCTS ablations and contain no held-out outcomes. B_mixed failed the predefined screening; C_decay passed development screening but its final mean does not beat the strongest heuristic.",
+    "explication_fr": {
+      "representation": "Phase 10C controlled PPO ablations on the corrected 32-workflow development grid, three delays and C_constrained (96 conditions per checkpoint), seeds 1234/2345/3456. A_control uses the original curriculum and constant learning rate; B_mixed changes the curriculum; C_decay changes learning-rate decay only. (a) Final episode-1000 means paired by training seed; (b) intervention-minus-A differences for each fingerprint after averaging its three delays, 32 points per seed/arm; (c) final-minus-best development mean; (d) median of the final nine checkpoint means (episodes 800–1000). Dashed green lines show the fixed FCFS + Min-Finish mean. These are not MCTS ablations and contain no held-out outcomes. B_mixed failed the predefined screening; C_decay passed development screening but its final mean does not beat the strongest heuristic.",
+      "calcul": "Moyennes finales vérifiées contre les 96 cas ; différences appariées puis moyennées par fingerprint ; sustained = médiane des neuf validations finales.",
+      "resultat_observe": "C_decay améliore le contrôle et satisfait les critères development ; B_mixed ne satisfait pas le seuil. C final moyen 76.539 s reste supérieur à FCFS + Min-Finish 74.285 s.",
+      "hypothese_non_demontree": "Le learning-rate decay est compatible avec une meilleure stabilité empirique, sans preuve de convergence ni mécanisme causal supplémentaire.",
+      "limites": "Trois seeds, grille development réutilisée pour sélection ; aucun held-out dans cette figure ; pas d'architecture GCN/MCTS."
+    }
+  },
+  {
+    "figure": "06_learning_curves",
+    "caption_en": "Original Phase 10C development-validation curves, with no smoothing or retraining. Each point is the mean of the same 96 corrected validation conditions at episodes 25,50,...,1000; curves show all three seeds separately for A_control, B_mixed and C_decay. The heuristic reference is fixed. Repeated checkpoint evaluations are dependent; lower validation means do not establish convergence or guarantee held-out superiority.",
+    "explication_fr": {
+      "representation": "Original Phase 10C development-validation curves, with no smoothing or retraining. Each point is the mean of the same 96 corrected validation conditions at episodes 25,50,...,1000; curves show all three seeds separately for A_control, B_mixed and C_decay. The heuristic reference is fixed. Repeated checkpoint evaluations are dependent; lower validation means do not establish convergence or guarantee held-out superiority.",
+      "calcul": "Lecture des validation_log.json historiques ; chaque moyenne recalculée et vérifiée contre ses 96 cas, sans lissage.",
+      "resultat_observe": "Les trajectoires development diffèrent entre seeds ; le gain de C_decay en validation ne garantit pas une supériorité held-out.",
+      "hypothese_non_demontree": "La décroissance du learning rate peut réduire certaines oscillations, hypothèse non démontrée par la seule figure.",
+      "limites": "Évaluations répétées de la même grille development ; pas de convergence prouvée."
+    }
+  },
+  {
+    "figure": "07_pressure_delay_family",
+    "caption_en": "Held-out makespan sensitivity to (a) infrastructure capacity, (b) naturally pessimistic observation delay and (c) scientific workflow family. Original Phase 10D evaluations; each bar pools the other approved conditions with equal condition weights. PPO mean* is the descriptive mean of three frozen seeds per condition, not an ensemble. All methods use identical conditions within each panel/group. Family groups have different size/runtime compositions; bars are descriptive, not isolated causal family effects.",
+    "explication_fr": {
+      "representation": "Held-out makespan sensitivity to (a) infrastructure capacity, (b) naturally pessimistic observation delay and (c) scientific workflow family. Original Phase 10D evaluations; each bar pools the other approved conditions with equal condition weights. PPO mean* is the descriptive mean of three frozen seeds per condition, not an ensemble. All methods use identical conditions within each panel/group. Family groups have different size/runtime compositions; bars are descriptive, not isolated causal family effects.",
+      "calcul": "Moyennes des conditions appariées, puis trois seeds moyennées pour PPO ; aucune suppression de cas.",
+      "resultat_observe": "PPO collectif reste défavorable à FCFS + MF ; le déficit agrégé est de 32.545/20.400/7.201 % en A/B/C et maximal sur 1000Genome.",
+      "hypothese_non_demontree": "La pression peut réduire la liberté de placement ; cela pourrait limiter certains mauvais choix, sans identification causale.",
+      "limites": "Pooling de mesures répétées, composition variable entre familles ; pas d'incertitude IID."
+    }
+  },
+  {
+    "figure": "08_placement_communication",
+    "caption_en": "Placement and communication on all 342 held-out conditions per policy. (a) Mean per-case Edge task fraction, with Cloud as its complement (not a pooled task-count ratio); (b) mean per-case sum of simulated dependency transfer delays; (c) mean per-case transferred payload in decimal MB. All three PPO seeds are shown. Communication sums are not critical-path durations, network congestion measurements or real Kubernetes traffic. Original Phase 10D records, no new execution.",
+    "explication_fr": {
+      "representation": "Placement and communication on all 342 held-out conditions per policy. (a) Mean per-case Edge task fraction, with Cloud as its complement (not a pooled task-count ratio); (b) mean per-case sum of simulated dependency transfer delays; (c) mean per-case transferred payload in decimal MB. All three PPO seeds are shown. Communication sums are not critical-path durations, network congestion measurements or real Kubernetes traffic. Original Phase 10D records, no new execution.",
+      "calcul": "Fractions Edge calculées par cas puis moyennées ; sommes de dépendances déjà enregistrées, moyennées entre conditions.",
+      "resultat_observe": "PPO moyen transfère 52.821 MB contre 47.472 MB pour FCFS + MF, avec davantage de placement Edge ; pas de gain global de communication.",
+      "hypothese_non_demontree": "Un placement plus réparti peut multiplier les transferts, mais les graphes et décisions individuels sont nécessaires pour expliquer chaque cas.",
+      "limites": "Demandes et réseau simulés ; cumul de délais non équivalent au temps critique ; pas de congestion mesurée."
+    }
+  },
+  {
+    "figure": "09_computation_overhead",
+    "caption_en": "Measured software overhead in the single Phase 10D campaign on a shared CPU. (a) Total measured policy computation divided by total decisions; (b) arithmetic mean of per-case simulation wall time. Logarithmic axes are explicitly marked. Policy time includes feature construction and tensor conversion but excludes environment reset/step; simulation wall time includes reset/step but excludes checkpoint loading, hashes and output I/O. These real times are distinct from simulated makespan. All 342 cases per policy; fixed method order, no dedicated hardware timing replication.",
+    "explication_fr": {
+      "representation": "Measured software overhead in the single Phase 10D campaign on a shared CPU. (a) Total measured policy computation divided by total decisions; (b) arithmetic mean of per-case simulation wall time. Logarithmic axes are explicitly marked. Policy time includes feature construction and tensor conversion but excludes environment reset/step; simulation wall time includes reset/step but excludes checkpoint loading, hashes and output I/O. These real times are distinct from simulated makespan. All 342 cases per policy; fixed method order, no dedicated hardware timing replication.",
+      "calcul": "Ratio des sommes temps/décisions, et moyenne wall-clock par cas ; pas de confusion avec makespan.",
+      "resultat_observe": "PPO moyen 0.8413 ms/décision contre 0.0153 ms pour FCFS + MF, soit environ 55 fois plus.",
+      "hypothese_non_demontree": "Feature engineering et inférence neurale expliquent plausiblement une part du surcoût, sans profilage causal séparé.",
+      "limites": "CPU partagé et ordre fixe ; pas de benchmark Kubernetes, GPU, énergie ou coût réel."
+    }
+  },
+  {
+    "figure": "10_heldout_paired_improvements",
+    "caption_en": "Paired held-out relative makespan reductions versus the predefined Independent FCFS + Min-Finish reference, shown for every frozen PPO seed and workflow family. Each point is 100(1−M_PPO,i/M_ref,i) for the same fingerprint, infrastructure and delay; positive favors PPO. Original Phase 10D records, 342 conditions per seed. Boxes show median and IQR with 1.5-IQR whiskers; all original points are shown with deterministic jitter, without manufacturing independent samples. Overlapping subgraphs and repeated conditions are dependent.",
+    "explication_fr": {
+      "representation": "Paired held-out relative makespan reductions versus the predefined Independent FCFS + Min-Finish reference, shown for every frozen PPO seed and workflow family. Each point is 100(1−M_PPO,i/M_ref,i) for the same fingerprint, infrastructure and delay; positive favors PPO. Original Phase 10D records, 342 conditions per seed. Boxes show median and IQR with 1.5-IQR whiskers; all original points are shown with deterministic jitter, without manufacturing independent samples. Overlapping subgraphs and repeated conditions are dependent.",
+      "calcul": "Ratio apparié par condition, pas ratio des moyennes ; toutes les trois seeds et tous les outcomes retenus.",
+      "resultat_observe": "237 comparaisons favorables, 228 égales et 561 défavorables face à la référence sur 1026 seed-conditions ; déficit marqué sur 1000Genome.",
+      "hypothese_non_demontree": "Le décalage entre training synthétique et certains scientific workflows est une hypothèse, non une cause établie par ces distributions.",
+      "limites": "Trois source instances/famille et trois seeds ; aucune inference IID ni significance revendiquée."
+    }
+  }
+]

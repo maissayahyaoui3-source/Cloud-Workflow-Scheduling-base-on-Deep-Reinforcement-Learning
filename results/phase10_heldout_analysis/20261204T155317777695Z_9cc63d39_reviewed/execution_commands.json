@@ -1,0 +1,45 @@
+{
+  "campaign_command": "python -B run_phase10_heldout_evaluation.py --execute --protocol results\\phase10_heldout_gate\\20261204T153948128246Z_d7ea140a\\evaluation_protocol.json --approved-protocol-sha256 c0a145c0ef3f6c2e8372f64b271de997cf72d9e3a028d4e379cb82d3f1833a6c",
+  "process_start_utc": "2026-12-04T15:53:09.6029858Z",
+  "process_end_utc": "2026-12-04T15:57:53.9121413Z",
+  "process_wall_seconds": 284.3091555,
+  "exit_code": 0,
+  "campaign_directory": "results\\phase10_heldout\\20261204T155317777695Z_9cc63d39",
+  "pre_execution_regression": {
+    "command": "python -B -m unittest discover -s tests",
+    "tests": 191,
+    "passed": 191,
+    "seconds": 94.024,
+    "exit_code": 0,
+    "non_blocking_warning": "Historical test_ppo_agent.py:122 converts a requires_grad tensor to a scalar."
+  },
+  "cli_inspection": "python -B run_phase10_heldout_evaluation.py --help",
+  "postprocessing_fixture_validation": {
+    "status": "PASS",
+    "checks": [
+      "Distinct aggregate ratio reduction and mean case relative reduction",
+      "Equal-weight source macro summaries with unequal group sizes",
+      "Exclusion and denominators for incomplete pairs",
+      "Undefined relative reductions for zero makespan baseline",
+      "Linear quantiles and sample standard deviation"
+    ],
+    "no_scheduling": true
+  },
+  "analysis_commands": [
+    {
+      "command": "python -B C:\\Users\\myahyaoui\\.copilot\\session-state\\6cfe351d-14da-473d-8aa4-c93e649208ac\\files\\phase10d_analyze.py --campaign results\\phase10_heldout\\20261204T155317777695Z_9cc63d39",
+      "exit_code": 0,
+      "status": "Initial analysis retained, superseded by reviewed metric interpretation"
+    },
+    {
+      "command": "python -B C:\\Users\\myahyaoui\\.copilot\\session-state\\6cfe351d-14da-473d-8aa4-c93e649208ac\\files\\phase10d_analyze.py --campaign results\\phase10_heldout\\20261204T155317777695Z_9cc63d39 --output results\\phase10_heldout_analysis\\20261204T155317777695Z_9cc63d39_reviewed --existing-analysis-seal results\\phase10_heldout_analysis\\20261204T155317777695Z_9cc63d39\\delivery_sha256.json --verification-evidence results\\phase10_heldout_analysis\\20261204T155317777695Z_9cc63d39\\integrity_verification.json",
+      "exit_code": 1,
+      "status": "Report-only null aggregation TypeError; corrected without any scheduling rerun"
+    },
+    {
+      "command": "Inline Python postprocessing completion: recompute statistics, assert all five CSVs equal, finish reports and seal outputs",
+      "exit_code": 0,
+      "status": "Completed; see postprocessing_validation.json. Final reproducible script includes null handling correction."
+    }
+  ]
+}

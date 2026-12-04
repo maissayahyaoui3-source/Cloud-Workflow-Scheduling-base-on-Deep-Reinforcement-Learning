@@ -1,0 +1,117 @@
+{
+  "family": "montage",
+  "source_instance": "montage-chameleon-2mass-005d-001.json",
+  "source_dataset_sha256": "ce48aaae97f9ac253d6df48d0da86a244cb40bcff02229e30c10af0db72629fa",
+  "workload_id": "montage/montage-chameleon-2mass-005d-001/target10",
+  "workflow_fingerprint": "7bc476fbca948bc26a0adb3086da9434681a209118ea0cad8a6209fbf106600e",
+  "task_count": 10,
+  "target_task_count": 10,
+  "dag_depth": 4,
+  "resource_configuration": "B_intermediate",
+  "observation_delay": 20,
+  "observation_mode": "observed_only_admission",
+  "policy": "sjf",
+  "ppo_seed": null,
+  "checkpoint_sha256": null,
+  "parameter_sha256_before": null,
+  "parameter_sha256_after": null,
+  "random_policy_seed": null,
+  "makespan": 11.222180914285715,
+  "simulation_time": 11.222180914285715,
+  "completed_tasks": 10,
+  "completion_rate": 1.0,
+  "completed": true,
+  "terminated": true,
+  "truncated": false,
+  "failure_reason": null,
+  "mean_active_cpu_utilization": 0.25268723644880264,
+  "mean_active_memory_utilization": 0.10090688263479666,
+  "active_node_utilization": {
+    "edge-a": {
+      "active_seconds": 1.4094833142857137,
+      "cpu": 0.28877121258852284,
+      "memory": 0.16325748825584646
+    },
+    "cloud-a": {
+      "active_seconds": 9.450000000000001,
+      "cpu": 0.2166032603090825,
+      "memory": 0.03855627701374685
+    }
+  },
+  "native_node_utilization": {
+    "edge-a": {
+      "cpu": 0.03626908253380996,
+      "memory": 0.020504811621410022
+    },
+    "edge-b": {
+      "cpu": 0.0,
+      "memory": 0.0
+    },
+    "cloud-a": {
+      "cpu": 0.1823977732630515,
+      "memory": 0.032467558718117386
+    }
+  },
+  "edge_tasks": 3,
+  "cloud_tasks": 7,
+  "placements": {
+    "mBgModel_ID0000031": "cloud-a",
+    "mProject_ID0000021": "cloud-a",
+    "mBackground_ID0000034": "cloud-a",
+    "mBackground_ID0000035": "cloud-a",
+    "mBackground_ID0000032": "cloud-a",
+    "mDiffFit_ID0000027": "cloud-a",
+    "mBackground_ID0000033": "cloud-a",
+    "mDiffFit_ID0000028": "edge-a",
+    "mImgtbl_ID0000036": "edge-a",
+    "mAdd_ID0000037": "edge-a"
+  },
+  "task_start_times": {
+    "mBgModel_ID0000031": 0.0,
+    "mProject_ID0000021": 0.0,
+    "mBackground_ID0000034": 0.416,
+    "mBackground_ID0000035": 0.416,
+    "mBackground_ID0000032": 0.416,
+    "mDiffFit_ID0000027": 9.3025,
+    "mBackground_ID0000033": 9.3025,
+    "mDiffFit_ID0000028": 9.9978952,
+    "mImgtbl_ID0000036": 9.812697600000002,
+    "mAdd_ID0000037": 10.145395200000001
+  },
+  "task_finish_times": {
+    "mBgModel_ID0000031": 0.416,
+    "mBackground_ID0000034": 0.5599999999999999,
+    "mBackground_ID0000035": 0.5655,
+    "mBackground_ID0000032": 0.595,
+    "mProject_ID0000021": 9.3025,
+    "mDiffFit_ID0000027": 9.3515,
+    "mBackground_ID0000033": 9.450000000000001,
+    "mImgtbl_ID0000036": 10.055554742857144,
+    "mAdd_ID0000037": 10.406823771428572,
+    "mDiffFit_ID0000028": 11.222180914285715
+  },
+  "scheduled_finish_times": {
+    "mBgModel_ID0000031": 0.416,
+    "mProject_ID0000021": 9.3025,
+    "mBackground_ID0000034": 0.5599999999999999,
+    "mBackground_ID0000035": 0.5655,
+    "mBackground_ID0000032": 0.595,
+    "mDiffFit_ID0000027": 9.3515,
+    "mBackground_ID0000033": 9.450000000000001,
+    "mDiffFit_ID0000028": 11.222180914285715,
+    "mImgtbl_ID0000036": 10.055554742857144,
+    "mAdd_ID0000037": 10.406823771428572
+  },
+  "communication_delay": 4.9291488,
+  "transferred_bytes": 58239360.0,
+  "scheduling_decisions": 10,
+  "admission_attempts": 10,
+  "admissions_accepted": 10,
+  "rejected_admissions": 0,
+  "rejection_reasons": {},
+  "observation_wait_time": 0.0,
+  "scheduling_computation_seconds": 4.509999416768551e-05,
+  "mean_scheduling_decision_seconds": 4.509999416768551e-06,
+  "simulation_wall_clock_seconds": 0.0010951000731438398,
+  "timing_note": "Policy time includes feature construction and tensor conversion, excludes env.step/reset; wall includes reset/steps, excludes hashing/loading/output."
+}
