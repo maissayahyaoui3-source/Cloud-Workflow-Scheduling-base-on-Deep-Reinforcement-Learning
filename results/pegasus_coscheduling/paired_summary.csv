@@ -1,0 +1,7 @@
+baseline_strategy,config_id,n_workloads,mean_improvement_percent,median_improvement_percent,stdev_improvement_percent,mean_makespan_baseline,mean_makespan_joint,median_makespan_baseline,median_makespan_joint,n_joint_better,n_equal,n_joint_worse,tolerance_seconds
+independent_fcfs_min_finish,A_generous,25,0.7745947640146545,0.0,12.5244195222509,33.665116787555554,33.0784678496,31.629,31.629,8,13,4,1e-06
+independent_fcfs_min_finish,C_constrained,25,-8.220786880702992,-0.07078628925104129,32.776822813277825,40.28200194864762,41.54187234600635,34.038,35.51579961777778,9,2,14,1e-06
+independent_fcfs_min_finish,ALL,50,-3.7230960583441686,0.0,24.97337761727391,36.97355936810159,37.31017009780317,32.70161044444444,32.749249999999996,17,15,18,1e-06
+independent_sjf_min_finish,A_generous,25,0.0,0.0,0.0,33.0784678496,33.0784678496,31.629,31.629,0,25,0,1e-06
+independent_sjf_min_finish,C_constrained,25,0.0,0.0,0.0,41.54187234600635,41.54187234600635,35.51579961777778,35.51579961777778,0,25,0,1e-06
+independent_sjf_min_finish,ALL,50,0.0,0.0,0.0,37.31017009780317,37.31017009780317,32.749249999999996,32.749249999999996,0,50,0,1e-06

@@ -1,0 +1,29 @@
+{
+  "fixed_reference": "independent_fcfs_min_finish",
+  "sd": "sample, ddof=1",
+  "quantiles": "NumPy linear",
+  "paired_delta": "PPO minus baseline; negative favors PPO",
+  "ratio_reduction": "100*(1-mean(PPO)/mean(baseline))",
+  "mean_case_reduction": "mean(100*(1-PPO_i/baseline_i))",
+  "source_macro": "Equal-weight source-instance means; ratio of macro means and mean of instance ratios separately reported",
+  "collective": "Descriptive three-seed average, not ensemble policy nor extra independent source executions",
+  "uncertainty": "Descriptive only; no IID inference, p-values or confidence intervals",
+  "observation_wait_time": "Unavailable: RL path does not update the simulator counter; raw zeros preserved separately, not measurements",
+  "completion_policy": "Report all failures and denominators; paired makespan only for jointly complete cases with explicit counts, never rank incomplete cases by favorable partial time.",
+  "comparators": [
+    "fcfs",
+    "sjf",
+    "independent_fcfs_min_finish",
+    "independent_sjf_min_finish",
+    "joint_min_finish",
+    "random_feasible"
+  ],
+  "tolerance_seconds": 1e-09,
+  "source_group_count": 9,
+  "distinct_workflows": 38,
+  "software_versions": {
+    "python": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+    "numpy": "2.4.4",
+    "matplotlib": "3.11.2"
+  }
+}

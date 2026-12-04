@@ -1,0 +1,23 @@
+[
+  {
+    "seed": 1234,
+    "selected_episode": 575,
+    "development_cases": 96,
+    "exact_reproduction": true,
+    "wall_clock_seconds": 2.3030701000243425
+  },
+  {
+    "seed": 2345,
+    "selected_episode": 225,
+    "development_cases": 96,
+    "exact_reproduction": true,
+    "wall_clock_seconds": 2.2342176999663934
+  },
+  {
+    "seed": 3456,
+    "selected_episode": 550,
+    "development_cases": 96,
+    "exact_reproduction": true,
+    "wall_clock_seconds": 2.434705200023018
+  }
+]

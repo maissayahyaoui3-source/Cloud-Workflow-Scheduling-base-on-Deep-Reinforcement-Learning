@@ -1,0 +1,112 @@
+{
+  "family": "1000genome",
+  "source_instance": "1000genome-chameleon-10ch-100k-001.json",
+  "source_dataset_sha256": "c6c6df92ab866e31061c7d19ac2a7c10a9819fb1b126abf6b808fc5fe55c2c2c",
+  "workload_id": "1000genome/1000genome-chameleon-10ch-100k-001/target10",
+  "workflow_fingerprint": "a61d0178e5c12f2d3ead4d4e2f4255e737a07207fb0b848182cf0f5c74c9a8bf",
+  "task_count": 10,
+  "target_task_count": 10,
+  "dag_depth": 2,
+  "resource_configuration": "A_generous",
+  "observation_delay": 0,
+  "observation_mode": "observed_only_admission",
+  "policy": "fcfs",
+  "ppo_seed": null,
+  "checkpoint_sha256": null,
+  "parameter_sha256_before": null,
+  "parameter_sha256_after": null,
+  "random_policy_seed": null,
+  "makespan": 82.4165,
+  "simulation_time": 82.4165,
+  "completed_tasks": 10,
+  "completion_rate": 1.0,
+  "completed": true,
+  "terminated": true,
+  "truncated": false,
+  "failure_reason": null,
+  "mean_active_cpu_utilization": 0.2064822414460191,
+  "mean_active_memory_utilization": 0.1387067084479392,
+  "active_node_utilization": {
+    "cloud-a": {
+      "active_seconds": 82.4165,
+      "cpu": 0.2064822414460191,
+      "memory": 0.1387067084479392
+    }
+  },
+  "native_node_utilization": {
+    "edge-a": {
+      "cpu": 0.0,
+      "memory": 0.0
+    },
+    "edge-b": {
+      "cpu": 0.0,
+      "memory": 0.0
+    },
+    "cloud-a": {
+      "cpu": 0.2064822414460191,
+      "memory": 0.1387067084479392
+    }
+  },
+  "edge_tasks": 0,
+  "cloud_tasks": 10,
+  "placements": {
+    "individuals_merge_ID0000119": "cloud-a",
+    "sifting_ID0000120": "cloud-a",
+    "frequency_ID0000248": "cloud-a",
+    "frequency_ID0000252": "cloud-a",
+    "frequency_ID0000254": "cloud-a",
+    "frequency_ID0000258": "cloud-a",
+    "mutation_overlap_ID0000249": "cloud-a",
+    "mutation_overlap_ID0000251": "cloud-a",
+    "mutation_overlap_ID0000257": "cloud-a",
+    "mutation_overlap_ID0000259": "cloud-a"
+  },
+  "task_start_times": {
+    "individuals_merge_ID0000119": 0.0,
+    "sifting_ID0000120": 0.0,
+    "frequency_ID0000248": 17.5635,
+    "frequency_ID0000252": 17.5635,
+    "frequency_ID0000254": 17.5635,
+    "frequency_ID0000258": 17.5635,
+    "mutation_overlap_ID0000249": 17.5635,
+    "mutation_overlap_ID0000251": 17.5635,
+    "mutation_overlap_ID0000257": 17.5635,
+    "mutation_overlap_ID0000259": 17.5635
+  },
+  "task_finish_times": {
+    "sifting_ID0000120": 2.552,
+    "individuals_merge_ID0000119": 17.5635,
+    "mutation_overlap_ID0000249": 18.5865,
+    "mutation_overlap_ID0000257": 19.181,
+    "mutation_overlap_ID0000259": 19.4985,
+    "mutation_overlap_ID0000251": 26.2975,
+    "frequency_ID0000258": 62.18600000000001,
+    "frequency_ID0000254": 63.68000000000001,
+    "frequency_ID0000252": 65.622,
+    "frequency_ID0000248": 82.4165
+  },
+  "scheduled_finish_times": {
+    "individuals_merge_ID0000119": 17.5635,
+    "sifting_ID0000120": 2.552,
+    "frequency_ID0000248": 82.4165,
+    "frequency_ID0000252": 65.622,
+    "frequency_ID0000254": 63.68000000000001,
+    "frequency_ID0000258": 62.18600000000001,
+    "mutation_overlap_ID0000249": 18.5865,
+    "mutation_overlap_ID0000251": 26.2975,
+    "mutation_overlap_ID0000257": 19.181,
+    "mutation_overlap_ID0000259": 19.4985
+  },
+  "communication_delay": 0.0,
+  "transferred_bytes": 0.0,
+  "scheduling_decisions": 10,
+  "admission_attempts": 10,
+  "admissions_accepted": 10,
+  "rejected_admissions": 0,
+  "rejection_reasons": {},
+  "observation_wait_time": 0.0,
+  "scheduling_computation_seconds": 3.6100042052567005e-05,
+  "mean_scheduling_decision_seconds": 3.6100042052567006e-06,
+  "simulation_wall_clock_seconds": 0.000598000013269484,
+  "timing_note": "Policy time includes feature construction and tensor conversion, excludes env.step/reset; wall includes reset/steps, excludes hashing/loading/output."
+}

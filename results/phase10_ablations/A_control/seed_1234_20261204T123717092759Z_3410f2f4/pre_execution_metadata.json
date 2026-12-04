@@ -1,0 +1,84 @@
+{
+  "capture_stage": "before training execution; before generated result files",
+  "captured_at_utc": "2026-12-04T12:37:17.095634+00:00",
+  "git_commit": "9e85c3343531fe81cb1d378a68c11872b86f2823",
+  "git_status_porcelain_before_execution": " M Envs/edge_cloud_rl_env.py\n M rl/ppo_agent.py\n?? Envs/__pycache__/edge_cloud_rl_env.cpython-312.pyc\n?? Envs/__pycache__/edge_cloud_simulator.cpython-312.pyc\n?? Envs/__pycache__/wfcommons_importer.cpython-312.pyc\n?? Envs/__pycache__/workflow_extractor.cpython-312.pyc\n?? __pycache__/edge_cloud_experiment.cpython-312.pyc\n?? __pycache__/generate_sensitivity_report.cpython-312.pyc\n?? __pycache__/phase10_analyze.cpython-312.pyc\n?? __pycache__/prepare_phase10_validation.cpython-312.pyc\n?? __pycache__/run_montage_pilot_experiments.cpython-312.pyc\n?? __pycache__/run_phase10_ablations.cpython-312.pyc\n?? __pycache__/train_edge_cloud_ppo.cpython-312.pyc\n?? __pycache__/train_full_ppo.cpython-312.pyc\n?? configs/phase10_ablation_plan.json\n?? configs/phase10_validation.json\n?? configs/phase10_validation_corrected.json\n?? descriptionFiles/PHASE10B_ABLATION_PROTOCOL.md\n?? descriptionFiles/PHASE10_INSTABILITY_ANALYSIS.md\n?? phase10_analyze.py\n?? phase10_summarize.py\n?? phase10_verify_checkpoints.py\n?? prepare_phase10_validation.py\n?? results/phase10_ablations/A_control/seed_1234_20261204T123155488681Z_d2851c98/baseline_validation.json\n?? results/phase10_ablations/A_control/seed_1234_20261204T123155488681Z_d2851c98/best.pt\n?? results/phase10_ablations/A_control/seed_1234_20261204T123155488681Z_d2851c98/effective_configuration.json\n?? results/phase10_ablations/A_control/seed_1234_20261204T123155488681Z_d2851c98/last.pt\n?? results/phase10_ablations/A_control/seed_1234_20261204T123155488681Z_d2851c98/pre_execution_metadata.json\n?? results/phase10_ablations/A_control/seed_1234_20261204T123155488681Z_d2851c98/run_summary.json\n?? results/phase10_ablations/A_control/seed_1234_20261204T123155488681Z_d2851c98/training_log.json\n?? results/phase10_ablations/A_control/seed_1234_20261204T123155488681Z_d2851c98/training_workloads.json\n?? results/phase10_ablations/A_control/seed_1234_20261204T123155488681Z_d2851c98/validation_log.json\n?? results/phase10_ablations/B_mixed/seed_1234_20261204T123205704381Z_d77a4b4f/baseline_validation.json\n?? results/phase10_ablations/B_mixed/seed_1234_20261204T123205704381Z_d77a4b4f/best.pt\n?? results/phase10_ablations/B_mixed/seed_1234_20261204T123205704381Z_d77a4b4f/effective_configuration.json\n?? results/phase10_ablations/B_mixed/seed_1234_20261204T123205704381Z_d77a4b4f/last.pt\n?? results/phase10_ablations/B_mixed/seed_1234_20261204T123205704381Z_d77a4b4f/pre_execution_metadata.json\n?? results/phase10_ablations/B_mixed/seed_1234_20261204T123205704381Z_d77a4b4f/run_summary.json\n?? results/phase10_ablations/B_mixed/seed_1234_20261204T123205704381Z_d77a4b4f/training_log.json\n?? results/phase10_ablations/B_mixed/seed_1234_20261204T123205704381Z_d77a4b4f/training_workloads.json\n?? results/phase10_ablations/B_mixed/seed_1234_20261204T123205704381Z_d77a4b4f/validation_log.json\n?? results/phase10_ablations/C_decay/seed_1234_20261204T123213008330Z_eeac0a9f/baseline_validation.json\n?? results/phase10_ablations/C_decay/seed_1234_20261204T123213008330Z_eeac0a9f/best.pt\n?? results/phase10_ablations/C_decay/seed_1234_20261204T123213008330Z_eeac0a9f/effective_configuration.json\n?? results/phase10_ablations/C_decay/seed_1234_20261204T123213008330Z_eeac0a9f/last.pt\n?? results/phase10_ablations/C_decay/seed_1234_20261204T123213008330Z_eeac0a9f/pre_execution_metadata.json\n?? results/phase10_ablations/C_decay/seed_1234_20261204T123213008330Z_eeac0a9f/run_summary.json\n?? results/phase10_ablations/C_decay/seed_1234_20261204T123213008330Z_eeac0a9f/training_log.json\n?? results/phase10_ablations/C_decay/seed_1234_20261204T123213008330Z_eeac0a9f/training_workloads.json\n?? results/phase10_ablations/C_decay/seed_1234_20261204T123213008330Z_eeac0a9f/validation_log.json\n?? results/phase10_diagnostics/development_by_condition.csv\n?? results/phase10_diagnostics/development_checkpoint_sizes.png\n?? results/phase10_diagnostics/development_paired_vs_independent_fcfs.csv\n?? results/phase10_diagnostics/development_per_case.csv\n?? results/phase10_diagnostics/development_workloads.csv\n?? results/phase10_diagnostics/phase9_by_size_topology.csv\n?? results/phase10_diagnostics/phase9_checkpoint_reproduction.csv\n?? results/phase10_diagnostics/phase9_episodes.csv\n?? results/phase10_diagnostics/phase9_instability.png\n?? results/phase10_diagnostics/phase9_source_hashes.csv\n?? results/phase10_diagnostics/phase9_transition_checkpoints.csv\n?? results/phase10_diagnostics/phase9_validation_per_workload.csv\n?? results/phase10_diagnostics/provenance.json\n?? results/phase10_diagnostics_reproduction/development_by_condition.csv\n?? results/phase10_diagnostics_reproduction/development_checkpoint_sizes.png\n?? results/phase10_diagnostics_reproduction/development_paired_vs_independent_fcfs.csv\n?? results/phase10_diagnostics_reproduction/development_per_case.csv\n?? results/phase10_diagnostics_reproduction/development_workloads.csv\n?? results/phase10_diagnostics_reproduction/phase9_by_size_topology.csv\n?? results/phase10_diagnostics_reproduction/phase9_checkpoint_reproduction.csv\n?? results/phase10_diagnostics_reproduction/phase9_episodes.csv\n?? results/phase10_diagnostics_reproduction/phase9_instability.png\n?? results/phase10_diagnostics_reproduction/phase9_source_hashes.csv\n?? results/phase10_diagnostics_reproduction/phase9_transition_checkpoints.csv\n?? results/phase10_diagnostics_reproduction/phase9_validation_per_workload.csv\n?? results/phase10_diagnostics_reproduction/provenance.json\n?? results/phase10_validation_corrected_reassessment/corrected_per_case.csv\n?? results/phase10_validation_corrected_reassessment/summary.json\n?? rl/__pycache__/__init__.cpython-312.pyc\n?? rl/__pycache__/actor_critic.cpython-312.pyc\n?? rl/__pycache__/baselines.cpython-312.pyc\n?? rl/__pycache__/features.cpython-312.pyc\n?? rl/__pycache__/phase10_diagnostics.cpython-312.pyc\n?? rl/__pycache__/phase10_validation.cpython-312.pyc\n?? rl/__pycache__/ppo_agent.cpython-312.pyc\n?? rl/__pycache__/rollout_buffer.cpython-312.pyc\n?? rl/__pycache__/workload_provider.cpython-312.pyc\n?? rl/phase10_diagnostics.py\n?? rl/phase10_validation.py\n?? run_phase10_ablations.py\n?? tests/__pycache__/__init__.cpython-312.pyc\n?? tests/__pycache__/test_dataset_preparation.cpython-312.pyc\n?? tests/__pycache__/test_edge_cloud_rl_env.cpython-312.pyc\n?? tests/__pycache__/test_edge_cloud_simulator.cpython-312.pyc\n?? tests/__pycache__/test_phase10_diagnostics.cpython-312.pyc\n?? tests/__pycache__/test_phase10_validation.cpython-312.pyc\n?? tests/__pycache__/test_phase10b.cpython-312.pyc\n?? tests/__pycache__/test_ppo_agent.cpython-312.pyc\n?? tests/__pycache__/test_wfcommons_importer.cpython-312.pyc\n?? tests/__pycache__/test_workflow_extractor.cpython-312.pyc\n?? tests/test_phase10_diagnostics.py\n?? tests/test_phase10_validation.py\n?? tests/test_phase10b.py\n",
+  "working_tree_clean_before_execution": false,
+  "source_sha256": {
+    "run_phase10_ablations.py": "5b32409a6fc3bc53d287874d1d19c226eb53b9452c6d521f0639c2cef29872ce",
+    "train_full_ppo.py": "cad4fff63e59a7c23e9885f96c3f5f0f73743afbe4b82c1892d4526a76524bc0",
+    "Envs/edge_cloud_rl_env.py": "fe39de13ebce6a3872a652a3aa0f14f7e134e179b9c402b2f0628a6472e6f852",
+    "Envs/edge_cloud_simulator.py": "d2fca5cea68c15e7949338490e8c8e3c93a01c6946cee9e1ee6ab1f75fe341a6",
+    "rl/features.py": "a9ba0d594033eae2cc1f7190bbc11e412a89f4a39738d6f460d015143c299a89",
+    "rl/actor_critic.py": "02f9b20ba671eed6f0a79bcbbfcc527ab36d9f10a6df748ccda52d9ed918873c",
+    "rl/ppo_agent.py": "548e6a7e73d00efd06958b45e94b3f10902ca7c58dd1018a815a0bbb94b0fcb3",
+    "rl/rollout_buffer.py": "c47f085481b3ef6642517fe813b7502ab062b12cc33f32ac7006b0079e51fd6e",
+    "rl/baselines.py": "0284459bdec66cd33c22aa4165fe01d9194f997f2f291841c74e75015d160719",
+    "rl/workload_provider.py": "e49b0c7f9c28b4f9015fa9fd089ba1c18f96073a51d3558b4f00fc226f657977",
+    "rl/phase10_validation.py": "d3007c197a01e88125e53df36e660682f0f045f7db68c90a9ae1bb2ccad39044"
+  },
+  "configuration_sha256": {
+    "configs\\phase10_ablation_plan.json": "c985532f441f9c551119625b451abbc56c21fb05584c6acbf9a06b3eaa7792ec",
+    "configs\\ppo_full_training.json": "4b4575a7edad91f81a69da689deced5f8b863e7a3e57959d87d0e1006d71af52",
+    "configs\\phase10_validation.json": "be624952f47a206d63f19d83e8006d1f83590a69895c076af8314e2e3a8d4958",
+    "configs\\phase10_validation_corrected.json": "009aff8b2eb3a08dfefa9d3026fb7dcfc3c9c171be3004ddf920610eb359299c",
+    "configs\\edge_cloud_pegasus_c_constrained.json": "a73874494f2615b398fde2be74cffb373858c55a761280a8b823f8869da66617",
+    "effective_configuration.json": "7f84ba400a51ecbf49f82d590c95b6a3b93152f86feb4a460928c5c7afb67616"
+  },
+  "training_workload_manifest": {
+    "path": "results\\phase10_ablations\\A_control\\seed_1234_20261204T123717092759Z_3410f2f4\\training_workloads.json",
+    "sha256": "ec5d19b97fd511d77b6553bb4d0d1f69f2ca113d671b71e8a1fc16cd58de8c60"
+  },
+  "validation_manifest": {
+    "path": "configs\\phase10_validation_corrected.json",
+    "sha256": "009aff8b2eb3a08dfefa9d3026fb7dcfc3c9c171be3004ddf920610eb359299c"
+  },
+  "python_version": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+  "pytorch_version": "2.11.0+cpu",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "random_seeds": {
+    "training_curriculum": 1234,
+    "torch": 1234,
+    "B_mixed_allocation": null,
+    "random_feasible_validation": "SHA-256(workflow_fingerprint, delay, phase10b)"
+  },
+  "full_hyperparameter_configuration": {
+    "arm_definition": {
+      "curriculum": "phase9_original",
+      "learning_rate": "constant 0.0003",
+      "target_kl": null
+    },
+    "hyperparameters": {
+      "learning_rate": 0.0003,
+      "gamma": 0.99,
+      "gae_lambda": 0.95,
+      "clip_eps": 0.2,
+      "value_coef": 0.5,
+      "entropy_coef": 0.01,
+      "max_grad_norm": 0.5,
+      "update_epochs": 4,
+      "normalize_advantages": true,
+      "hidden_dim": 64,
+      "comment_hidden_dim": "Unchanged from Phase 8 ActorCritic (HIDDEN_DIM=64); feature_dim/global_dim are derived automatically from rl/features.py, not hardcoded.",
+      "comment_gamma": "gamma=0.99 slightly discounts long-horizon credit assignment; for a pure makespan-minimization objective gamma=1.0 would be the exact analogue of Task 6's 'sum(raw_rewards) == -makespan' property for ALL partial returns, not just gamma=1 full-episode sums. gamma=0.99 is kept (not 1.0) because PPO's value function is easier to fit with a finite discount and episodes here are short (tens to low hundreds of steps) so the discount bias on episode-level ordering is small; this is a documented design choice, not claimed to be exact makespan optimization at the per-step level.",
+      "reward_scale": 1.0,
+      "comment_reward_scale": "No reward normalization applied (Task 6: avoid introducing evaluation leakage via statistics fit on any particular workload set); raw -(elapsed time) reward is used directly, consistent with the validated sum(raw_rewards) == -makespan property."
+    },
+    "curriculum": "phase9_original",
+    "learning_rate_schedule": "constant 0.0003",
+    "target_kl": null,
+    "controlled_variables": [
+      "Actor-Critic architecture and feature construction",
+      "reward, gamma, GAE lambda, clip epsilon, optimizer and update epochs",
+      "reference resource configuration and observation-delay set",
+      "fixed corrected development validation workloads and policy baselines",
+      "one independently reset episode per PPO update",
+      "deterministic validation and completion-first checkpoint ranking"
+    ]
+  },
+  "experiment": "A_control",
+  "seed": 1234,
+  "episode_budget": 1,
+  "transition_budget": null,
+  "evaluation_frequency_episodes": 25
+}

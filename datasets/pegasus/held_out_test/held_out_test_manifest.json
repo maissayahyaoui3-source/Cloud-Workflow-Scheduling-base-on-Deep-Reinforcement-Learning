@@ -1,0 +1,1282 @@
+{
+  "description": "Index of held-out test sub-workflows extracted from independent real WfCommons execution instances (NOT used in PPO training or validation). See overlap_within_instance for documented dependence between sub-workflow sizes extracted from the SAME source instance -- these are NOT independent samples.",
+  "extraction_seed": 1,
+  "target_sizes": [
+    10,
+    20,
+    30,
+    40,
+    50
+  ],
+  "entries": [
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-005d-001.json",
+      "target_size": 10,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/montage/montage-chameleon-2mass-005d-001/10/seed1.json",
+      "actual_task_count": 10,
+      "preserved_edge_count": 16,
+      "dag_depth": 4,
+      "boundary_dependencies": 11,
+      "source_dataset_sha256": "ce48aaae97f9ac253d6df48d0da86a244cb40bcff02229e30c10af0db72629fa",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/montage/montage-chameleon-2mass-005d-001.json"
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-005d-001.json",
+      "target_size": 20,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/montage/montage-chameleon-2mass-005d-001/20/seed1.json",
+      "actual_task_count": 20,
+      "preserved_edge_count": 38,
+      "dag_depth": 8,
+      "boundary_dependencies": 2,
+      "source_dataset_sha256": "ce48aaae97f9ac253d6df48d0da86a244cb40bcff02229e30c10af0db72629fa",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/montage/montage-chameleon-2mass-005d-001.json"
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-005d-001.json",
+      "target_size": 30,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/montage/montage-chameleon-2mass-005d-001/30/seed1.json",
+      "actual_task_count": 30,
+      "preserved_edge_count": 52,
+      "dag_depth": 8,
+      "boundary_dependencies": 15,
+      "source_dataset_sha256": "ce48aaae97f9ac253d6df48d0da86a244cb40bcff02229e30c10af0db72629fa",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/montage/montage-chameleon-2mass-005d-001.json"
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-005d-001.json",
+      "target_size": 40,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/montage/montage-chameleon-2mass-005d-001/40/seed1.json",
+      "actual_task_count": 40,
+      "preserved_edge_count": 69,
+      "dag_depth": 8,
+      "boundary_dependencies": 23,
+      "source_dataset_sha256": "ce48aaae97f9ac253d6df48d0da86a244cb40bcff02229e30c10af0db72629fa",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/montage/montage-chameleon-2mass-005d-001.json"
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-005d-001.json",
+      "target_size": 50,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/montage/montage-chameleon-2mass-005d-001/50/seed1.json",
+      "actual_task_count": 50,
+      "preserved_edge_count": 92,
+      "dag_depth": 8,
+      "boundary_dependencies": 16,
+      "source_dataset_sha256": "ce48aaae97f9ac253d6df48d0da86a244cb40bcff02229e30c10af0db72629fa",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/montage/montage-chameleon-2mass-005d-001.json"
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-01d-001.json",
+      "target_size": 10,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/montage/montage-chameleon-2mass-01d-001/10/seed1.json",
+      "actual_task_count": 10,
+      "preserved_edge_count": 20,
+      "dag_depth": 4,
+      "boundary_dependencies": 14,
+      "source_dataset_sha256": "7f615b37a39ea359a7b33eb80dd26a0e89764343b2ed8e18109a4e6fe871c977",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/montage/montage-chameleon-2mass-01d-001.json"
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-01d-001.json",
+      "target_size": 20,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/montage/montage-chameleon-2mass-01d-001/20/seed1.json",
+      "actual_task_count": 20,
+      "preserved_edge_count": 37,
+      "dag_depth": 8,
+      "boundary_dependencies": 29,
+      "source_dataset_sha256": "7f615b37a39ea359a7b33eb80dd26a0e89764343b2ed8e18109a4e6fe871c977",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/montage/montage-chameleon-2mass-01d-001.json"
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-01d-001.json",
+      "target_size": 30,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/montage/montage-chameleon-2mass-01d-001/30/seed1.json",
+      "actual_task_count": 30,
+      "preserved_edge_count": 62,
+      "dag_depth": 8,
+      "boundary_dependencies": 17,
+      "source_dataset_sha256": "7f615b37a39ea359a7b33eb80dd26a0e89764343b2ed8e18109a4e6fe871c977",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/montage/montage-chameleon-2mass-01d-001.json"
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-01d-001.json",
+      "target_size": 40,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/montage/montage-chameleon-2mass-01d-001/40/seed1.json",
+      "actual_task_count": 40,
+      "preserved_edge_count": 84,
+      "dag_depth": 8,
+      "boundary_dependencies": 24,
+      "source_dataset_sha256": "7f615b37a39ea359a7b33eb80dd26a0e89764343b2ed8e18109a4e6fe871c977",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/montage/montage-chameleon-2mass-01d-001.json"
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-01d-001.json",
+      "target_size": 50,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/montage/montage-chameleon-2mass-01d-001/50/seed1.json",
+      "actual_task_count": 50,
+      "preserved_edge_count": 99,
+      "dag_depth": 8,
+      "boundary_dependencies": 31,
+      "source_dataset_sha256": "7f615b37a39ea359a7b33eb80dd26a0e89764343b2ed8e18109a4e6fe871c977",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/montage/montage-chameleon-2mass-01d-001.json"
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-015d-001.json",
+      "target_size": 10,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/montage/montage-chameleon-2mass-015d-001/10/seed1.json",
+      "actual_task_count": 10,
+      "preserved_edge_count": 14,
+      "dag_depth": 3,
+      "boundary_dependencies": 79,
+      "source_dataset_sha256": "4a3c38d92b80f6d98627f388899f302653b46857d8a8524372110256653e3da3",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/montage/montage-chameleon-2mass-015d-001.json"
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-015d-001.json",
+      "target_size": 20,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/montage/montage-chameleon-2mass-015d-001/20/seed1.json",
+      "actual_task_count": 20,
+      "preserved_edge_count": 30,
+      "dag_depth": 3,
+      "boundary_dependencies": 77,
+      "source_dataset_sha256": "4a3c38d92b80f6d98627f388899f302653b46857d8a8524372110256653e3da3",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/montage/montage-chameleon-2mass-015d-001.json"
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-015d-001.json",
+      "target_size": 30,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/montage/montage-chameleon-2mass-015d-001/30/seed1.json",
+      "actual_task_count": 30,
+      "preserved_edge_count": 41,
+      "dag_depth": 3,
+      "boundary_dependencies": 85,
+      "source_dataset_sha256": "4a3c38d92b80f6d98627f388899f302653b46857d8a8524372110256653e3da3",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/montage/montage-chameleon-2mass-015d-001.json"
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-015d-001.json",
+      "target_size": 40,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/montage/montage-chameleon-2mass-015d-001/40/seed1.json",
+      "actual_task_count": 40,
+      "preserved_edge_count": 51,
+      "dag_depth": 3,
+      "boundary_dependencies": 95,
+      "source_dataset_sha256": "4a3c38d92b80f6d98627f388899f302653b46857d8a8524372110256653e3da3",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/montage/montage-chameleon-2mass-015d-001.json"
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-015d-001.json",
+      "target_size": 50,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/montage/montage-chameleon-2mass-015d-001/50/seed1.json",
+      "actual_task_count": 50,
+      "preserved_edge_count": 61,
+      "dag_depth": 3,
+      "boundary_dependencies": 105,
+      "source_dataset_sha256": "4a3c38d92b80f6d98627f388899f302653b46857d8a8524372110256653e3da3",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/montage/montage-chameleon-2mass-015d-001.json"
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-1seq-100k-001.json",
+      "target_size": 10,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/epigenomics/epigenomics-chameleon-hep-1seq-100k-001/10/seed1.json",
+      "actual_task_count": 10,
+      "preserved_edge_count": 9,
+      "dag_depth": 6,
+      "boundary_dependencies": 17,
+      "source_dataset_sha256": "506a80e2adc5f9d813af0ec133393b85d908a4ca1bd27b193c268ad4219747c8",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/epigenomics/epigenomics-chameleon-hep-1seq-100k-001.json"
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-1seq-100k-001.json",
+      "target_size": 20,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/epigenomics/epigenomics-chameleon-hep-1seq-100k-001/20/seed1.json",
+      "actual_task_count": 20,
+      "preserved_edge_count": 19,
+      "dag_depth": 7,
+      "boundary_dependencies": 17,
+      "source_dataset_sha256": "506a80e2adc5f9d813af0ec133393b85d908a4ca1bd27b193c268ad4219747c8",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/epigenomics/epigenomics-chameleon-hep-1seq-100k-001.json"
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-1seq-100k-001.json",
+      "target_size": 30,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/epigenomics/epigenomics-chameleon-hep-1seq-100k-001/30/seed1.json",
+      "actual_task_count": 30,
+      "preserved_edge_count": 29,
+      "dag_depth": 8,
+      "boundary_dependencies": 17,
+      "source_dataset_sha256": "506a80e2adc5f9d813af0ec133393b85d908a4ca1bd27b193c268ad4219747c8",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/epigenomics/epigenomics-chameleon-hep-1seq-100k-001.json"
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-1seq-100k-001.json",
+      "target_size": 40,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/epigenomics/epigenomics-chameleon-hep-1seq-100k-001/40/seed1.json",
+      "actual_task_count": 40,
+      "preserved_edge_count": 47,
+      "dag_depth": 8,
+      "boundary_dependencies": 1,
+      "source_dataset_sha256": "506a80e2adc5f9d813af0ec133393b85d908a4ca1bd27b193c268ad4219747c8",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/epigenomics/epigenomics-chameleon-hep-1seq-100k-001.json"
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-1seq-100k-001.json",
+      "target_size": 50,
+      "status": "skipped_insufficient_tasks",
+      "available_tasks": 41
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-1seq-50k-001.json",
+      "target_size": 10,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/epigenomics/epigenomics-chameleon-hep-1seq-50k-001/10/seed1.json",
+      "actual_task_count": 10,
+      "preserved_edge_count": 9,
+      "dag_depth": 6,
+      "boundary_dependencies": 33,
+      "source_dataset_sha256": "7b2d8d332d271d2edfc983a027bc155615227fbb2affeb446fab36a58dba6822",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json"
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-1seq-50k-001.json",
+      "target_size": 20,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/epigenomics/epigenomics-chameleon-hep-1seq-50k-001/20/seed1.json",
+      "actual_task_count": 20,
+      "preserved_edge_count": 19,
+      "dag_depth": 7,
+      "boundary_dependencies": 33,
+      "source_dataset_sha256": "7b2d8d332d271d2edfc983a027bc155615227fbb2affeb446fab36a58dba6822",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json"
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-1seq-50k-001.json",
+      "target_size": 30,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/epigenomics/epigenomics-chameleon-hep-1seq-50k-001/30/seed1.json",
+      "actual_task_count": 30,
+      "preserved_edge_count": 29,
+      "dag_depth": 7,
+      "boundary_dependencies": 33,
+      "source_dataset_sha256": "7b2d8d332d271d2edfc983a027bc155615227fbb2affeb446fab36a58dba6822",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json"
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-1seq-50k-001.json",
+      "target_size": 40,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/epigenomics/epigenomics-chameleon-hep-1seq-50k-001/40/seed1.json",
+      "actual_task_count": 40,
+      "preserved_edge_count": 39,
+      "dag_depth": 7,
+      "boundary_dependencies": 33,
+      "source_dataset_sha256": "7b2d8d332d271d2edfc983a027bc155615227fbb2affeb446fab36a58dba6822",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json"
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-1seq-50k-001.json",
+      "target_size": 50,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/epigenomics/epigenomics-chameleon-hep-1seq-50k-001/50/seed1.json",
+      "actual_task_count": 50,
+      "preserved_edge_count": 49,
+      "dag_depth": 8,
+      "boundary_dependencies": 33,
+      "source_dataset_sha256": "7b2d8d332d271d2edfc983a027bc155615227fbb2affeb446fab36a58dba6822",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json"
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-2seq-50k-001.json",
+      "target_size": 10,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/epigenomics/epigenomics-chameleon-hep-2seq-50k-001/10/seed1.json",
+      "actual_task_count": 10,
+      "preserved_edge_count": 9,
+      "dag_depth": 6,
+      "boundary_dependencies": 73,
+      "source_dataset_sha256": "3566455435cbc197c1ac83b173a78dd1d0d282d88ff40eea291216e10b2e64b6",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/epigenomics/epigenomics-chameleon-hep-2seq-50k-001.json"
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-2seq-50k-001.json",
+      "target_size": 20,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/epigenomics/epigenomics-chameleon-hep-2seq-50k-001/20/seed1.json",
+      "actual_task_count": 20,
+      "preserved_edge_count": 19,
+      "dag_depth": 6,
+      "boundary_dependencies": 73,
+      "source_dataset_sha256": "3566455435cbc197c1ac83b173a78dd1d0d282d88ff40eea291216e10b2e64b6",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/epigenomics/epigenomics-chameleon-hep-2seq-50k-001.json"
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-2seq-50k-001.json",
+      "target_size": 30,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/epigenomics/epigenomics-chameleon-hep-2seq-50k-001/30/seed1.json",
+      "actual_task_count": 30,
+      "preserved_edge_count": 29,
+      "dag_depth": 7,
+      "boundary_dependencies": 74,
+      "source_dataset_sha256": "3566455435cbc197c1ac83b173a78dd1d0d282d88ff40eea291216e10b2e64b6",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/epigenomics/epigenomics-chameleon-hep-2seq-50k-001.json"
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-2seq-50k-001.json",
+      "target_size": 40,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/epigenomics/epigenomics-chameleon-hep-2seq-50k-001/40/seed1.json",
+      "actual_task_count": 40,
+      "preserved_edge_count": 39,
+      "dag_depth": 7,
+      "boundary_dependencies": 74,
+      "source_dataset_sha256": "3566455435cbc197c1ac83b173a78dd1d0d282d88ff40eea291216e10b2e64b6",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/epigenomics/epigenomics-chameleon-hep-2seq-50k-001.json"
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-2seq-50k-001.json",
+      "target_size": 50,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/epigenomics/epigenomics-chameleon-hep-2seq-50k-001/50/seed1.json",
+      "actual_task_count": 50,
+      "preserved_edge_count": 49,
+      "dag_depth": 7,
+      "boundary_dependencies": 74,
+      "source_dataset_sha256": "3566455435cbc197c1ac83b173a78dd1d0d282d88ff40eea291216e10b2e64b6",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/epigenomics/epigenomics-chameleon-hep-2seq-50k-001.json"
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-10ch-100k-001.json",
+      "target_size": 10,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/1000genome/1000genome-chameleon-10ch-100k-001/10/seed1.json",
+      "actual_task_count": 10,
+      "preserved_edge_count": 16,
+      "dag_depth": 2,
+      "boundary_dependencies": 22,
+      "source_dataset_sha256": "c6c6df92ab866e31061c7d19ac2a7c10a9819fb1b126abf6b808fc5fe55c2c2c",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/1000genome/1000genome-chameleon-10ch-100k-001.json"
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-10ch-100k-001.json",
+      "target_size": 20,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/1000genome/1000genome-chameleon-10ch-100k-001/20/seed1.json",
+      "actual_task_count": 20,
+      "preserved_edge_count": 32,
+      "dag_depth": 3,
+      "boundary_dependencies": 6,
+      "source_dataset_sha256": "c6c6df92ab866e31061c7d19ac2a7c10a9819fb1b126abf6b808fc5fe55c2c2c",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/1000genome/1000genome-chameleon-10ch-100k-001.json"
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-10ch-100k-001.json",
+      "target_size": 30,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/1000genome/1000genome-chameleon-10ch-100k-001/30/seed1.json",
+      "actual_task_count": 26,
+      "preserved_edge_count": 38,
+      "dag_depth": 3,
+      "boundary_dependencies": 0,
+      "source_dataset_sha256": "c6c6df92ab866e31061c7d19ac2a7c10a9819fb1b126abf6b808fc5fe55c2c2c",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/1000genome/1000genome-chameleon-10ch-100k-001.json"
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-10ch-100k-001.json",
+      "target_size": 40,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/1000genome/1000genome-chameleon-10ch-100k-001/40/seed1.json",
+      "actual_task_count": 26,
+      "preserved_edge_count": 38,
+      "dag_depth": 3,
+      "boundary_dependencies": 0,
+      "source_dataset_sha256": "c6c6df92ab866e31061c7d19ac2a7c10a9819fb1b126abf6b808fc5fe55c2c2c",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/1000genome/1000genome-chameleon-10ch-100k-001.json"
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-10ch-100k-001.json",
+      "target_size": 50,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/1000genome/1000genome-chameleon-10ch-100k-001/50/seed1.json",
+      "actual_task_count": 26,
+      "preserved_edge_count": 38,
+      "dag_depth": 3,
+      "boundary_dependencies": 0,
+      "source_dataset_sha256": "c6c6df92ab866e31061c7d19ac2a7c10a9819fb1b126abf6b808fc5fe55c2c2c",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/1000genome/1000genome-chameleon-10ch-100k-001.json"
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-12ch-100k-001.json",
+      "target_size": 10,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/1000genome/1000genome-chameleon-12ch-100k-001/10/seed1.json",
+      "actual_task_count": 10,
+      "preserved_edge_count": 16,
+      "dag_depth": 2,
+      "boundary_dependencies": 22,
+      "source_dataset_sha256": "cffbec2e59bb615f362ee45beb48b89fe81e14fbeed42ef35746089908bd261d",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/1000genome/1000genome-chameleon-12ch-100k-001.json"
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-12ch-100k-001.json",
+      "target_size": 20,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/1000genome/1000genome-chameleon-12ch-100k-001/20/seed1.json",
+      "actual_task_count": 20,
+      "preserved_edge_count": 32,
+      "dag_depth": 3,
+      "boundary_dependencies": 6,
+      "source_dataset_sha256": "cffbec2e59bb615f362ee45beb48b89fe81e14fbeed42ef35746089908bd261d",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/1000genome/1000genome-chameleon-12ch-100k-001.json"
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-12ch-100k-001.json",
+      "target_size": 30,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/1000genome/1000genome-chameleon-12ch-100k-001/30/seed1.json",
+      "actual_task_count": 26,
+      "preserved_edge_count": 38,
+      "dag_depth": 3,
+      "boundary_dependencies": 0,
+      "source_dataset_sha256": "cffbec2e59bb615f362ee45beb48b89fe81e14fbeed42ef35746089908bd261d",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/1000genome/1000genome-chameleon-12ch-100k-001.json"
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-12ch-100k-001.json",
+      "target_size": 40,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/1000genome/1000genome-chameleon-12ch-100k-001/40/seed1.json",
+      "actual_task_count": 26,
+      "preserved_edge_count": 38,
+      "dag_depth": 3,
+      "boundary_dependencies": 0,
+      "source_dataset_sha256": "cffbec2e59bb615f362ee45beb48b89fe81e14fbeed42ef35746089908bd261d",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/1000genome/1000genome-chameleon-12ch-100k-001.json"
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-12ch-100k-001.json",
+      "target_size": 50,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/1000genome/1000genome-chameleon-12ch-100k-001/50/seed1.json",
+      "actual_task_count": 26,
+      "preserved_edge_count": 38,
+      "dag_depth": 3,
+      "boundary_dependencies": 0,
+      "source_dataset_sha256": "cffbec2e59bb615f362ee45beb48b89fe81e14fbeed42ef35746089908bd261d",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/1000genome/1000genome-chameleon-12ch-100k-001.json"
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-14ch-100k-001.json",
+      "target_size": 10,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/1000genome/1000genome-chameleon-14ch-100k-001/10/seed1.json",
+      "actual_task_count": 10,
+      "preserved_edge_count": 16,
+      "dag_depth": 2,
+      "boundary_dependencies": 22,
+      "source_dataset_sha256": "acfb41c0a249318e40b137eff00c68f427366e45d9980822169311795b53d3dd",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/1000genome/1000genome-chameleon-14ch-100k-001.json"
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-14ch-100k-001.json",
+      "target_size": 20,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/1000genome/1000genome-chameleon-14ch-100k-001/20/seed1.json",
+      "actual_task_count": 20,
+      "preserved_edge_count": 32,
+      "dag_depth": 3,
+      "boundary_dependencies": 6,
+      "source_dataset_sha256": "acfb41c0a249318e40b137eff00c68f427366e45d9980822169311795b53d3dd",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/1000genome/1000genome-chameleon-14ch-100k-001.json"
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-14ch-100k-001.json",
+      "target_size": 30,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/1000genome/1000genome-chameleon-14ch-100k-001/30/seed1.json",
+      "actual_task_count": 26,
+      "preserved_edge_count": 38,
+      "dag_depth": 3,
+      "boundary_dependencies": 0,
+      "source_dataset_sha256": "acfb41c0a249318e40b137eff00c68f427366e45d9980822169311795b53d3dd",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/1000genome/1000genome-chameleon-14ch-100k-001.json"
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-14ch-100k-001.json",
+      "target_size": 40,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/1000genome/1000genome-chameleon-14ch-100k-001/40/seed1.json",
+      "actual_task_count": 26,
+      "preserved_edge_count": 38,
+      "dag_depth": 3,
+      "boundary_dependencies": 0,
+      "source_dataset_sha256": "acfb41c0a249318e40b137eff00c68f427366e45d9980822169311795b53d3dd",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/1000genome/1000genome-chameleon-14ch-100k-001.json"
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-14ch-100k-001.json",
+      "target_size": 50,
+      "status": "extracted",
+      "manifest_path": "datasets/pegasus/held_out_test/1000genome/1000genome-chameleon-14ch-100k-001/50/seed1.json",
+      "actual_task_count": 26,
+      "preserved_edge_count": 38,
+      "dag_depth": 3,
+      "boundary_dependencies": 0,
+      "source_dataset_sha256": "acfb41c0a249318e40b137eff00c68f427366e45d9980822169311795b53d3dd",
+      "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/1000genome/1000genome-chameleon-14ch-100k-001.json"
+    }
+  ],
+  "overlap_within_instance": [
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-005d-001.json",
+      "size_a": 10,
+      "size_b": 20,
+      "shared_task_count": 10,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-005d-001.json",
+      "size_a": 10,
+      "size_b": 30,
+      "shared_task_count": 10,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-005d-001.json",
+      "size_a": 10,
+      "size_b": 40,
+      "shared_task_count": 10,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-005d-001.json",
+      "size_a": 10,
+      "size_b": 50,
+      "shared_task_count": 10,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-005d-001.json",
+      "size_a": 20,
+      "size_b": 30,
+      "shared_task_count": 20,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-005d-001.json",
+      "size_a": 20,
+      "size_b": 40,
+      "shared_task_count": 20,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-005d-001.json",
+      "size_a": 20,
+      "size_b": 50,
+      "shared_task_count": 20,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-005d-001.json",
+      "size_a": 30,
+      "size_b": 40,
+      "shared_task_count": 30,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-005d-001.json",
+      "size_a": 30,
+      "size_b": 50,
+      "shared_task_count": 30,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-005d-001.json",
+      "size_a": 40,
+      "size_b": 50,
+      "shared_task_count": 40,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-01d-001.json",
+      "size_a": 10,
+      "size_b": 20,
+      "shared_task_count": 10,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-01d-001.json",
+      "size_a": 10,
+      "size_b": 30,
+      "shared_task_count": 10,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-01d-001.json",
+      "size_a": 10,
+      "size_b": 40,
+      "shared_task_count": 10,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-01d-001.json",
+      "size_a": 10,
+      "size_b": 50,
+      "shared_task_count": 10,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-01d-001.json",
+      "size_a": 20,
+      "size_b": 30,
+      "shared_task_count": 20,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-01d-001.json",
+      "size_a": 20,
+      "size_b": 40,
+      "shared_task_count": 20,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-01d-001.json",
+      "size_a": 20,
+      "size_b": 50,
+      "shared_task_count": 20,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-01d-001.json",
+      "size_a": 30,
+      "size_b": 40,
+      "shared_task_count": 30,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-01d-001.json",
+      "size_a": 30,
+      "size_b": 50,
+      "shared_task_count": 30,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-01d-001.json",
+      "size_a": 40,
+      "size_b": 50,
+      "shared_task_count": 40,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-015d-001.json",
+      "size_a": 10,
+      "size_b": 20,
+      "shared_task_count": 10,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-015d-001.json",
+      "size_a": 10,
+      "size_b": 30,
+      "shared_task_count": 10,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-015d-001.json",
+      "size_a": 10,
+      "size_b": 40,
+      "shared_task_count": 10,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-015d-001.json",
+      "size_a": 10,
+      "size_b": 50,
+      "shared_task_count": 10,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-015d-001.json",
+      "size_a": 20,
+      "size_b": 30,
+      "shared_task_count": 20,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-015d-001.json",
+      "size_a": 20,
+      "size_b": 40,
+      "shared_task_count": 20,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-015d-001.json",
+      "size_a": 20,
+      "size_b": 50,
+      "shared_task_count": 20,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-015d-001.json",
+      "size_a": 30,
+      "size_b": 40,
+      "shared_task_count": 30,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-015d-001.json",
+      "size_a": 30,
+      "size_b": 50,
+      "shared_task_count": 30,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "montage",
+      "instance": "montage-chameleon-2mass-015d-001.json",
+      "size_a": 40,
+      "size_b": 50,
+      "shared_task_count": 40,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-1seq-100k-001.json",
+      "size_a": 10,
+      "size_b": 20,
+      "shared_task_count": 10,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-1seq-100k-001.json",
+      "size_a": 10,
+      "size_b": 30,
+      "shared_task_count": 10,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-1seq-100k-001.json",
+      "size_a": 10,
+      "size_b": 40,
+      "shared_task_count": 10,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-1seq-100k-001.json",
+      "size_a": 20,
+      "size_b": 30,
+      "shared_task_count": 20,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-1seq-100k-001.json",
+      "size_a": 20,
+      "size_b": 40,
+      "shared_task_count": 20,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-1seq-100k-001.json",
+      "size_a": 30,
+      "size_b": 40,
+      "shared_task_count": 30,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-1seq-50k-001.json",
+      "size_a": 10,
+      "size_b": 20,
+      "shared_task_count": 10,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-1seq-50k-001.json",
+      "size_a": 10,
+      "size_b": 30,
+      "shared_task_count": 10,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-1seq-50k-001.json",
+      "size_a": 10,
+      "size_b": 40,
+      "shared_task_count": 10,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-1seq-50k-001.json",
+      "size_a": 10,
+      "size_b": 50,
+      "shared_task_count": 10,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-1seq-50k-001.json",
+      "size_a": 20,
+      "size_b": 30,
+      "shared_task_count": 20,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-1seq-50k-001.json",
+      "size_a": 20,
+      "size_b": 40,
+      "shared_task_count": 20,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-1seq-50k-001.json",
+      "size_a": 20,
+      "size_b": 50,
+      "shared_task_count": 20,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-1seq-50k-001.json",
+      "size_a": 30,
+      "size_b": 40,
+      "shared_task_count": 30,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-1seq-50k-001.json",
+      "size_a": 30,
+      "size_b": 50,
+      "shared_task_count": 30,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-1seq-50k-001.json",
+      "size_a": 40,
+      "size_b": 50,
+      "shared_task_count": 40,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-2seq-50k-001.json",
+      "size_a": 10,
+      "size_b": 20,
+      "shared_task_count": 10,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-2seq-50k-001.json",
+      "size_a": 10,
+      "size_b": 30,
+      "shared_task_count": 10,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-2seq-50k-001.json",
+      "size_a": 10,
+      "size_b": 40,
+      "shared_task_count": 10,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-2seq-50k-001.json",
+      "size_a": 10,
+      "size_b": 50,
+      "shared_task_count": 10,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-2seq-50k-001.json",
+      "size_a": 20,
+      "size_b": 30,
+      "shared_task_count": 20,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-2seq-50k-001.json",
+      "size_a": 20,
+      "size_b": 40,
+      "shared_task_count": 20,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-2seq-50k-001.json",
+      "size_a": 20,
+      "size_b": 50,
+      "shared_task_count": 20,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-2seq-50k-001.json",
+      "size_a": 30,
+      "size_b": 40,
+      "shared_task_count": 30,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-2seq-50k-001.json",
+      "size_a": 30,
+      "size_b": 50,
+      "shared_task_count": 30,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "epigenomics",
+      "instance": "epigenomics-chameleon-hep-2seq-50k-001.json",
+      "size_a": 40,
+      "size_b": 50,
+      "shared_task_count": 40,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-10ch-100k-001.json",
+      "size_a": 10,
+      "size_b": 20,
+      "shared_task_count": 10,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-10ch-100k-001.json",
+      "size_a": 10,
+      "size_b": 30,
+      "shared_task_count": 10,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-10ch-100k-001.json",
+      "size_a": 10,
+      "size_b": 40,
+      "shared_task_count": 10,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-10ch-100k-001.json",
+      "size_a": 10,
+      "size_b": 50,
+      "shared_task_count": 10,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-10ch-100k-001.json",
+      "size_a": 20,
+      "size_b": 30,
+      "shared_task_count": 20,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-10ch-100k-001.json",
+      "size_a": 20,
+      "size_b": 40,
+      "shared_task_count": 20,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-10ch-100k-001.json",
+      "size_a": 20,
+      "size_b": 50,
+      "shared_task_count": 20,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-10ch-100k-001.json",
+      "size_a": 30,
+      "size_b": 40,
+      "shared_task_count": 26,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-10ch-100k-001.json",
+      "size_a": 30,
+      "size_b": 50,
+      "shared_task_count": 26,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-10ch-100k-001.json",
+      "size_a": 40,
+      "size_b": 50,
+      "shared_task_count": 26,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-12ch-100k-001.json",
+      "size_a": 10,
+      "size_b": 20,
+      "shared_task_count": 10,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-12ch-100k-001.json",
+      "size_a": 10,
+      "size_b": 30,
+      "shared_task_count": 10,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-12ch-100k-001.json",
+      "size_a": 10,
+      "size_b": 40,
+      "shared_task_count": 10,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-12ch-100k-001.json",
+      "size_a": 10,
+      "size_b": 50,
+      "shared_task_count": 10,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-12ch-100k-001.json",
+      "size_a": 20,
+      "size_b": 30,
+      "shared_task_count": 20,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-12ch-100k-001.json",
+      "size_a": 20,
+      "size_b": 40,
+      "shared_task_count": 20,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-12ch-100k-001.json",
+      "size_a": 20,
+      "size_b": 50,
+      "shared_task_count": 20,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-12ch-100k-001.json",
+      "size_a": 30,
+      "size_b": 40,
+      "shared_task_count": 26,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-12ch-100k-001.json",
+      "size_a": 30,
+      "size_b": 50,
+      "shared_task_count": 26,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-12ch-100k-001.json",
+      "size_a": 40,
+      "size_b": 50,
+      "shared_task_count": 26,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-14ch-100k-001.json",
+      "size_a": 10,
+      "size_b": 20,
+      "shared_task_count": 10,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-14ch-100k-001.json",
+      "size_a": 10,
+      "size_b": 30,
+      "shared_task_count": 10,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-14ch-100k-001.json",
+      "size_a": 10,
+      "size_b": 40,
+      "shared_task_count": 10,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-14ch-100k-001.json",
+      "size_a": 10,
+      "size_b": 50,
+      "shared_task_count": 10,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-14ch-100k-001.json",
+      "size_a": 20,
+      "size_b": 30,
+      "shared_task_count": 20,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-14ch-100k-001.json",
+      "size_a": 20,
+      "size_b": 40,
+      "shared_task_count": 20,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-14ch-100k-001.json",
+      "size_a": 20,
+      "size_b": 50,
+      "shared_task_count": 20,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-14ch-100k-001.json",
+      "size_a": 30,
+      "size_b": 40,
+      "shared_task_count": 26,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-14ch-100k-001.json",
+      "size_a": 30,
+      "size_b": 50,
+      "shared_task_count": 26,
+      "fraction_of_smaller": 1.0
+    },
+    {
+      "family": "1000genome",
+      "instance": "1000genome-chameleon-14ch-100k-001.json",
+      "size_a": 40,
+      "size_b": 50,
+      "shared_task_count": 26,
+      "fraction_of_smaller": 1.0
+    }
+  ]
+}

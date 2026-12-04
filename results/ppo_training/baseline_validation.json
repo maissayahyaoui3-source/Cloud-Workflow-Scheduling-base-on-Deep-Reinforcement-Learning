@@ -1,0 +1,2047 @@
+{
+  "validation_set_size": 55,
+  "observation_delay": 0.0,
+  "wall_clock_seconds": 0.7400295734405518,
+  "results": {
+    "fcfs": {
+      "per_workload": [
+        {
+          "workload": "val-synthetic-10-90000",
+          "task_count": 10,
+          "makespan": 23.682499999999997,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90001",
+          "task_count": 10,
+          "makespan": 20.035,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90002",
+          "task_count": 10,
+          "makespan": 43.09139004914286,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90003",
+          "task_count": 10,
+          "makespan": 22.697000000000003,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90004",
+          "task_count": 10,
+          "makespan": 15.7115,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90005",
+          "task_count": 10,
+          "makespan": 19.8835,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90006",
+          "task_count": 10,
+          "makespan": 29.281,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90007",
+          "task_count": 10,
+          "makespan": 29.2395,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90008",
+          "task_count": 10,
+          "makespan": 12.60503697257143,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90009",
+          "task_count": 10,
+          "makespan": 24.377672883428573,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90000",
+          "task_count": 20,
+          "makespan": 47.92027355644444,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90001",
+          "task_count": 20,
+          "makespan": 37.23400802171429,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90002",
+          "task_count": 20,
+          "makespan": 47.00788278285714,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90003",
+          "task_count": 20,
+          "makespan": 62.12464354057143,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90004",
+          "task_count": 20,
+          "makespan": 32.2935,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90005",
+          "task_count": 20,
+          "makespan": 36.038000000000004,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90006",
+          "task_count": 20,
+          "makespan": 31.582,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90007",
+          "task_count": 20,
+          "makespan": 55.34041372,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90008",
+          "task_count": 20,
+          "makespan": 57.63914068342858,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90009",
+          "task_count": 20,
+          "makespan": 48.7805,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90000",
+          "task_count": 30,
+          "makespan": 55.80181888355556,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90001",
+          "task_count": 30,
+          "makespan": 57.68076898971428,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90002",
+          "task_count": 30,
+          "makespan": 54.30683421942857,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90003",
+          "task_count": 30,
+          "makespan": 75.803,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90004",
+          "task_count": 30,
+          "makespan": 56.60756535771429,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90005",
+          "task_count": 30,
+          "makespan": 50.729000000000006,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90006",
+          "task_count": 30,
+          "makespan": 68.872,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90007",
+          "task_count": 30,
+          "makespan": 82.30176246171429,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90008",
+          "task_count": 30,
+          "makespan": 76.52324481485716,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90009",
+          "task_count": 30,
+          "makespan": 70.88688112914286,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90000",
+          "task_count": 40,
+          "makespan": 110.76515850780953,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90001",
+          "task_count": 40,
+          "makespan": 80.88261634971428,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90002",
+          "task_count": 40,
+          "makespan": 102.69078247225397,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90003",
+          "task_count": 40,
+          "makespan": 98.90095434628573,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90004",
+          "task_count": 40,
+          "makespan": 83.08927011644444,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90005",
+          "task_count": 40,
+          "makespan": 99.04271527885714,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90006",
+          "task_count": 40,
+          "makespan": 106.50150000000001,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90007",
+          "task_count": 40,
+          "makespan": 120.45755886057141,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90008",
+          "task_count": 40,
+          "makespan": 82.15266390755556,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90009",
+          "task_count": 40,
+          "makespan": 88.88366766285714,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90000",
+          "task_count": 50,
+          "makespan": 122.8317804137143,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90001",
+          "task_count": 50,
+          "makespan": 78.1105255862857,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90002",
+          "task_count": 50,
+          "makespan": 119.55729992926985,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90003",
+          "task_count": 50,
+          "makespan": 131.8481103142857,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90004",
+          "task_count": 50,
+          "makespan": 116.54823607720634,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90005",
+          "task_count": 50,
+          "makespan": 86.50846636850792,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90006",
+          "task_count": 50,
+          "makespan": 120.33034814285716,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90007",
+          "task_count": 50,
+          "makespan": 134.32961941765078,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90008",
+          "task_count": 50,
+          "makespan": 99.23237520914284,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90009",
+          "task_count": 50,
+          "makespan": 130.38000582920634,
+          "completed": true
+        },
+        {
+          "workload": "val-montage_dev-10-seed1",
+          "task_count": 10,
+          "makespan": 22.137853519999997,
+          "completed": true
+        },
+        {
+          "workload": "val-montage_dev-20-seed1",
+          "task_count": 20,
+          "makespan": 36.83352218031746,
+          "completed": true
+        },
+        {
+          "workload": "val-montage_dev-30-seed1",
+          "task_count": 30,
+          "makespan": 37.18352218031746,
+          "completed": true
+        },
+        {
+          "workload": "val-montage_dev-40-seed1",
+          "task_count": 40,
+          "makespan": 24.053853519999993,
+          "completed": true
+        },
+        {
+          "workload": "val-montage_dev-50-seed1",
+          "task_count": 50,
+          "makespan": 30.181299771428574,
+          "completed": true
+        }
+      ],
+      "summary": {
+        "n_workloads": 55,
+        "n_completed": 55,
+        "completion_rate": 1.0,
+        "mean_makespan_completed": 65.62747352779682
+      }
+    },
+    "sjf": {
+      "per_workload": [
+        {
+          "workload": "val-synthetic-10-90000",
+          "task_count": 10,
+          "makespan": 23.682499999999997,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90001",
+          "task_count": 10,
+          "makespan": 20.035,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90002",
+          "task_count": 10,
+          "makespan": 43.09139004914286,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90003",
+          "task_count": 10,
+          "makespan": 22.697000000000003,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90004",
+          "task_count": 10,
+          "makespan": 15.7115,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90005",
+          "task_count": 10,
+          "makespan": 19.8835,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90006",
+          "task_count": 10,
+          "makespan": 29.281,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90007",
+          "task_count": 10,
+          "makespan": 47.96446973828571,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90008",
+          "task_count": 10,
+          "makespan": 12.60503697257143,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90009",
+          "task_count": 10,
+          "makespan": 31.995427985142857,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90000",
+          "task_count": 20,
+          "makespan": 48.48850868533333,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90001",
+          "task_count": 20,
+          "makespan": 43.94989947771429,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90002",
+          "task_count": 20,
+          "makespan": 70.2785574264127,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90003",
+          "task_count": 20,
+          "makespan": 62.12464354057143,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90004",
+          "task_count": 20,
+          "makespan": 32.2935,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90005",
+          "task_count": 20,
+          "makespan": 54.50413892914286,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90006",
+          "task_count": 20,
+          "makespan": 49.63614294857143,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90007",
+          "task_count": 20,
+          "makespan": 55.34041372,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90008",
+          "task_count": 20,
+          "makespan": 56.49886886565079,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90009",
+          "task_count": 20,
+          "makespan": 48.7805,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90000",
+          "task_count": 30,
+          "makespan": 69.20437765155555,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90001",
+          "task_count": 30,
+          "makespan": 66.81459728342858,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90002",
+          "task_count": 30,
+          "makespan": 58.29577618971429,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90003",
+          "task_count": 30,
+          "makespan": 93.31602318628572,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90004",
+          "task_count": 30,
+          "makespan": 78.24661508000001,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90005",
+          "task_count": 30,
+          "makespan": 59.60196447885715,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90006",
+          "task_count": 30,
+          "makespan": 80.43595621028572,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90007",
+          "task_count": 30,
+          "makespan": 90.20530363428571,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90008",
+          "task_count": 30,
+          "makespan": 76.52324481485716,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90009",
+          "task_count": 30,
+          "makespan": 63.330346304,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90000",
+          "task_count": 40,
+          "makespan": 109.51747123555555,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90001",
+          "task_count": 40,
+          "makespan": 79.71094668342857,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90002",
+          "task_count": 40,
+          "makespan": 110.40314308914287,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90003",
+          "task_count": 40,
+          "makespan": 106.75122525142858,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90004",
+          "task_count": 40,
+          "makespan": 83.08927011644444,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90005",
+          "task_count": 40,
+          "makespan": 99.04271527885714,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90006",
+          "task_count": 40,
+          "makespan": 142.48301154400002,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90007",
+          "task_count": 40,
+          "makespan": 103.8618197062857,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90008",
+          "task_count": 40,
+          "makespan": 82.15266390755556,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90009",
+          "task_count": 40,
+          "makespan": 94.20348356342856,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90000",
+          "task_count": 50,
+          "makespan": 133.57150712800004,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90001",
+          "task_count": 50,
+          "makespan": 91.48807247885713,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90002",
+          "task_count": 50,
+          "makespan": 141.82011180063492,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90003",
+          "task_count": 50,
+          "makespan": 121.50799999999998,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90004",
+          "task_count": 50,
+          "makespan": 119.31756804799997,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90005",
+          "task_count": 50,
+          "makespan": 126.36351985371425,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90006",
+          "task_count": 50,
+          "makespan": 120.33034814285716,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90007",
+          "task_count": 50,
+          "makespan": 158.64038410742862,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90008",
+          "task_count": 50,
+          "makespan": 99.23237520914284,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90009",
+          "task_count": 50,
+          "makespan": 126.29034006463492,
+          "completed": true
+        },
+        {
+          "workload": "val-montage_dev-10-seed1",
+          "task_count": 10,
+          "makespan": 20.03896463111111,
+          "completed": true
+        },
+        {
+          "workload": "val-montage_dev-20-seed1",
+          "task_count": 20,
+          "makespan": 38.806410568888886,
+          "completed": true
+        },
+        {
+          "workload": "val-montage_dev-30-seed1",
+          "task_count": 30,
+          "makespan": 24.761298124444444,
+          "completed": true
+        },
+        {
+          "workload": "val-montage_dev-40-seed1",
+          "task_count": 40,
+          "makespan": 28.921496537142858,
+          "completed": true
+        },
+        {
+          "workload": "val-montage_dev-50-seed1",
+          "task_count": 50,
+          "makespan": 39.87529945777778,
+          "completed": true
+        }
+      ],
+      "summary": {
+        "n_workloads": 55,
+        "n_completed": 55,
+        "completion_rate": 1.0,
+        "mean_makespan_completed": 71.39995726728311
+      }
+    },
+    "independent_fcfs_min_finish": {
+      "per_workload": [
+        {
+          "workload": "val-synthetic-10-90000",
+          "task_count": 10,
+          "makespan": 23.682499999999997,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90001",
+          "task_count": 10,
+          "makespan": 20.035,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90002",
+          "task_count": 10,
+          "makespan": 39.90758052533334,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90003",
+          "task_count": 10,
+          "makespan": 22.697000000000003,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90004",
+          "task_count": 10,
+          "makespan": 15.7115,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90005",
+          "task_count": 10,
+          "makespan": 19.8835,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90006",
+          "task_count": 10,
+          "makespan": 29.281,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90007",
+          "task_count": 10,
+          "makespan": 29.2395,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90008",
+          "task_count": 10,
+          "makespan": 10.463132210666666,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90009",
+          "task_count": 10,
+          "makespan": 20.8385,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90000",
+          "task_count": 20,
+          "makespan": 51.52440054057142,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90001",
+          "task_count": 20,
+          "makespan": 32.93718262488889,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90002",
+          "task_count": 20,
+          "makespan": 46.655985947428576,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90003",
+          "task_count": 20,
+          "makespan": 58.11162766755555,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90004",
+          "task_count": 20,
+          "makespan": 32.2935,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90005",
+          "task_count": 20,
+          "makespan": 36.038000000000004,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90006",
+          "task_count": 20,
+          "makespan": 31.582,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90007",
+          "task_count": 20,
+          "makespan": 53.842,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90008",
+          "task_count": 20,
+          "makespan": 47.247712112,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90009",
+          "task_count": 20,
+          "makespan": 48.7805,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90000",
+          "task_count": 30,
+          "makespan": 59.251977613714296,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90001",
+          "task_count": 30,
+          "makespan": 49.76172137066667,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90002",
+          "task_count": 30,
+          "makespan": 51.79762787022222,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90003",
+          "task_count": 30,
+          "makespan": 75.803,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90004",
+          "task_count": 30,
+          "makespan": 55.2595,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90005",
+          "task_count": 30,
+          "makespan": 50.729000000000006,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90006",
+          "task_count": 30,
+          "makespan": 68.872,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90007",
+          "task_count": 30,
+          "makespan": 79.4555,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90008",
+          "task_count": 30,
+          "makespan": 65.29372100533334,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90009",
+          "task_count": 30,
+          "makespan": 73.15418271644447,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90000",
+          "task_count": 40,
+          "makespan": 110.34770998488891,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90001",
+          "task_count": 40,
+          "makespan": 77.66356873066667,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90002",
+          "task_count": 40,
+          "makespan": 101.56856025003177,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90003",
+          "task_count": 40,
+          "makespan": 90.466668632,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90004",
+          "task_count": 40,
+          "makespan": 85.87339710057142,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90005",
+          "task_count": 40,
+          "makespan": 89.779858136,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90006",
+          "task_count": 40,
+          "makespan": 106.50150000000001,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90007",
+          "task_count": 40,
+          "makespan": 110.27787632088886,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90008",
+          "task_count": 40,
+          "makespan": 85.19425120914286,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90009",
+          "task_count": 40,
+          "makespan": 86.76347234666667,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90000",
+          "task_count": 50,
+          "makespan": 115.81051057244446,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90001",
+          "task_count": 50,
+          "makespan": 76.4272947191111,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90002",
+          "task_count": 50,
+          "makespan": 111.17909051111111,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90003",
+          "task_count": 50,
+          "makespan": 128.37826904444444,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90004",
+          "task_count": 50,
+          "makespan": 123.21542092622221,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90005",
+          "task_count": 50,
+          "makespan": 85.91368723822222,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90006",
+          "task_count": 50,
+          "makespan": 114.60971322222224,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90007",
+          "task_count": 50,
+          "makespan": 123.56644481447617,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90008",
+          "task_count": 50,
+          "makespan": 96.8945,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90009",
+          "task_count": 50,
+          "makespan": 129.37556138476188,
+          "completed": true
+        },
+        {
+          "workload": "val-montage_dev-10-seed1",
+          "task_count": 10,
+          "makespan": 20.575631297777775,
+          "completed": true
+        },
+        {
+          "workload": "val-montage_dev-20-seed1",
+          "task_count": 20,
+          "makespan": 43.326092948571436,
+          "completed": true
+        },
+        {
+          "workload": "val-montage_dev-30-seed1",
+          "task_count": 30,
+          "makespan": 43.776092948571424,
+          "completed": true
+        },
+        {
+          "workload": "val-montage_dev-40-seed1",
+          "task_count": 40,
+          "makespan": 23.80302018666666,
+          "completed": true
+        },
+        {
+          "workload": "val-montage_dev-50-seed1",
+          "task_count": 50,
+          "makespan": 29.728020186666665,
+          "completed": true
+        }
+      ],
+      "summary": {
+        "n_workloads": 55,
+        "n_completed": 55,
+        "completion_rate": 1.0,
+        "mean_makespan_completed": 63.839028453035496
+      }
+    },
+    "independent_sjf_min_finish": {
+      "per_workload": [
+        {
+          "workload": "val-synthetic-10-90000",
+          "task_count": 10,
+          "makespan": 23.682499999999997,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90001",
+          "task_count": 10,
+          "makespan": 20.035,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90002",
+          "task_count": 10,
+          "makespan": 39.90758052533334,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90003",
+          "task_count": 10,
+          "makespan": 22.697000000000003,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90004",
+          "task_count": 10,
+          "makespan": 15.7115,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90005",
+          "task_count": 10,
+          "makespan": 19.8835,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90006",
+          "task_count": 10,
+          "makespan": 29.281,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90007",
+          "task_count": 10,
+          "makespan": 41.61907291288889,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90008",
+          "task_count": 10,
+          "makespan": 10.463132210666666,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90009",
+          "task_count": 10,
+          "makespan": 26.082729572444443,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90000",
+          "task_count": 20,
+          "makespan": 52.27231820914285,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90001",
+          "task_count": 20,
+          "makespan": 38.43529630311111,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90002",
+          "task_count": 20,
+          "makespan": 71.36046218831746,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90003",
+          "task_count": 20,
+          "makespan": 58.11162766755555,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90004",
+          "task_count": 20,
+          "makespan": 32.2935,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90005",
+          "task_count": 20,
+          "makespan": 48.24255162755556,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90006",
+          "task_count": 20,
+          "makespan": 43.55201596444444,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90007",
+          "task_count": 20,
+          "makespan": 53.842,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90008",
+          "task_count": 20,
+          "makespan": 56.8636307704127,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90009",
+          "task_count": 20,
+          "makespan": 48.7805,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90000",
+          "task_count": 30,
+          "makespan": 66.59453638171429,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90001",
+          "task_count": 30,
+          "makespan": 62.01055629003175,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90002",
+          "task_count": 30,
+          "makespan": 54.93175876177778,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90003",
+          "task_count": 30,
+          "makespan": 87.43507080533332,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90004",
+          "task_count": 30,
+          "makespan": 68.26217063555555,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90005",
+          "task_count": 30,
+          "makespan": 56.66132955822223,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90006",
+          "task_count": 30,
+          "makespan": 76.54611494044445,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90007",
+          "task_count": 30,
+          "makespan": 86.58657347555555,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90008",
+          "task_count": 30,
+          "makespan": 65.29372100533334,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90009",
+          "task_count": 30,
+          "makespan": 68.13034630400001,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90000",
+          "task_count": 40,
+          "makespan": 109.51747123555555,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90001",
+          "task_count": 40,
+          "makespan": 76.08174033422222,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90002",
+          "task_count": 40,
+          "makespan": 100.87401680711113,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90003",
+          "task_count": 40,
+          "makespan": 95.57803302311112,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90004",
+          "task_count": 40,
+          "makespan": 85.87339710057142,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90005",
+          "task_count": 40,
+          "makespan": 89.779858136,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90006",
+          "task_count": 40,
+          "makespan": 130.30523376622224,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90007",
+          "task_count": 40,
+          "makespan": 99.2986451031111,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90008",
+          "task_count": 40,
+          "makespan": 85.19425120914286,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90009",
+          "task_count": 40,
+          "makespan": 92.87345361244445,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90000",
+          "task_count": 50,
+          "makespan": 123.78484046133335,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90001",
+          "task_count": 50,
+          "makespan": 85.27854866933332,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90002",
+          "task_count": 50,
+          "makespan": 132.29090545142856,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90003",
+          "task_count": 50,
+          "makespan": 121.50799999999998,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90004",
+          "task_count": 50,
+          "makespan": 122.28328233371425,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90005",
+          "task_count": 50,
+          "makespan": 112.16891667911108,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90006",
+          "task_count": 50,
+          "makespan": 114.60971322222224,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90007",
+          "task_count": 50,
+          "makespan": 135.88228886933337,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90008",
+          "task_count": 50,
+          "makespan": 104.02323572088889,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90009",
+          "task_count": 50,
+          "makespan": 126.57891149320633,
+          "completed": true
+        },
+        {
+          "workload": "val-montage_dev-10-seed1",
+          "task_count": 10,
+          "makespan": 21.44785352,
+          "completed": true
+        },
+        {
+          "workload": "val-montage_dev-20-seed1",
+          "task_count": 20,
+          "makespan": 42.556092948571425,
+          "completed": true
+        },
+        {
+          "workload": "val-montage_dev-30-seed1",
+          "task_count": 30,
+          "makespan": 24.682409235555557,
+          "completed": true
+        },
+        {
+          "workload": "val-montage_dev-40-seed1",
+          "task_count": 40,
+          "makespan": 29.599349036190475,
+          "completed": true
+        },
+        {
+          "workload": "val-montage_dev-50-seed1",
+          "task_count": 50,
+          "makespan": 43.930378662857144,
+          "completed": true
+        }
+      ],
+      "summary": {
+        "n_workloads": 55,
+        "n_completed": 55,
+        "completion_rate": 1.0,
+        "mean_makespan_completed": 68.21036223165598
+      }
+    },
+    "joint_min_finish": {
+      "per_workload": [
+        {
+          "workload": "val-synthetic-10-90000",
+          "task_count": 10,
+          "makespan": 23.682499999999997,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90001",
+          "task_count": 10,
+          "makespan": 20.035,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90002",
+          "task_count": 10,
+          "makespan": 39.90758052533334,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90003",
+          "task_count": 10,
+          "makespan": 22.697000000000003,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90004",
+          "task_count": 10,
+          "makespan": 15.7115,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90005",
+          "task_count": 10,
+          "makespan": 19.8835,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90006",
+          "task_count": 10,
+          "makespan": 29.281,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90007",
+          "task_count": 10,
+          "makespan": 41.61907291288889,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90008",
+          "task_count": 10,
+          "makespan": 10.463132210666666,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90009",
+          "task_count": 10,
+          "makespan": 26.082729572444443,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90000",
+          "task_count": 20,
+          "makespan": 52.27231820914285,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90001",
+          "task_count": 20,
+          "makespan": 38.43529630311111,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90002",
+          "task_count": 20,
+          "makespan": 71.36046218831746,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90003",
+          "task_count": 20,
+          "makespan": 58.11162766755555,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90004",
+          "task_count": 20,
+          "makespan": 32.2935,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90005",
+          "task_count": 20,
+          "makespan": 48.24255162755556,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90006",
+          "task_count": 20,
+          "makespan": 43.55201596444444,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90007",
+          "task_count": 20,
+          "makespan": 53.842,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90008",
+          "task_count": 20,
+          "makespan": 56.8636307704127,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90009",
+          "task_count": 20,
+          "makespan": 48.7805,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90000",
+          "task_count": 30,
+          "makespan": 66.59453638171429,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90001",
+          "task_count": 30,
+          "makespan": 62.01055629003175,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90002",
+          "task_count": 30,
+          "makespan": 54.93175876177778,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90003",
+          "task_count": 30,
+          "makespan": 87.43507080533332,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90004",
+          "task_count": 30,
+          "makespan": 68.26217063555555,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90005",
+          "task_count": 30,
+          "makespan": 56.66132955822223,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90006",
+          "task_count": 30,
+          "makespan": 76.54611494044445,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90007",
+          "task_count": 30,
+          "makespan": 86.58657347555555,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90008",
+          "task_count": 30,
+          "makespan": 65.29372100533334,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90009",
+          "task_count": 30,
+          "makespan": 68.13034630400001,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90000",
+          "task_count": 40,
+          "makespan": 109.51747123555555,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90001",
+          "task_count": 40,
+          "makespan": 76.08174033422222,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90002",
+          "task_count": 40,
+          "makespan": 100.87401680711113,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90003",
+          "task_count": 40,
+          "makespan": 95.57803302311112,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90004",
+          "task_count": 40,
+          "makespan": 85.87339710057142,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90005",
+          "task_count": 40,
+          "makespan": 89.779858136,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90006",
+          "task_count": 40,
+          "makespan": 130.30523376622224,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90007",
+          "task_count": 40,
+          "makespan": 99.2986451031111,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90008",
+          "task_count": 40,
+          "makespan": 85.19425120914286,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90009",
+          "task_count": 40,
+          "makespan": 92.87345361244445,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90000",
+          "task_count": 50,
+          "makespan": 123.78484046133335,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90001",
+          "task_count": 50,
+          "makespan": 85.27854866933332,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90002",
+          "task_count": 50,
+          "makespan": 132.29090545142856,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90003",
+          "task_count": 50,
+          "makespan": 121.50799999999998,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90004",
+          "task_count": 50,
+          "makespan": 122.28328233371425,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90005",
+          "task_count": 50,
+          "makespan": 112.16891667911108,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90006",
+          "task_count": 50,
+          "makespan": 114.60971322222224,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90007",
+          "task_count": 50,
+          "makespan": 135.88228886933337,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90008",
+          "task_count": 50,
+          "makespan": 104.02323572088889,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90009",
+          "task_count": 50,
+          "makespan": 126.57891149320633,
+          "completed": true
+        },
+        {
+          "workload": "val-montage_dev-10-seed1",
+          "task_count": 10,
+          "makespan": 21.44785352,
+          "completed": true
+        },
+        {
+          "workload": "val-montage_dev-20-seed1",
+          "task_count": 20,
+          "makespan": 42.556092948571425,
+          "completed": true
+        },
+        {
+          "workload": "val-montage_dev-30-seed1",
+          "task_count": 30,
+          "makespan": 24.682409235555557,
+          "completed": true
+        },
+        {
+          "workload": "val-montage_dev-40-seed1",
+          "task_count": 40,
+          "makespan": 29.599349036190475,
+          "completed": true
+        },
+        {
+          "workload": "val-montage_dev-50-seed1",
+          "task_count": 50,
+          "makespan": 43.930378662857144,
+          "completed": true
+        }
+      ],
+      "summary": {
+        "n_workloads": 55,
+        "n_completed": 55,
+        "completion_rate": 1.0,
+        "mean_makespan_completed": 68.21036223165598
+      }
+    },
+    "random_feasible_seed0": {
+      "per_workload": [
+        {
+          "workload": "val-synthetic-10-90000",
+          "task_count": 10,
+          "makespan": 48.53222222222222,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90001",
+          "task_count": 10,
+          "makespan": 43.10890567776508,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90002",
+          "task_count": 10,
+          "makespan": 66.93357657485714,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90003",
+          "task_count": 10,
+          "makespan": 42.52620628100317,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90004",
+          "task_count": 10,
+          "makespan": 39.244326391885714,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90005",
+          "task_count": 10,
+          "makespan": 48.426900477663494,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90006",
+          "task_count": 10,
+          "makespan": 51.08175101396825,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90007",
+          "task_count": 10,
+          "makespan": 57.32142857142858,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90008",
+          "task_count": 10,
+          "makespan": 26.680443950158732,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-10-90009",
+          "task_count": 10,
+          "makespan": 48.51751449714286,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90000",
+          "task_count": 20,
+          "makespan": 100.28799351687618,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90001",
+          "task_count": 20,
+          "makespan": 66.50571428571429,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90002",
+          "task_count": 20,
+          "makespan": 91.24374822399999,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90003",
+          "task_count": 20,
+          "makespan": 103.74011304478731,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90004",
+          "task_count": 20,
+          "makespan": 60.89458296406349,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90005",
+          "task_count": 20,
+          "makespan": 78.2741295401905,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90006",
+          "task_count": 20,
+          "makespan": 72.03962473233015,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90007",
+          "task_count": 20,
+          "makespan": 97.59007054698412,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90008",
+          "task_count": 20,
+          "makespan": 50.22830688669207,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-20-90009",
+          "task_count": 20,
+          "makespan": 108.1612563992254,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90000",
+          "task_count": 30,
+          "makespan": 77.93635120355555,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90001",
+          "task_count": 30,
+          "makespan": 96.31629606606985,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90002",
+          "task_count": 30,
+          "makespan": 86.88698552533333,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90003",
+          "task_count": 30,
+          "makespan": 132.64754097488253,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90004",
+          "task_count": 30,
+          "makespan": 85.28237805663494,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90005",
+          "task_count": 30,
+          "makespan": 119.7599189167619,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90006",
+          "task_count": 30,
+          "makespan": 158.4741319782984,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90007",
+          "task_count": 30,
+          "makespan": 130.2987288728889,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90008",
+          "task_count": 30,
+          "makespan": 141.92431140458413,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-30-90009",
+          "task_count": 30,
+          "makespan": 120.35055280228572,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90000",
+          "task_count": 40,
+          "makespan": 209.82765406972698,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90001",
+          "task_count": 40,
+          "makespan": 158.5015308905397,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90002",
+          "task_count": 40,
+          "makespan": 213.0449594536635,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90003",
+          "task_count": 40,
+          "makespan": 132.69208457428573,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90004",
+          "task_count": 40,
+          "makespan": 147.5793364039492,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90005",
+          "task_count": 40,
+          "makespan": 115.86059280400004,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90006",
+          "task_count": 40,
+          "makespan": 202.06521811540318,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90007",
+          "task_count": 40,
+          "makespan": 156.59263000523177,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90008",
+          "task_count": 40,
+          "makespan": 168.09038512598093,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-40-90009",
+          "task_count": 40,
+          "makespan": 148.10267003282542,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90000",
+          "task_count": 50,
+          "makespan": 216.14770252339048,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90001",
+          "task_count": 50,
+          "makespan": 169.71144373238096,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90002",
+          "task_count": 50,
+          "makespan": 175.33375530161268,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90003",
+          "task_count": 50,
+          "makespan": 237.0940844158349,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90004",
+          "task_count": 50,
+          "makespan": 209.16833758060955,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90005",
+          "task_count": 50,
+          "makespan": 136.20542870651428,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90006",
+          "task_count": 50,
+          "makespan": 229.93811635671108,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90007",
+          "task_count": 50,
+          "makespan": 189.73600088793654,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90008",
+          "task_count": 50,
+          "makespan": 166.9095203817651,
+          "completed": true
+        },
+        {
+          "workload": "val-synthetic-50-90009",
+          "task_count": 50,
+          "makespan": 200.63499138045714,
+          "completed": true
+        },
+        {
+          "workload": "val-montage_dev-10-seed1",
+          "task_count": 10,
+          "makespan": 33.79549420749206,
+          "completed": true
+        },
+        {
+          "workload": "val-montage_dev-20-seed1",
+          "task_count": 20,
+          "makespan": 45.979853680000005,
+          "completed": true
+        },
+        {
+          "workload": "val-montage_dev-30-seed1",
+          "task_count": 30,
+          "makespan": 43.74742923174603,
+          "completed": true
+        },
+        {
+          "workload": "val-montage_dev-40-seed1",
+          "task_count": 40,
+          "makespan": 29.683235725714287,
+          "completed": true
+        },
+        {
+          "workload": "val-montage_dev-50-seed1",
+          "task_count": 50,
+          "makespan": 52.501428571428576,
+          "completed": true
+        }
+      ],
+      "summary": {
+        "n_workloads": 55,
+        "n_completed": 55,
+        "completion_rate": 1.0,
+        "mean_makespan_completed": 113.4574526501719
+      }
+    }
+  }
+}

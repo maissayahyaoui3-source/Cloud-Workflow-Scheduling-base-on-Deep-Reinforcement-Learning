@@ -1,0 +1,29 @@
+{
+  "training_seeds": [
+    1234,
+    2345,
+    3456
+  ],
+  "eval_frequency_episodes": 25,
+  "validation_observation_delay": 0.0,
+  "seed_summaries": [
+    {
+      "seed": 1234,
+      "wall_clock_seconds": 273.04031920433044,
+      "best_episode": 99,
+      "best_validation_mean_makespan": 61.00522460241039
+    },
+    {
+      "seed": 2345,
+      "wall_clock_seconds": 264.27321195602417,
+      "best_episode": 349,
+      "best_validation_mean_makespan": 62.47400563461772
+    },
+    {
+      "seed": 3456,
+      "wall_clock_seconds": 250.75786089897156,
+      "best_episode": 74,
+      "best_validation_mean_makespan": 61.950710691486286
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "actual_start_finish_placement": "available in all original records",
+  "demands": "reconstructed from frozen source manifests, seed7; fingerprints and runtime/speed identities verified",
+  "capacity": "frozen configuration capacities and tiers",
+  "reservation_admission_timestamp": "not stored; reserved utilization unavailable",
+  "observation_wait_time": "Unavailable: uninstrumented RL counter; never interpret raw zeros as measurements",
+  "diagnostic_replay_executed": false,
+  "active_curves_sufficient_without_replay": true,
+  "optional_future_replay": "Not required for active curves. To study reservations, request approval for only these 3 workflows x 6 policies = 18 diagnostic replays at C/delay5, original checkpoints/seeds, separate outputs; instrument scheduled-event admission times, never tune or overwrite primary records."
+}

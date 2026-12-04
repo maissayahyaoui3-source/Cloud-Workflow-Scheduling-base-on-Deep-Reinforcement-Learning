@@ -1,0 +1,7 @@
+{
+  "executed": "C:\\Users\\myahyaoui\\AppData\\Local\\Programs\\Python\\Python312\\python.exe -B C:\\Users\\myahyaoui\\Desktop\\cloud\\Cloud-Workflow-Scheduling-base-on-Deep-Reinforcement-Learning\\generate_lore_style_figures.py",
+  "fresh_default": "python -B generate_lore_style_figures.py",
+  "verify_output": "python -B generate_lore_style_figures.py --verify-output results\\phase10_lore_style_figures\\20261204T170808684637Z",
+  "explicit_new_directory": "python -B generate_lore_style_figures.py --output results\\phase10_lore_style_figures\\NEW_UNIQUE_RUN",
+  "tests": "python -B -m unittest discover -s tests -p test_lore_figures.py"
+}

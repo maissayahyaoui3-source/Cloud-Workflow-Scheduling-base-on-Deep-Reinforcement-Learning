@@ -1,0 +1,110 @@
+[
+  {
+    "family": "montage",
+    "source_instance": "montage-chameleon-2mass-005d-001.json",
+    "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/montage/montage-chameleon-2mass-005d-001.json",
+    "source_sha256": "ce48aaae97f9ac253d6df48d0da86a244cb40bcff02229e30c10af0db72629fa",
+    "raw_workflow_name": "montage",
+    "created_at": "2021-03-23T06:25:32.987420",
+    "executed_at": "03-23-21T06:04:36Z",
+    "source_execution_makespan_metadata_only": 1060.0,
+    "provenance_group": "montage-chameleon-2mass-005d-001.json|ce48aaae97f9ac253d6df48d0da86a244cb40bcff02229e30c10af0db72629fa",
+    "distinct_from_original_montage_development_source": true
+  },
+  {
+    "family": "montage",
+    "source_instance": "montage-chameleon-2mass-01d-001.json",
+    "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/montage/montage-chameleon-2mass-01d-001.json",
+    "source_sha256": "7f615b37a39ea359a7b33eb80dd26a0e89764343b2ed8e18109a4e6fe871c977",
+    "raw_workflow_name": "montage",
+    "created_at": "2021-03-23T06:27:33.328018",
+    "executed_at": "03-23-21T05:57:15Z",
+    "source_execution_makespan_metadata_only": 1362.0,
+    "provenance_group": "montage-chameleon-2mass-01d-001.json|7f615b37a39ea359a7b33eb80dd26a0e89764343b2ed8e18109a4e6fe871c977",
+    "distinct_from_original_montage_development_source": true
+  },
+  {
+    "family": "montage",
+    "source_instance": "montage-chameleon-2mass-015d-001.json",
+    "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/montage/montage-chameleon-2mass-015d-001.json",
+    "source_sha256": "4a3c38d92b80f6d98627f388899f302653b46857d8a8524372110256653e3da3",
+    "raw_workflow_name": "montage",
+    "created_at": "2021-03-23T15:04:40.198021",
+    "executed_at": "03-23-21T06:28:09Z",
+    "source_execution_makespan_metadata_only": 3185.0,
+    "provenance_group": "montage-chameleon-2mass-015d-001.json|4a3c38d92b80f6d98627f388899f302653b46857d8a8524372110256653e3da3",
+    "distinct_from_original_montage_development_source": true
+  },
+  {
+    "family": "epigenomics",
+    "source_instance": "epigenomics-chameleon-hep-1seq-100k-001.json",
+    "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/epigenomics/epigenomics-chameleon-hep-1seq-100k-001.json",
+    "source_sha256": "506a80e2adc5f9d813af0ec133393b85d908a4ca1bd27b193c268ad4219747c8",
+    "raw_workflow_name": "genome-dax-0",
+    "created_at": "2020-04-08T12:58:46.286994Z",
+    "executed_at": "20200408T154143+0000",
+    "source_execution_makespan_metadata_only": 594.0,
+    "provenance_group": "epigenomics-chameleon-hep-1seq-100k-001.json|506a80e2adc5f9d813af0ec133393b85d908a4ca1bd27b193c268ad4219747c8",
+    "distinct_from_original_montage_development_source": true
+  },
+  {
+    "family": "epigenomics",
+    "source_instance": "epigenomics-chameleon-hep-1seq-50k-001.json",
+    "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/epigenomics/epigenomics-chameleon-hep-1seq-50k-001.json",
+    "source_sha256": "7b2d8d332d271d2edfc983a027bc155615227fbb2affeb446fab36a58dba6822",
+    "raw_workflow_name": "genome-dax-0",
+    "created_at": "2020-04-08T13:07:57.066613Z",
+    "executed_at": "20200408T171104+0000",
+    "source_execution_makespan_metadata_only": 728.0,
+    "provenance_group": "epigenomics-chameleon-hep-1seq-50k-001.json|7b2d8d332d271d2edfc983a027bc155615227fbb2affeb446fab36a58dba6822",
+    "distinct_from_original_montage_development_source": true
+  },
+  {
+    "family": "epigenomics",
+    "source_instance": "epigenomics-chameleon-hep-2seq-50k-001.json",
+    "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/epigenomics/epigenomics-chameleon-hep-2seq-50k-001.json",
+    "source_sha256": "3566455435cbc197c1ac83b173a78dd1d0d282d88ff40eea291216e10b2e64b6",
+    "raw_workflow_name": "genome-dax-0",
+    "created_at": "2020-04-08T13:07:59.320648Z",
+    "executed_at": "20200408T171130+0000",
+    "source_execution_makespan_metadata_only": 727.0,
+    "provenance_group": "epigenomics-chameleon-hep-2seq-50k-001.json|3566455435cbc197c1ac83b173a78dd1d0d282d88ff40eea291216e10b2e64b6",
+    "distinct_from_original_montage_development_source": true
+  },
+  {
+    "family": "1000genome",
+    "source_instance": "1000genome-chameleon-10ch-100k-001.json",
+    "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/1000genome/1000genome-chameleon-10ch-100k-001.json",
+    "source_sha256": "c6c6df92ab866e31061c7d19ac2a7c10a9819fb1b126abf6b808fc5fe55c2c2c",
+    "raw_workflow_name": "1000genome-20200401T054035Z-0",
+    "created_at": "2020-04-01T20:22:51.528988Z",
+    "executed_at": "20200401T054215+0000",
+    "source_execution_makespan_metadata_only": 2814.0,
+    "provenance_group": "1000genome-chameleon-10ch-100k-001.json|c6c6df92ab866e31061c7d19ac2a7c10a9819fb1b126abf6b808fc5fe55c2c2c",
+    "distinct_from_original_montage_development_source": true
+  },
+  {
+    "family": "1000genome",
+    "source_instance": "1000genome-chameleon-12ch-100k-001.json",
+    "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/1000genome/1000genome-chameleon-12ch-100k-001.json",
+    "source_sha256": "cffbec2e59bb615f362ee45beb48b89fe81e14fbeed42ef35746089908bd261d",
+    "raw_workflow_name": "1000genome-20200401T060004Z-0",
+    "created_at": "2020-04-01T20:23:07.786989Z",
+    "executed_at": "20200401T060508+0000",
+    "source_execution_makespan_metadata_only": 2091.0,
+    "provenance_group": "1000genome-chameleon-12ch-100k-001.json|cffbec2e59bb615f362ee45beb48b89fe81e14fbeed42ef35746089908bd261d",
+    "distinct_from_original_montage_development_source": true
+  },
+  {
+    "family": "1000genome",
+    "source_instance": "1000genome-chameleon-14ch-100k-001.json",
+    "source_url": "https://raw.githubusercontent.com/wfcommons/WfInstances/main/pegasus/1000genome/1000genome-chameleon-14ch-100k-001.json",
+    "source_sha256": "acfb41c0a249318e40b137eff00c68f427366e45d9980822169311795b53d3dd",
+    "raw_workflow_name": "1000genome-20200401T153108Z-0",
+    "created_at": "2020-04-01T20:23:49.256573Z",
+    "executed_at": "20200401T153414+0000",
+    "source_execution_makespan_metadata_only": 2290.0,
+    "provenance_group": "1000genome-chameleon-14ch-100k-001.json|acfb41c0a249318e40b137eff00c68f427366e45d9980822169311795b53d3dd",
+    "distinct_from_original_montage_development_source": true
+  }
+]

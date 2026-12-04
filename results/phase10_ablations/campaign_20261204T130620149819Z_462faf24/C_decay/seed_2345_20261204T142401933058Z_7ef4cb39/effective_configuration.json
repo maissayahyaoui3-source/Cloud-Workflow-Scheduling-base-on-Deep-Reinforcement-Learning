@@ -1,0 +1,34 @@
+{
+  "arm_definition": {
+    "curriculum": "phase9_original",
+    "learning_rate": "linear 0.0003 to 0.00003 over 1000 episodes",
+    "target_kl": null
+  },
+  "hyperparameters": {
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip_eps": 0.2,
+    "value_coef": 0.5,
+    "entropy_coef": 0.01,
+    "max_grad_norm": 0.5,
+    "update_epochs": 4,
+    "normalize_advantages": true,
+    "hidden_dim": 64,
+    "comment_hidden_dim": "Unchanged from Phase 8 ActorCritic (HIDDEN_DIM=64); feature_dim/global_dim are derived automatically from rl/features.py, not hardcoded.",
+    "comment_gamma": "gamma=0.99 slightly discounts long-horizon credit assignment; for a pure makespan-minimization objective gamma=1.0 would be the exact analogue of Task 6's 'sum(raw_rewards) == -makespan' property for ALL partial returns, not just gamma=1 full-episode sums. gamma=0.99 is kept (not 1.0) because PPO's value function is easier to fit with a finite discount and episodes here are short (tens to low hundreds of steps) so the discount bias on episode-level ordering is small; this is a documented design choice, not claimed to be exact makespan optimization at the per-step level.",
+    "reward_scale": 1.0,
+    "comment_reward_scale": "No reward normalization applied (Task 6: avoid introducing evaluation leakage via statistics fit on any particular workload set); raw -(elapsed time) reward is used directly, consistent with the validated sum(raw_rewards) == -makespan property."
+  },
+  "curriculum": "phase9_original",
+  "learning_rate_schedule": "linear 0.0003 to 0.00003 over 1000 episodes",
+  "target_kl": null,
+  "controlled_variables": [
+    "Actor-Critic architecture and feature construction",
+    "reward, gamma, GAE lambda, clip epsilon, optimizer and update epochs",
+    "reference resource configuration and observation-delay set",
+    "fixed corrected development validation workloads and policy baselines",
+    "one independently reset episode per PPO update",
+    "deterministic validation and completion-first checkpoint ranking"
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "family": "montage",
+  "source_instance": "montage-chameleon-2mass-005d-001.json",
+  "source_dataset_sha256": "ce48aaae97f9ac253d6df48d0da86a244cb40bcff02229e30c10af0db72629fa",
+  "workload_id": "montage/montage-chameleon-2mass-005d-001/target10",
+  "workflow_fingerprint": "7bc476fbca948bc26a0adb3086da9434681a209118ea0cad8a6209fbf106600e",
+  "task_count": 10,
+  "target_task_count": 10,
+  "dag_depth": 4,
+  "resource_configuration": "C_constrained",
+  "observation_delay": 5,
+  "observation_mode": "observed_only_admission",
+  "policy": "independent_fcfs_min_finish",
+  "ppo_seed": null,
+  "checkpoint_sha256": null,
+  "parameter_sha256_before": null,
+  "parameter_sha256_after": null,
+  "random_policy_seed": null,
+  "makespan": 10.12329736888889,
+  "simulation_time": 10.12329736888889,
+  "completed_tasks": 10,
+  "completion_rate": 1.0,
+  "completed": true,
+  "terminated": true,
+  "truncated": false,
+  "failure_reason": null,
+  "mean_active_cpu_utilization": 0.5659296287558385,
+  "mean_active_memory_utilization": 0.24400602708288902,
+  "active_node_utilization": {
+    "edge-a": {
+      "active_seconds": 0.42714285714285716,
+      "cpu": 0.596478998799404,
+      "memory": 0.41285221564329405
+    },
+    "edge-b": {
+      "active_seconds": 0.5088888888888882,
+      "cpu": 0.6825242256847724,
+      "memory": 0.24274986974641669
+    },
+    "cloud-a": {
+      "active_seconds": 9.8225,
+      "cpu": 0.4187856617833392,
+      "memory": 0.07641599585895634
+    }
+  },
+  "native_node_utilization": {
+    "edge-a": {
+      "cpu": 0.025167861269776427,
+      "memory": 0.01741990465572889
+    },
+    "edge-b": {
+      "cpu": 0.03430986784166695,
+      "memory": 0.012202813667493302
+    },
+    "cloud-a": {
+      "cpu": 0.4063421248010164,
+      "memory": 0.07414541843168064
+    }
+  },
+  "edge_tasks": 3,
+  "cloud_tasks": 7,
+  "placements": {
+    "mBgModel_ID0000031": "cloud-a",
+    "mProject_ID0000021": "cloud-a",
+    "mBackground_ID0000032": "cloud-a",
+    "mBackground_ID0000034": "edge-b",
+    "mBackground_ID0000035": "edge-a",
+    "mBackground_ID0000033": "cloud-a",
+    "mDiffFit_ID0000027": "cloud-a",
+    "mDiffFit_ID0000028": "cloud-a",
+    "mImgtbl_ID0000036": "edge-b",
+    "mAdd_ID0000037": "cloud-a"
+  },
+  "task_start_times": {
+    "mBgModel_ID0000031": 0.0,
+    "mProject_ID0000021": 0.0,
+    "mBackground_ID0000032": 0.416,
+    "mBackground_ID0000034": 0.44602208,
+    "mBackground_ID0000035": 0.44602208,
+    "mBackground_ID0000033": 9.3025,
+    "mDiffFit_ID0000027": 9.3025,
+    "mDiffFit_ID0000028": 9.3025,
+    "mImgtbl_ID0000036": 9.812697600000002,
+    "mAdd_ID0000037": 10.03179736888889
+  },
+  "task_finish_times": {
+    "mBgModel_ID0000031": 0.416,
+    "mBackground_ID0000032": 0.595,
+    "mBackground_ID0000034": 0.7660220799999999,
+    "mBackground_ID0000035": 0.8731649371428571,
+    "mProject_ID0000021": 9.3025,
+    "mDiffFit_ID0000027": 9.3515,
+    "mBackground_ID0000033": 9.450000000000001,
+    "mDiffFit_ID0000028": 9.731,
+    "mImgtbl_ID0000036": 10.00158648888889,
+    "mAdd_ID0000037": 10.12329736888889
+  },
+  "scheduled_finish_times": {
+    "mBgModel_ID0000031": 0.416,
+    "mProject_ID0000021": 9.3025,
+    "mBackground_ID0000032": 0.595,
+    "mBackground_ID0000034": 0.7660220799999999,
+    "mBackground_ID0000035": 0.8731649371428571,
+    "mBackground_ID0000033": 9.450000000000001,
+    "mDiffFit_ID0000027": 9.3515,
+    "mDiffFit_ID0000028": 9.731,
+    "mImgtbl_ID0000036": 10.00158648888889,
+    "mAdd_ID0000037": 10.12329736888889
+  },
+  "communication_delay": 2.2426780799999997,
+  "transferred_bytes": 29131508.0,
+  "scheduling_decisions": 10,
+  "admission_attempts": 10,
+  "admissions_accepted": 10,
+  "rejected_admissions": 0,
+  "rejection_reasons": {},
+  "observation_wait_time": 0.0,
+  "scheduling_computation_seconds": 0.00027009996119886637,
+  "mean_scheduling_decision_seconds": 2.7009996119886637e-05,
+  "simulation_wall_clock_seconds": 0.001497599994763732,
+  "timing_note": "Policy time includes feature construction and tensor conversion, excludes env.step/reset; wall includes reset/steps, excludes hashing/loading/output."
+}

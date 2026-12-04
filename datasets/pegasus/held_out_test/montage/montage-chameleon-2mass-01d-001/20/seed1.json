@@ -1,0 +1,418 @@
+{
+  "note": "HELD-OUT TEST sub-workflow, extracted from an independent real Pegasus/WfCommons execution instance NOT used during PPO training or validation (Phase 9 dataset-preparation Task 4). This is one connected induced subgraph of ONE real execution trace, not an independent Pegasus execution itself. Task durations and dependency payloads are MEASURED (from the original trace); CPU/memory requirements are SYNTHETIC (see resource_profile), assigned with the same mechanism already used for the existing Montage development workloads.",
+  "source_family": "montage",
+  "source_filename": "montage-chameleon-2mass-01d-001.json",
+  "provenance": {
+    "source_dataset_name": "montage",
+    "source_dataset_sha256": "7f615b37a39ea359a7b33eb80dd26a0e89764343b2ed8e18109a4e6fe871c977",
+    "extraction_strategy": "connected_subgraph",
+    "extraction_seed": 1,
+    "target_task_count": 20,
+    "actual_task_count": 20,
+    "selected_task_ids": [
+      "mAdd_ID0000101",
+      "mBackground_ID0000093",
+      "mBackground_ID0000094",
+      "mBackground_ID0000095",
+      "mBackground_ID0000096",
+      "mBackground_ID0000097",
+      "mBackground_ID0000098",
+      "mBackground_ID0000099",
+      "mBgModel_ID0000092",
+      "mConcatFit_ID0000091",
+      "mDiffFit_ID0000076",
+      "mDiffFit_ID0000077",
+      "mDiffFit_ID0000078",
+      "mImgtbl_ID0000100",
+      "mProject_ID0000069",
+      "mProject_ID0000070",
+      "mProject_ID0000072",
+      "mProject_ID0000073",
+      "mViewer_ID0000102",
+      "mViewer_ID0000103"
+    ],
+    "preserved_edge_count": 37,
+    "boundary_dependencies": [
+      {
+        "parent": "mAdd_ID0000033",
+        "child": "mViewer_ID0000103",
+        "data_size": 9334080.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mAdd_ID0000067",
+        "child": "mViewer_ID0000103",
+        "data_size": 9334080.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000070",
+        "child": "mDiffFit_ID0000079",
+        "data_size": 8265600.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "mProject_ID0000070",
+        "child": "mDiffFit_ID0000080",
+        "data_size": 8265600.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "mProject_ID0000071",
+        "child": "mBackground_ID0000095",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000072",
+        "child": "mDiffFit_ID0000081",
+        "data_size": 8282880.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "mProject_ID0000072",
+        "child": "mDiffFit_ID0000085",
+        "data_size": 8282880.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "mProject_ID0000072",
+        "child": "mDiffFit_ID0000086",
+        "data_size": 8282880.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "mProject_ID0000072",
+        "child": "mDiffFit_ID0000087",
+        "data_size": 8282880.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "mProject_ID0000073",
+        "child": "mDiffFit_ID0000079",
+        "data_size": 8282880.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "mProject_ID0000073",
+        "child": "mDiffFit_ID0000082",
+        "data_size": 8282880.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "mProject_ID0000073",
+        "child": "mDiffFit_ID0000085",
+        "data_size": 8282880.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "mProject_ID0000073",
+        "child": "mDiffFit_ID0000088",
+        "data_size": 8282880.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "mProject_ID0000073",
+        "child": "mDiffFit_ID0000089",
+        "data_size": 8282880.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "mProject_ID0000074",
+        "child": "mBackground_ID0000098",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000075",
+        "child": "mDiffFit_ID0000078",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000075",
+        "child": "mBackground_ID0000099",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mDiffFit_ID0000079",
+        "child": "mConcatFit_ID0000091",
+        "data_size": 262.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mDiffFit_ID0000080",
+        "child": "mConcatFit_ID0000091",
+        "data_size": 260.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mDiffFit_ID0000081",
+        "child": "mConcatFit_ID0000091",
+        "data_size": 268.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mDiffFit_ID0000082",
+        "child": "mConcatFit_ID0000091",
+        "data_size": 266.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mDiffFit_ID0000083",
+        "child": "mConcatFit_ID0000091",
+        "data_size": 267.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mDiffFit_ID0000084",
+        "child": "mConcatFit_ID0000091",
+        "data_size": 264.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mDiffFit_ID0000085",
+        "child": "mConcatFit_ID0000091",
+        "data_size": 260.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mDiffFit_ID0000086",
+        "child": "mConcatFit_ID0000091",
+        "data_size": 262.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mDiffFit_ID0000087",
+        "child": "mConcatFit_ID0000091",
+        "data_size": 262.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mDiffFit_ID0000088",
+        "child": "mConcatFit_ID0000091",
+        "data_size": 265.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mDiffFit_ID0000089",
+        "child": "mConcatFit_ID0000091",
+        "data_size": 268.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mDiffFit_ID0000090",
+        "child": "mConcatFit_ID0000091",
+        "data_size": 264.0,
+        "direction": "external_input"
+      }
+    ],
+    "external_input_assumption": "Boundary parent tasks are not included in the extracted workflow. Any file an included child task would have received from an excluded parent is assumed already available at simulation start (time 0); no producer task and no transfer delay are simulated for that input. Boundary dependencies are recorded for documentation and are not converted into Dependency objects.",
+    "root_count": 4,
+    "leaf_count": 2,
+    "dag_depth": 8,
+    "total_reference_runtime_seconds": 71.057,
+    "weighted_critical_path_seconds": 20.275000000000002,
+    "total_dependency_payload_bytes": 180132730.0,
+    "resource_profile": {
+      "name": "default-synthetic-v1",
+      "cpu_min": 0.5,
+      "cpu_max": 4.0,
+      "memory_min": 0.5,
+      "memory_max": 4.0
+    },
+    "resource_assignment_seed": 7,
+    "connected_components": 1,
+    "size_limitation": null
+  },
+  "task_count": 20,
+  "dependency_count": 37,
+  "dependencies": [
+    {
+      "parent": "mProject_ID0000069",
+      "child": "mDiffFit_ID0000076",
+      "data_size": 8282880.0
+    },
+    {
+      "parent": "mProject_ID0000069",
+      "child": "mDiffFit_ID0000077",
+      "data_size": 8282880.0
+    },
+    {
+      "parent": "mProject_ID0000069",
+      "child": "mDiffFit_ID0000078",
+      "data_size": 8282880.0
+    },
+    {
+      "parent": "mProject_ID0000069",
+      "child": "mBackground_ID0000093",
+      "data_size": 8282880.0
+    },
+    {
+      "parent": "mProject_ID0000070",
+      "child": "mDiffFit_ID0000076",
+      "data_size": 8265600.0
+    },
+    {
+      "parent": "mProject_ID0000070",
+      "child": "mBackground_ID0000094",
+      "data_size": 8265600.0
+    },
+    {
+      "parent": "mProject_ID0000072",
+      "child": "mBackground_ID0000096",
+      "data_size": 8282880.0
+    },
+    {
+      "parent": "mProject_ID0000073",
+      "child": "mDiffFit_ID0000077",
+      "data_size": 8282880.0
+    },
+    {
+      "parent": "mProject_ID0000073",
+      "child": "mBackground_ID0000097",
+      "data_size": 8282880.0
+    },
+    {
+      "parent": "mDiffFit_ID0000076",
+      "child": "mConcatFit_ID0000091",
+      "data_size": 263.0
+    },
+    {
+      "parent": "mDiffFit_ID0000077",
+      "child": "mConcatFit_ID0000091",
+      "data_size": 263.0
+    },
+    {
+      "parent": "mDiffFit_ID0000078",
+      "child": "mConcatFit_ID0000091",
+      "data_size": 261.0
+    },
+    {
+      "parent": "mConcatFit_ID0000091",
+      "child": "mBgModel_ID0000092",
+      "data_size": 1457.0
+    },
+    {
+      "parent": "mBgModel_ID0000092",
+      "child": "mBackground_ID0000093",
+      "data_size": 386.0
+    },
+    {
+      "parent": "mBgModel_ID0000092",
+      "child": "mBackground_ID0000094",
+      "data_size": 386.0
+    },
+    {
+      "parent": "mBgModel_ID0000092",
+      "child": "mBackground_ID0000095",
+      "data_size": 386.0
+    },
+    {
+      "parent": "mBgModel_ID0000092",
+      "child": "mBackground_ID0000096",
+      "data_size": 386.0
+    },
+    {
+      "parent": "mBgModel_ID0000092",
+      "child": "mBackground_ID0000097",
+      "data_size": 386.0
+    },
+    {
+      "parent": "mBgModel_ID0000092",
+      "child": "mBackground_ID0000098",
+      "data_size": 386.0
+    },
+    {
+      "parent": "mBgModel_ID0000092",
+      "child": "mBackground_ID0000099",
+      "data_size": 386.0
+    },
+    {
+      "parent": "mBackground_ID0000093",
+      "child": "mImgtbl_ID0000100",
+      "data_size": 4141440.0
+    },
+    {
+      "parent": "mBackground_ID0000093",
+      "child": "mAdd_ID0000101",
+      "data_size": 8282880.0
+    },
+    {
+      "parent": "mBackground_ID0000094",
+      "child": "mImgtbl_ID0000100",
+      "data_size": 4132800.0
+    },
+    {
+      "parent": "mBackground_ID0000094",
+      "child": "mAdd_ID0000101",
+      "data_size": 8265600.0
+    },
+    {
+      "parent": "mBackground_ID0000095",
+      "child": "mImgtbl_ID0000100",
+      "data_size": 4141440.0
+    },
+    {
+      "parent": "mBackground_ID0000095",
+      "child": "mAdd_ID0000101",
+      "data_size": 8282880.0
+    },
+    {
+      "parent": "mBackground_ID0000096",
+      "child": "mImgtbl_ID0000100",
+      "data_size": 4141440.0
+    },
+    {
+      "parent": "mBackground_ID0000096",
+      "child": "mAdd_ID0000101",
+      "data_size": 8282880.0
+    },
+    {
+      "parent": "mBackground_ID0000097",
+      "child": "mImgtbl_ID0000100",
+      "data_size": 4141440.0
+    },
+    {
+      "parent": "mBackground_ID0000097",
+      "child": "mAdd_ID0000101",
+      "data_size": 8282880.0
+    },
+    {
+      "parent": "mBackground_ID0000098",
+      "child": "mImgtbl_ID0000100",
+      "data_size": 4141440.0
+    },
+    {
+      "parent": "mBackground_ID0000098",
+      "child": "mAdd_ID0000101",
+      "data_size": 8282880.0
+    },
+    {
+      "parent": "mBackground_ID0000099",
+      "child": "mImgtbl_ID0000100",
+      "data_size": 4141440.0
+    },
+    {
+      "parent": "mBackground_ID0000099",
+      "child": "mAdd_ID0000101",
+      "data_size": 8282880.0
+    },
+    {
+      "parent": "mImgtbl_ID0000100",
+      "child": "mAdd_ID0000101",
+      "data_size": 3944.0
+    },
+    {
+      "parent": "mAdd_ID0000101",
+      "child": "mViewer_ID0000102",
+      "data_size": 9334080.0
+    },
+    {
+      "parent": "mAdd_ID0000101",
+      "child": "mViewer_ID0000103",
+      "data_size": 9334080.0
+    }
+  ]
+}

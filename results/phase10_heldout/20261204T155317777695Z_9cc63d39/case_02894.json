@@ -1,0 +1,122 @@
+{
+  "family": "1000genome",
+  "source_instance": "1000genome-chameleon-14ch-100k-001.json",
+  "source_dataset_sha256": "acfb41c0a249318e40b137eff00c68f427366e45d9980822169311795b53d3dd",
+  "workload_id": "1000genome/1000genome-chameleon-14ch-100k-001/target10",
+  "workflow_fingerprint": "7a06d01e5123a1268a4b744e176cb4863f3725322e54892d4e8af2caf0d77b8d",
+  "task_count": 10,
+  "target_task_count": 10,
+  "dag_depth": 2,
+  "resource_configuration": "C_constrained",
+  "observation_delay": 0,
+  "observation_mode": "observed_only_admission",
+  "policy": "joint_min_finish",
+  "ppo_seed": null,
+  "checkpoint_sha256": null,
+  "parameter_sha256_before": null,
+  "parameter_sha256_after": null,
+  "random_policy_seed": null,
+  "makespan": 180.34939777142858,
+  "simulation_time": 180.34939777142858,
+  "completed_tasks": 10,
+  "completion_rate": 1.0,
+  "completed": true,
+  "terminated": true,
+  "truncated": false,
+  "failure_reason": null,
+  "mean_active_cpu_utilization": 0.6671363306030061,
+  "mean_active_memory_utilization": 0.4198305895450313,
+  "active_node_utilization": {
+    "edge-a": {
+      "active_seconds": 157.4714285714286,
+      "cpu": 0.8130410288191061,
+      "memory": 0.3644227720207228
+    },
+    "edge-b": {
+      "active_seconds": 125.43444444444447,
+      "cpu": 0.7544401549227426,
+      "memory": 0.7181428980450816
+    },
+    "cloud-a": {
+      "active_seconds": 90.263,
+      "cpu": 0.43392780806716963,
+      "memory": 0.17692609856928937
+    }
+  },
+  "native_node_utilization": {
+    "edge-a": {
+      "cpu": 0.709903852618307,
+      "memory": 0.31819443382224877
+    },
+    "edge-b": {
+      "cpu": 0.5247191444423376,
+      "memory": 0.49947411281169696
+    },
+    "cloud-a": {
+      "cpu": 0.217176360018719,
+      "memory": 0.08854967431274537
+    }
+  },
+  "edge_tasks": 4,
+  "cloud_tasks": 6,
+  "placements": {
+    "sifting_ID0000120": "cloud-a",
+    "individuals_merge_ID0000119": "cloud-a",
+    "mutation_overlap_ID0000297": "cloud-a",
+    "mutation_overlap_ID0000307": "cloud-a",
+    "mutation_overlap_ID0000305": "cloud-a",
+    "mutation_overlap_ID0000299": "edge-b",
+    "frequency_ID0000306": "edge-b",
+    "frequency_ID0000296": "edge-b",
+    "frequency_ID0000302": "edge-a",
+    "frequency_ID0000300": "cloud-a"
+  },
+  "task_start_times": {
+    "sifting_ID0000120": 0.0,
+    "individuals_merge_ID0000119": 0.0,
+    "mutation_overlap_ID0000297": 22.846,
+    "mutation_overlap_ID0000307": 22.846,
+    "mutation_overlap_ID0000305": 22.846,
+    "mutation_overlap_ID0000299": 22.8779692,
+    "frequency_ID0000306": 22.8779692,
+    "frequency_ID0000296": 22.8779692,
+    "frequency_ID0000302": 22.8779692,
+    "frequency_ID0000300": 29.77
+  },
+  "task_finish_times": {
+    "sifting_ID0000120": 2.649,
+    "individuals_merge_ID0000119": 22.846,
+    "mutation_overlap_ID0000297": 27.826999999999998,
+    "mutation_overlap_ID0000307": 29.77,
+    "mutation_overlap_ID0000305": 29.7955,
+    "mutation_overlap_ID0000299": 59.979080311111105,
+    "frequency_ID0000300": 90.263,
+    "frequency_ID0000306": 144.6868580888889,
+    "frequency_ID0000296": 148.31241364444446,
+    "frequency_ID0000302": 180.34939777142858
+  },
+  "scheduled_finish_times": {
+    "sifting_ID0000120": 2.649,
+    "individuals_merge_ID0000119": 22.846,
+    "mutation_overlap_ID0000297": 27.826999999999998,
+    "mutation_overlap_ID0000307": 29.77,
+    "mutation_overlap_ID0000305": 29.7955,
+    "mutation_overlap_ID0000299": 59.979080311111105,
+    "frequency_ID0000306": 144.6868580888889,
+    "frequency_ID0000296": 148.31241364444446,
+    "frequency_ID0000302": 180.34939777142858,
+    "frequency_ID0000300": 90.263
+  },
+  "communication_delay": 0.5029731199999999,
+  "transferred_bytes": 3287164.0,
+  "scheduling_decisions": 10,
+  "admission_attempts": 10,
+  "admissions_accepted": 10,
+  "rejected_admissions": 0,
+  "rejection_reasons": {},
+  "observation_wait_time": 0.0,
+  "scheduling_computation_seconds": 0.0007122998358681798,
+  "mean_scheduling_decision_seconds": 7.122998358681798e-05,
+  "simulation_wall_clock_seconds": 0.0032260000007227063,
+  "timing_note": "Policy time includes feature construction and tensor conversion, excludes env.step/reset; wall includes reset/steps, excludes hashing/loading/output."
+}

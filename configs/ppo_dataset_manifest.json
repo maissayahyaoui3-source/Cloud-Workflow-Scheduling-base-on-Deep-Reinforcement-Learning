@@ -1,0 +1,52 @@
+{
+  "description": "Phase 9, Task 5 -- explicit train/validation/(future test) workload manifest. No checkpoint selection or hyperparameter tuning may use any workload outside the 'validation' section; the 'reserved_test_candidates' section is NOT downloaded or used in Phase 9.",
+  "training": {
+    "source": "synthetic_layered_dag via rl.workload_provider.training_curriculum",
+    "training_seeds": [1234, 2345, 3456],
+    "note": "Each training seed deterministically derives its own sequence of episode-level DAG seeds inside training_curriculum(seed). The three training seeds are mutually disjoint streams (different random.Random(seed) instances), so no episode DAG is shared across training seeds by construction."
+  },
+  "validation": {
+    "synthetic": {
+      "source": "synthetic_layered_dag via rl.workload_provider.synthetic_layered_dag",
+      "seed_range": [90000, 90009],
+      "sizes": [10, 20, 30, 40, 50],
+      "note": "Disjoint seed range from any training seed stream (training uses random.Random(1234|2345|3456).randint(0, 1_000_000); this validation range is reserved by convention and is NOT drawn from those generators, so collisions are not just improbable but structurally prevented by using a separate fixed seed list instead of the training RNG)."
+    },
+    "montage_dev": {
+      "source": "Envs.workflow_extractor sub-workflows of datasets/pegasus/montage.json, reused via run_montage_pilot_experiments.reconstruct_workload",
+      "sizes": [10, 20, 30, 40, 50],
+      "seed": 1,
+      "status": "DEVELOPMENT benchmark, not a held-out test set",
+      "note": "All manifests under datasets/pegasus/workloads/{10,20,30,40,50}/seed{1-5}.json are extracted from the SAME single Montage execution instance (montage-chameleon-2mass-10d-001) and overlap structurally (shared tasks/subgraphs across sizes and seeds). They were already used extensively in Phases 4-7 to develop and tune every heuristic baseline. Using any of them to select a PPO checkpoint or tune hyperparameters constitutes development-set validation, not held-out generalization evidence; this is used here ONLY to monitor training progress against the same conditions used by prior phases, for continuity, and is explicitly reported as such."
+    }
+  },
+  "reserved_test_candidates": {
+    "status": "ACQUIRED -- Phase 9 dataset-preparation pass. 9 additional, independent WfCommons/Pegasus execution instances (3 Montage, 3 Epigenomics, 3 1000Genome) were downloaded from https://github.com/wfcommons/WfInstances (schema 1.6) and validated with the existing, UNMODIFIED Envs.wfcommons_importer. Full provenance (URL, source revision, filename, schema version, SHA-256) is in datasets/pegasus/additional/acquisition_manifest.json; structural/statistical validation is in descriptionFiles/PHASE9_ADDITIONAL_DATASETS_VALIDATION.json and descriptionFiles/PHASE9_DATASET_STATISTICS.csv.",
+    "held_out_test_manifest": "datasets/pegasus/held_out_test/held_out_test_manifest.json",
+    "held_out_test_rule": "Workloads listed in held_out_test_manifest.json are reserved EXCLUSIVELY for the final scientific test campaign (after Task 9 full training and Task 10 checkpoint selection). They MUST NOT be used for PPO training, periodic validation, checkpoint selection, or hyperparameter tuning at any point in Phase 9 Task 9.",
+    "candidates": [
+      {
+        "name": "3 additional, independent Montage execution instances",
+        "source": "https://github.com/wfcommons/WfInstances/tree/main/pegasus/montage",
+        "instances": ["montage-chameleon-2mass-005d-001.json", "montage-chameleon-2mass-01d-001.json", "montage-chameleon-2mass-015d-001.json"],
+        "schema_compatibility": "Verified by actual import: all 3 import successfully through the existing, unmodified Envs.wfcommons_importer.import_montage_workflow (schema 1.6), no code change required.",
+        "redistribution": "WfInstances is a public WfCommons repository (same source as the currently used dataset); no additional license concern beyond what already applies to datasets/pegasus/montage.json."
+      },
+      {
+        "name": "3 Epigenomics (Pegasus) execution instances",
+        "source": "https://github.com/wfcommons/WfInstances/tree/main/pegasus/epigenomics",
+        "instances": ["epigenomics-chameleon-hep-1seq-100k-001.json", "epigenomics-chameleon-hep-1seq-50k-001.json", "epigenomics-chameleon-hep-2seq-50k-001.json"],
+        "schema_compatibility": "Verified by actual import: all 3 import successfully through the existing, unmodified importer. Topology confirmed DISTINCT from Montage by actual measurement: deeper (depth 9 vs Montage's 8 at comparable task counts) and much narrower (max layer width 9-54 vs Montage's 18-198) -- descriptionFiles/PHASE9_DATASET_STATISTICS.csv.",
+        "redistribution": "Public WfCommons repository, same conditions as above."
+      },
+      {
+        "name": "3 1000Genome (Pegasus) execution instances",
+        "source": "https://github.com/wfcommons/WfInstances/tree/main/pegasus/1000genome",
+        "instances": ["1000genome-chameleon-10ch-100k-001.json", "1000genome-chameleon-12ch-100k-001.json", "1000genome-chameleon-14ch-100k-001.json"],
+        "schema_compatibility": "Verified by actual import: all 3 import successfully. Topology confirmed DISTINCT by actual measurement: much shallower (depth 3) and wider (max layer width 140-196) than both Montage and Epigenomics -- a third, structurally different topology family for generalization testing.",
+        "redistribution": "Public WfCommons repository, same conditions as above."
+      }
+    ],
+    "recommendation_status": "DONE for this phase: at least one instance per family (Montage/Epigenomics/1000Genome) has been acquired and schema-validated using the EXISTING importer without modification, and reserved_task-level sub-workflows (10/20/30/40/50 tasks, where feasible) have been extracted into datasets/pegasus/held_out_test/ -- see held_out_test_manifest.json. These are reserved exclusively for the final evaluation (never for checkpoint selection or hyperparameter tuning) once Phase 9 Task 9 training and Task 10 validation are complete."
+  }
+}

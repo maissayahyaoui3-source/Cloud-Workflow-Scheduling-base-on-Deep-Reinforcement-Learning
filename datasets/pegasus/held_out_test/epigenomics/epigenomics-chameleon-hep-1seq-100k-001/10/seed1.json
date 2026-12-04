@@ -1,0 +1,196 @@
+{
+  "note": "HELD-OUT TEST sub-workflow, extracted from an independent real Pegasus/WfCommons execution instance NOT used during PPO training or validation (Phase 9 dataset-preparation Task 4). This is one connected induced subgraph of ONE real execution trace, not an independent Pegasus execution itself. Task durations and dependency payloads are MEASURED (from the original trace); CPU/memory requirements are SYNTHETIC (see resource_profile), assigned with the same mechanism already used for the existing Montage development workloads.",
+  "source_family": "epigenomics",
+  "source_filename": "epigenomics-chameleon-hep-1seq-100k-001.json",
+  "provenance": {
+    "source_dataset_name": "genome-dax-0",
+    "source_dataset_sha256": "506a80e2adc5f9d813af0ec133393b85d908a4ca1bd27b193c268ad4219747c8",
+    "extraction_strategy": "connected_subgraph",
+    "extraction_seed": 1,
+    "target_task_count": 10,
+    "actual_task_count": 10,
+    "selected_task_ids": [
+      "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_1_sequence_8_ID0000009",
+      "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_1_sequence_ID0000011",
+      "filterContams_filterContams_HEP2_MSP1_Digests_s_1_sequence_8_ID0000019",
+      "mapMerge_mapMerge_HEP2_MSP1_Digests_s_1_sequence_ID0000022",
+      "map_map_HEP2_MSP1_Digests_s_1_sequence_2_ID0000024",
+      "map_map_HEP2_MSP1_Digests_s_1_sequence_3_ID0000025",
+      "map_map_HEP2_MSP1_Digests_s_1_sequence_4_ID0000026",
+      "map_map_HEP2_MSP1_Digests_s_1_sequence_5_ID0000027",
+      "map_map_HEP2_MSP1_Digests_s_1_sequence_8_ID0000030",
+      "sol2sanger_sol2sanger_HEP2_MSP1_Digests_s_1_sequence_8_ID0000040"
+    ],
+    "preserved_edge_count": 9,
+    "boundary_dependencies": [
+      {
+        "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_1_sequence_2_ID0000003",
+        "child": "map_map_HEP2_MSP1_Digests_s_1_sequence_2_ID0000024",
+        "data_size": 2323926.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_1_sequence_3_ID0000004",
+        "child": "map_map_HEP2_MSP1_Digests_s_1_sequence_3_ID0000025",
+        "data_size": 2277409.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_1_sequence_4_ID0000005",
+        "child": "map_map_HEP2_MSP1_Digests_s_1_sequence_4_ID0000026",
+        "data_size": 2286437.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_1_sequence_5_ID0000006",
+        "child": "map_map_HEP2_MSP1_Digests_s_1_sequence_5_ID0000027",
+        "data_size": 2353768.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_1_sequence_ID0000011",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_1_sequence_1_ID0000012",
+        "data_size": 12939188.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_1_sequence_ID0000011",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_1_sequence_2_ID0000013",
+        "data_size": 12988842.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_1_sequence_ID0000011",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_1_sequence_3_ID0000014",
+        "data_size": 13047226.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_1_sequence_ID0000011",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_1_sequence_4_ID0000015",
+        "data_size": 13174232.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_1_sequence_ID0000011",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_1_sequence_5_ID0000016",
+        "data_size": 13175800.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_1_sequence_ID0000011",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_1_sequence_6_ID0000017",
+        "data_size": 13175488.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_1_sequence_ID0000011",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_1_sequence_7_ID0000018",
+        "data_size": 13173552.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_1_sequence_ID0000011",
+        "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_1_sequence_9_ID0000020",
+        "data_size": 4585358.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_1_sequence_ID0000022",
+        "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_ID0000021",
+        "data_size": 8974436.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "map_map_HEP2_MSP1_Digests_s_1_sequence_1_ID0000023",
+        "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_1_sequence_ID0000022",
+        "data_size": 1255491.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "map_map_HEP2_MSP1_Digests_s_1_sequence_6_ID0000028",
+        "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_1_sequence_ID0000022",
+        "data_size": 1236978.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "map_map_HEP2_MSP1_Digests_s_1_sequence_7_ID0000029",
+        "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_1_sequence_ID0000022",
+        "data_size": 1104747.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "map_map_HEP2_MSP1_Digests_s_1_sequence_9_ID0000031",
+        "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_1_sequence_ID0000022",
+        "data_size": 354473.0,
+        "direction": "external_input"
+      }
+    ],
+    "external_input_assumption": "Boundary parent tasks are not included in the extracted workflow. Any file an included child task would have received from an excluded parent is assumed already available at simulation start (time 0); no producer task and no transfer delay are simulated for that input. Boundary dependencies are recorded for documentation and are not converted into Dependency objects.",
+    "root_count": 5,
+    "leaf_count": 1,
+    "dag_depth": 6,
+    "total_reference_runtime_seconds": 283.319,
+    "weighted_critical_path_seconds": 63.857,
+    "total_dependency_payload_bytes": 43440052.0,
+    "resource_profile": {
+      "name": "default-synthetic-v1",
+      "cpu_min": 0.5,
+      "cpu_max": 4.0,
+      "memory_min": 0.5,
+      "memory_max": 4.0
+    },
+    "resource_assignment_seed": 7,
+    "connected_components": 1,
+    "size_limitation": null
+  },
+  "task_count": 10,
+  "dependency_count": 9,
+  "dependencies": [
+    {
+      "parent": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_1_sequence_8_ID0000009",
+      "child": "map_map_HEP2_MSP1_Digests_s_1_sequence_8_ID0000030",
+      "data_size": 2193189.0
+    },
+    {
+      "parent": "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_1_sequence_ID0000011",
+      "child": "filterContams_filterContams_HEP2_MSP1_Digests_s_1_sequence_8_ID0000019",
+      "data_size": 13172138.0
+    },
+    {
+      "parent": "filterContams_filterContams_HEP2_MSP1_Digests_s_1_sequence_8_ID0000019",
+      "child": "sol2sanger_sol2sanger_HEP2_MSP1_Digests_s_1_sequence_8_ID0000040",
+      "data_size": 12763090.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_1_sequence_2_ID0000024",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_1_sequence_ID0000022",
+      "data_size": 1170640.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_1_sequence_3_ID0000025",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_1_sequence_ID0000022",
+      "data_size": 1119402.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_1_sequence_4_ID0000026",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_1_sequence_ID0000022",
+      "data_size": 1082144.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_1_sequence_5_ID0000027",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_1_sequence_ID0000022",
+      "data_size": 1156862.0
+    },
+    {
+      "parent": "map_map_HEP2_MSP1_Digests_s_1_sequence_8_ID0000030",
+      "child": "mapMerge_mapMerge_HEP2_MSP1_Digests_s_1_sequence_ID0000022",
+      "data_size": 1009647.0
+    },
+    {
+      "parent": "sol2sanger_sol2sanger_HEP2_MSP1_Digests_s_1_sequence_8_ID0000040",
+      "child": "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_1_sequence_8_ID0000009",
+      "data_size": 9772940.0
+    }
+  ]
+}

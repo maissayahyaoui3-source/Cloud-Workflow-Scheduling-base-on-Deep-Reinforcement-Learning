@@ -1,0 +1,40 @@
+{
+  "version": "phase10e-v1",
+  "reference_configuration": "C_constrained",
+  "reference_delay_seconds": 5,
+  "representative_rule": "For montage/epigenomics prefer actual size 30; for 1000genome size 26. Within that family/size choose closest DAG depth to the median depth, then lexicographically smallest workload_id. Never use policy performance.",
+  "jitter_seed": 1005,
+  "jitter_width": 0.16,
+  "dpi": 320,
+  "boxplot": "Q25/Q50/Q75, linear quantiles; whiskers at 1.5 IQR, all observations shown once",
+  "pooled_weighting": "Equal weight per workflow/configuration/delay condition, not independent samples",
+  "cross_seed_mean": "Arithmetic mean of three frozen seeds for each identical condition; not ensemble policy",
+  "utilization": "Sum of demands of running tasks divided by sum of capacities in cluster/tier; half-open [start,finish)",
+  "curve_horizon": "Each policy's own makespan; no extrapolation beyond completion",
+  "reservation_utilization": "Unavailable: primary records omit admission/reservation timestamps",
+  "observation_wait_time": "Unavailable: uninstrumented RL counter; never interpret raw zeros as measurements",
+  "colors": {
+    "fcfs": "#0072B2",
+    "sjf": "#56B4E9",
+    "independent_fcfs_min_finish": "#009E73",
+    "independent_sjf_min_finish": "#E69F00",
+    "joint_min_finish": "#D55E00",
+    "random_feasible": "#777777",
+    "ppo_C_decay_seed_1234": "#CC79A7",
+    "ppo_C_decay_seed_2345": "#332288",
+    "ppo_C_decay_seed_3456": "#882255",
+    "ppo_cross_seed_mean": "#111111"
+  },
+  "markers": {
+    "fcfs": "o",
+    "sjf": "s",
+    "independent_fcfs_min_finish": "^",
+    "independent_sjf_min_finish": "v",
+    "joint_min_finish": "D",
+    "random_feasible": "X",
+    "ppo_C_decay_seed_1234": "o",
+    "ppo_C_decay_seed_2345": "s",
+    "ppo_C_decay_seed_3456": "^",
+    "ppo_cross_seed_mean": "*"
+  }
+}

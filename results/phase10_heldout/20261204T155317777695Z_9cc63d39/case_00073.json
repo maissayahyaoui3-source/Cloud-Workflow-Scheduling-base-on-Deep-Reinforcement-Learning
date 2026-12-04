@@ -1,0 +1,122 @@
+{
+  "family": "montage",
+  "source_instance": "montage-chameleon-2mass-005d-001.json",
+  "source_dataset_sha256": "ce48aaae97f9ac253d6df48d0da86a244cb40bcff02229e30c10af0db72629fa",
+  "workload_id": "montage/montage-chameleon-2mass-005d-001/target10",
+  "workflow_fingerprint": "7bc476fbca948bc26a0adb3086da9434681a209118ea0cad8a6209fbf106600e",
+  "task_count": 10,
+  "target_task_count": 10,
+  "dag_depth": 4,
+  "resource_configuration": "C_constrained",
+  "observation_delay": 20,
+  "observation_mode": "observed_only_admission",
+  "policy": "fcfs",
+  "ppo_seed": null,
+  "checkpoint_sha256": null,
+  "parameter_sha256_before": null,
+  "parameter_sha256_after": null,
+  "random_policy_seed": null,
+  "makespan": 21.10432377142857,
+  "simulation_time": 21.10432377142857,
+  "completed_tasks": 10,
+  "completion_rate": 1.0,
+  "completed": true,
+  "terminated": true,
+  "truncated": false,
+  "failure_reason": null,
+  "mean_active_cpu_utilization": 0.5358079066345532,
+  "mean_active_memory_utilization": 0.2455917094119148,
+  "active_node_utilization": {
+    "edge-a": {
+      "active_seconds": 0.672857142857142,
+      "cpu": 0.5894453347503805,
+      "memory": 0.24731042001020476
+    },
+    "edge-b": {
+      "active_seconds": 0.3322222222222222,
+      "cpu": 0.596478998799404,
+      "memory": 0.41285221564329405
+    },
+    "cloud-a": {
+      "active_seconds": 9.78,
+      "cpu": 0.4214993863538752,
+      "memory": 0.07661249258224559
+    }
+  },
+  "native_node_utilization": {
+    "edge-a": {
+      "cpu": 0.018792950113263242,
+      "memory": 0.00788485735952117
+    },
+    "edge-b": {
+      "cpu": 0.009389714668721193,
+      "memory": 0.006499079620644905
+    },
+    "cloud-a": {
+      "cpu": 0.19532793579113386,
+      "memory": 0.03550315971122172
+    }
+  },
+  "edge_tasks": 3,
+  "cloud_tasks": 7,
+  "placements": {
+    "mBgModel_ID0000031": "cloud-a",
+    "mProject_ID0000021": "cloud-a",
+    "mBackground_ID0000032": "cloud-a",
+    "mBackground_ID0000034": "edge-a",
+    "mBackground_ID0000035": "edge-b",
+    "mDiffFit_ID0000027": "cloud-a",
+    "mBackground_ID0000033": "cloud-a",
+    "mDiffFit_ID0000028": "cloud-a",
+    "mImgtbl_ID0000036": "cloud-a",
+    "mAdd_ID0000037": "edge-a"
+  },
+  "task_start_times": {
+    "mBgModel_ID0000031": 0.0,
+    "mProject_ID0000021": 0.0,
+    "mBackground_ID0000032": 0.416,
+    "mBackground_ID0000034": 0.44602208,
+    "mBackground_ID0000035": 0.44602208,
+    "mDiffFit_ID0000027": 9.3025,
+    "mBackground_ID0000033": 20.0,
+    "mDiffFit_ID0000028": 20.0,
+    "mImgtbl_ID0000036": 20.1475,
+    "mAdd_ID0000037": 20.8428952
+  },
+  "task_finish_times": {
+    "mBgModel_ID0000031": 0.416,
+    "mBackground_ID0000032": 0.595,
+    "mBackground_ID0000035": 0.7782443022222222,
+    "mBackground_ID0000034": 0.8574506514285714,
+    "mProject_ID0000021": 9.3025,
+    "mDiffFit_ID0000027": 9.3515,
+    "mBackground_ID0000033": 20.1475,
+    "mImgtbl_ID0000036": 20.2325,
+    "mDiffFit_ID0000028": 20.4285,
+    "mAdd_ID0000037": 21.10432377142857
+  },
+  "scheduled_finish_times": {
+    "mBgModel_ID0000031": 0.416,
+    "mProject_ID0000021": 9.3025,
+    "mBackground_ID0000032": 0.595,
+    "mBackground_ID0000034": 0.8574506514285714,
+    "mBackground_ID0000035": 0.7782443022222222,
+    "mDiffFit_ID0000027": 9.3515,
+    "mBackground_ID0000033": 20.1475,
+    "mDiffFit_ID0000028": 20.4285,
+    "mImgtbl_ID0000036": 20.2325,
+    "mAdd_ID0000037": 21.10432377142857
+  },
+  "communication_delay": 2.27553312,
+  "transferred_bytes": 33290228.0,
+  "scheduling_decisions": 10,
+  "admission_attempts": 10,
+  "admissions_accepted": 10,
+  "rejected_admissions": 0,
+  "rejection_reasons": {},
+  "observation_wait_time": 0.0,
+  "scheduling_computation_seconds": 5.179992876946926e-05,
+  "mean_scheduling_decision_seconds": 5.1799928769469265e-06,
+  "simulation_wall_clock_seconds": 0.0012869000202044845,
+  "timing_note": "Policy time includes feature construction and tensor conversion, excludes env.step/reset; wall includes reset/steps, excludes hashing/loading/output."
+}

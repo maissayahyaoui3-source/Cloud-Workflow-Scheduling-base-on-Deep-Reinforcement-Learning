@@ -1,0 +1,167 @@
+{
+  "experiment": "A_control",
+  "seed": 1234,
+  "episodes_executed": 1,
+  "ppo_updates": 1,
+  "environment_transitions": 10,
+  "wall_clock_seconds": 6.720288000069559,
+  "baseline_wall_clock_seconds": 1.999650300014764,
+  "training_and_validation_wall_clock_seconds": 2.31384220009204,
+  "seconds_per_transition": 0.231384220009204,
+  "training_completed_episodes": 1,
+  "training_completion_rate": 1.0,
+  "training_truncated_episodes": 0,
+  "training_truncation_rate": 0.0,
+  "final_validation_summary": {
+    "cases": 96,
+    "completed": 96,
+    "completion_rate": 1.0,
+    "truncated": 0,
+    "mean_makespan_completed": 101.70200924798228
+  },
+  "validation_checkpoints": 1,
+  "best_checkpoint_episode": 1,
+  "best_validation_rank": [
+    96,
+    -101.70200924798228
+  ],
+  "validation_cases": 96,
+  "post_execution_git_status_porcelain": "?? results/phase10_ablations/campaign_20261204T130001793962Z_91bb199f/A_control/seed_1234_20261204T130006274279Z_c3679c85/baseline_validation.json\n?? results/phase10_ablations/campaign_20261204T130001793962Z_91bb199f/A_control/seed_1234_20261204T130006274279Z_c3679c85/best.pt\n?? results/phase10_ablations/campaign_20261204T130001793962Z_91bb199f/A_control/seed_1234_20261204T130006274279Z_c3679c85/effective_configuration.json\n?? results/phase10_ablations/campaign_20261204T130001793962Z_91bb199f/A_control/seed_1234_20261204T130006274279Z_c3679c85/last.pt\n?? results/phase10_ablations/campaign_20261204T130001793962Z_91bb199f/A_control/seed_1234_20261204T130006274279Z_c3679c85/pre_execution_metadata.json\n?? results/phase10_ablations/campaign_20261204T130001793962Z_91bb199f/A_control/seed_1234_20261204T130006274279Z_c3679c85/training_log.json\n?? results/phase10_ablations/campaign_20261204T130001793962Z_91bb199f/A_control/seed_1234_20261204T130006274279Z_c3679c85/training_workloads.json\n?? results/phase10_ablations/campaign_20261204T130001793962Z_91bb199f/A_control/seed_1234_20261204T130006274279Z_c3679c85/validation_log.json\n?? results/phase10_ablations/campaign_20261204T130001793962Z_91bb199f/campaign_metadata.json\n",
+  "post_run": {
+    "git_commit": "d752e9e02871d4f3ca12e4dfe089a3a9b53c6fea",
+    "git_status_porcelain": "?? results/phase10_ablations/campaign_20261204T130001793962Z_91bb199f/A_control/seed_1234_20261204T130006274279Z_c3679c85/baseline_validation.json\n?? results/phase10_ablations/campaign_20261204T130001793962Z_91bb199f/A_control/seed_1234_20261204T130006274279Z_c3679c85/best.pt\n?? results/phase10_ablations/campaign_20261204T130001793962Z_91bb199f/A_control/seed_1234_20261204T130006274279Z_c3679c85/effective_configuration.json\n?? results/phase10_ablations/campaign_20261204T130001793962Z_91bb199f/A_control/seed_1234_20261204T130006274279Z_c3679c85/last.pt\n?? results/phase10_ablations/campaign_20261204T130001793962Z_91bb199f/A_control/seed_1234_20261204T130006274279Z_c3679c85/pre_execution_metadata.json\n?? results/phase10_ablations/campaign_20261204T130001793962Z_91bb199f/A_control/seed_1234_20261204T130006274279Z_c3679c85/training_log.json\n?? results/phase10_ablations/campaign_20261204T130001793962Z_91bb199f/A_control/seed_1234_20261204T130006274279Z_c3679c85/training_workloads.json\n?? results/phase10_ablations/campaign_20261204T130001793962Z_91bb199f/A_control/seed_1234_20261204T130006274279Z_c3679c85/validation_log.json\n?? results/phase10_ablations/campaign_20261204T130001793962Z_91bb199f/campaign_metadata.json\n",
+    "working_tree_clean": false,
+    "changes": [
+      {
+        "status": "??",
+        "path": "results/phase10_ablations/campaign_20261204T130001793962Z_91bb199f/A_control/seed_1234_20261204T130006274279Z_c3679c85/baseline_validation.json"
+      },
+      {
+        "status": "??",
+        "path": "results/phase10_ablations/campaign_20261204T130001793962Z_91bb199f/A_control/seed_1234_20261204T130006274279Z_c3679c85/best.pt"
+      },
+      {
+        "status": "??",
+        "path": "results/phase10_ablations/campaign_20261204T130001793962Z_91bb199f/A_control/seed_1234_20261204T130006274279Z_c3679c85/effective_configuration.json"
+      },
+      {
+        "status": "??",
+        "path": "results/phase10_ablations/campaign_20261204T130001793962Z_91bb199f/A_control/seed_1234_20261204T130006274279Z_c3679c85/last.pt"
+      },
+      {
+        "status": "??",
+        "path": "results/phase10_ablations/campaign_20261204T130001793962Z_91bb199f/A_control/seed_1234_20261204T130006274279Z_c3679c85/pre_execution_metadata.json"
+      },
+      {
+        "status": "??",
+        "path": "results/phase10_ablations/campaign_20261204T130001793962Z_91bb199f/A_control/seed_1234_20261204T130006274279Z_c3679c85/training_log.json"
+      },
+      {
+        "status": "??",
+        "path": "results/phase10_ablations/campaign_20261204T130001793962Z_91bb199f/A_control/seed_1234_20261204T130006274279Z_c3679c85/training_workloads.json"
+      },
+      {
+        "status": "??",
+        "path": "results/phase10_ablations/campaign_20261204T130001793962Z_91bb199f/A_control/seed_1234_20261204T130006274279Z_c3679c85/validation_log.json"
+      },
+      {
+        "status": "??",
+        "path": "results/phase10_ablations/campaign_20261204T130001793962Z_91bb199f/campaign_metadata.json"
+      }
+    ],
+    "source_sha256": {
+      "AblationExperiment.py": "8607903535cd1e354dd67ffa4a446012e434fcec2ad9125a350d08c2ec0f4dee",
+      "DAGs_Generator.py": "31afa7cf8b8576083f242d6a7fbdcb542b9eb311e83f60bbfcf9476b9db5eede",
+      "DRL_test.py": "f110d253a6b2f2c1f31b58dd4dd4eb5f9fcb068a44c48d035395b636211a5da9",
+      "DRLagent.py": "3de4b1a1d5b23a835e59944db7de68723e03ea8eb4055b79c0b2c4c12ac5a323",
+      "Envs/clusterEnv.py": "a4c57414cfa10a85683f3522cae49f8e5f7e727ac469acc23f34ea9f053813c0",
+      "Envs/edge_cloud_rl_env.py": "fe39de13ebce6a3872a652a3aa0f14f7e134e179b9c402b2f0628a6472e6f852",
+      "Envs/edge_cloud_simulator.py": "d2fca5cea68c15e7949338490e8c8e3c93a01c6946cee9e1ee6ab1f75fe341a6",
+      "Envs/graphEnv.py": "2cad9383baddcb0402ff10d37cf6809404f5771d2831e8c5b6188017c5bbf5ed",
+      "Envs/myEnv.py": "3d1e937144018d2e257a171754f0405128741b796beff6237a6a70f857be7e42",
+      "Envs/registration.py": "6becc572784204cc9df46092a3677a51544eeca966e340f6fd764792c529406d",
+      "Envs/testEnv.py": "eddc58ab5eac0863125dc1ab19c0544687e9f99a9b09b01fa0d8af2c8493cd2a",
+      "Envs/wfcommons_importer.py": "503e983b7ca6de89f9d961c3ea94f6f647a5f2dc4edf387922c481303bed34ac",
+      "Envs/workflow_extractor.py": "104fd77b4b87a9f89d99cd63a800136ddd775197c4f13ce83a0dbea3a8d7b5da",
+      "GCNutils/layers.py": "280545e3da99b45d5f1304ae879bb1bafc16162ee75f681e88b258bb5ae1ec94",
+      "GCNutils/models.py": "996eee33a0be89b30c8b9c22eae751e564787bd281e654097b14cee24bf22640",
+      "GCNutils/utils.py": "687afe11eab7d5ac9da361b2ef79c7c2cfb870619ac656d6fe267c83cce8e569",
+      "MonteCarloTreeSearch.py": "7cefbe28285006bdec4eb0d1a9e3d25c610def4c0b891693f417c5cdbeb70a7b",
+      "PPOagent.py": "9efdb3068dbbfbf507b0971753fd44b7be9dbc219c52414a1590c27e3d100886",
+      "PPOagentForGCN.py": "aef436e1285b80a3c0c8bcdc910bbc918b97d68f8563d7c35c6e16673811ca75",
+      "PPOtest.py": "a4840281acce7064fbefd888560c7d6e72f5de8121abe9b3021301259a2592a5",
+      "PPOtestForGCN.py": "ee48dca87a0980fa3a9b5930157136403c2229e87d9ba9a2d4d32878131410eb",
+      "acquire_additional_wfcommons_datasets.py": "3766f35e89cdcce2031e0e72c895d61d1604456b3245c53e04071e4ffd3d27b6",
+      "analyze_coscheduling_results.py": "0d7dafa14d810ac60637d13252f7dbdafce67d0f5b8531800070b3bf4bf6514e",
+      "analyze_montage_pilot_results.py": "2129cc37f8e12fbd0126cfb677e6d97d09cee626e0c0d52162c26f07072466a6",
+      "analyze_montage_sensitivity_results.py": "9d3f2dd4b6c43c0fa8ec09957c5c9d32b384a096d9d27971a069f59aeefa3284",
+      "analyze_observation_admission_results.py": "c51ed73e580906e0cf1dd09043034203f58f0632ca43dd5ea7971624a75f86c9",
+      "analyze_phase10_ablations.py": "635b80fbadb04fa791434a7377d9853b36b8e4699e3f4f5c3f1a04184280e2a3",
+      "analyze_ppo_training_results.py": "5835cc620adfeaf2ede70716250876dad0f417ccf2f483f847bb4755e6bf8fc1",
+      "audit_phase9_dataset.py": "aebf5c5ddaed05f1c51757070ed59c8b4e3778544b7f61508b8d7740d98e0057",
+      "baselines_tableau.py": "9061b42186b82f322f994bb531ad0623145e1053da6039f332da7d26fd939b59",
+      "edge_cloud_experiment.py": "91d093fac31328aed762d7bf6a35b94ea32370f1f2be7ea464535d29462cd8a9",
+      "evaluate_edge_cloud_ppo.py": "ff934eefa4237f5b5d911f9703f8ebc8759b5f35a48609f4a363f9b95dcc9fe5",
+      "extract_held_out_test_workloads.py": "57b03b4c2a3b5aab71b33eb4f941d1aa8a314c24a0a7518205b8bfc88687487d",
+      "generate_montage_pilot_workloads.py": "a57c0d65a65e876d1abb73d5f5f49371a78090836017f76668ee4b876842902d",
+      "generate_sensitivity_report.py": "294e4da62ff2ea336b51b6ce35c1e63840e56c97356925de2dd7514fbbb92092",
+      "normalization.py": "d34a765b2299eaeb73b8605a092aee7cd47ee4761adcac86b8d849f570e1fa87",
+      "phase10_analyze.py": "20aba2b16147dae3db12b8c10abae75c81d663b2527696080f1a1291240ca2e7",
+      "phase10_summarize.py": "d5e469912ba63ebea801d807154211e46a2e9d2a553a37e94f645b5d4410ad8f",
+      "phase10_verify_checkpoints.py": "1d6c750e748a3a894523a8efc0e488c451aff17ecc0b38e7fbbbf7f14e96422e",
+      "plot_dataset_topology_comparison.py": "f66d4e2f094504bf361ecb56e116c86e4699e02ac1557bf14f89fa3dd2427332",
+      "plot_ppo_smoke_diagnostics.py": "5fc4a24d902d8475787d0a36e9441c8e9c139145f92798f22f66b0ed64ee6cb1",
+      "prepare_phase10_validation.py": "78cb1576cd2bc3625b41d9b900c4538d4263e88b1afefbce73151329bcc40af2",
+      "resources_monitor MCTS.py": "54b17225f9e180d7517dada937ce71b6146d05336473e098d1a656eecfa044fe",
+      "resources_monitor.py": "e863b469e08e754c699a18ca159af5527e6c2a6dcb3e38eed28019e2b85f0394",
+      "resources_monitor_tetris.py": "03eb6d8a0534107775f737bea73b8a3a433d6afeec702a43db6eae585f7222ff",
+      "rl/__init__.py": "115d6eb3009be43d8b513b298d52bef8c2bb52acd2e3c16e6e10023d7d2840ae",
+      "rl/actor_critic.py": "02f9b20ba671eed6f0a79bcbbfcc527ab36d9f10a6df748ccda52d9ed918873c",
+      "rl/baselines.py": "0284459bdec66cd33c22aa4165fe01d9194f997f2f291841c74e75015d160719",
+      "rl/experiment_provenance.py": "f5159bfa04e341cddda87d9dfc28200fc23e2da3be3452bdc5c69f7aa964f799",
+      "rl/features.py": "a9ba0d594033eae2cc1f7190bbc11e412a89f4a39738d6f460d015143c299a89",
+      "rl/phase10_diagnostics.py": "298a683226816cd73caceedd1ec70ac1c1bd25d41674c85a522e11372151cf62",
+      "rl/phase10_validation.py": "d3007c197a01e88125e53df36e660682f0f045f7db68c90a9ae1bb2ccad39044",
+      "rl/ppo_agent.py": "548e6a7e73d00efd06958b45e94b3f10902ca7c58dd1018a815a0bbb94b0fcb3",
+      "rl/rollout_buffer.py": "c47f085481b3ef6642517fe813b7502ab062b12cc33f32ac7006b0079e51fd6e",
+      "rl/workload_provider.py": "e49b0c7f9c28b4f9015fa9fd089ba1c18f96073a51d3558b4f00fc226f657977",
+      "run_coscheduling_experiments.py": "75211ad17fedd7b5619e93d181b8a4687155733a00552d608bfb9270704eda5b",
+      "run_montage_pilot_experiments.py": "c72eec0ef51da3ead96ac183dbc66ec76dd3996f981c878b83ca672d5b680662",
+      "run_montage_sensitivity_experiments.py": "8798659d010be6f22adfd5b87f4be817eb0b6a2c854597f34c0c2e8196c189a1",
+      "run_observation_admission_experiments.py": "b6a5da416c25c02628de2213b0025d02eb0b097a44c66fe3211caf15720c84ac",
+      "run_phase10_ablations.py": "f5ff19b7177ac82dfc583a9184f5b9aa5155e13d1771a344ca4bf9bd9d0456a7",
+      "tests/__init__.py": "c54e42175d1ee00e48064f205f592cb5335cfc8b10a45c1699219ec128f751b1",
+      "tests/test_dataset_preparation.py": "13d1b3d79984066b3bc7e7a2e0af5818c3bbd618557c63bcd772a9e4f3f26486",
+      "tests/test_edge_cloud_rl_env.py": "99e65e8dcf7fe308b1996df019c6258b131f9252940590bdaf1dc59c249f2676",
+      "tests/test_edge_cloud_simulator.py": "77662797aeec14b47d3b260547b84bc623e35153c7530c68a47c6bf867b0ad9f",
+      "tests/test_phase10_campaign.py": "0902f1c7cc354cbea34a03515255cb4508dc41eb540cd74ac404667fad4f9d16",
+      "tests/test_phase10_diagnostics.py": "e044d74f0350cc813f8395a04f7649dd0982efd60a8dcd1a9ffd997d69472b56",
+      "tests/test_phase10_validation.py": "353732ebadbaa096dd839dddc729f7b58f53f475e847523a6a1282ac7aa1279e",
+      "tests/test_phase10b.py": "69a15ed6ee0557569d2f1bd7ca24558ce01b64d3c72ba53c04f9006794587d1d",
+      "tests/test_ppo_agent.py": "54a19cb0d94e33e5bcdfa32085b6b5f22c9e5bb6b91ceadd6b1ecee30b217e83",
+      "tests/test_wfcommons_importer.py": "4067739ac9ef299c8b63dc4ffb14abc2f2d3bde087fb66a3623982ece8321337",
+      "tests/test_workflow_extractor.py": "c180cec791ded03ad88c3a8706fa69381e976ccbdd57324a28eb9bfb6bdb24f3",
+      "train_edge_cloud_ppo.py": "b9de518f044ad5cf6dbe96248521a78b5e92931f5a732efc6f7d9c5a2d58b51b",
+      "train_full_ppo.py": "cad4fff63e59a7c23e9885f96c3f5f0f73743afbe4b82c1892d4526a76524bc0",
+      "validate_additional_datasets.py": "8d23b2cc5f4e48d667931e7ea7f13c12362076519e5c685536f8b0ae3a8e07e8",
+      "validate_coscheduling_examples.py": "6259038a53d6d125b07ae3a0599a07cd19372a18d26b4b6d1f4eebd729f492cf",
+      "validate_observation_admission_examples.py": "cfbd96e8759dfff730b630389e694e74bb244606d93508ea8276294a11fc2999"
+    },
+    "configuration_sha256": {
+      ".gitattributes": "d8fb0de4792538f93822b2c0d235604921299d5e54a3d6ec7a6cb34536e8bf1e",
+      ".gitignore": "01d8d0360f02a0c00e236a4eb2a1d8bdf83377acf442eaafad7a136bf14d6bb0",
+      "configs/edge_cloud_dataset.json": "a4ca90d0c648a03b03c14f6f4f70cbe24e24ebe0792af82e4b851c3b11f7ec3e",
+      "configs/edge_cloud_example.json": "963b26143c711d13185ff4ef56877212db3a84d9e00584bbf7041c7a32191329",
+      "configs/edge_cloud_pegasus.json": "ebc69d224aa42b9c64ed1383fef3abc1867c85d2048f44cff60b6f201b499ea3",
+      "configs/edge_cloud_pegasus_b_intermediate.json": "a7e59c9afa99d73a13be26bd076fe623f1efae81c257ac5078e26b17d1e3bc75",
+      "configs/edge_cloud_pegasus_c_constrained.json": "a73874494f2615b398fde2be74cffb373858c55a761280a8b823f8869da66617",
+      "configs/phase10_ablation_plan.json": "c985532f441f9c551119625b451abbc56c21fb05584c6acbf9a06b3eaa7792ec",
+      "configs/phase10_validation.json": "be624952f47a206d63f19d83e8006d1f83590a69895c076af8314e2e3a8d4958",
+      "configs/phase10_validation_corrected.json": "009aff8b2eb3a08dfefa9d3026fb7dcfc3c9c171be3004ddf920610eb359299c",
+      "configs/ppo_dataset_manifest.json": "3b86ae031bd65ecd196739b7f5aea31b485f7804039757e60ee4bb59be689a6e",
+      "configs/ppo_full_training.json": "4b4575a7edad91f81a69da689deced5f8b863e7a3e57959d87d0e1006d71af52",
+      "configs/ppo_smoke.json": "4257ef69d2b2f9cec4ee2ba5789ff75e30d7f27fd46c7401baa349aba037606f"
+    }
+  },
+  "git_status_capture_note": "pre_campaign precedes all campaign outputs; pre_run precedes this run's outputs; post_run precedes run_summary.json. Campaign state records the status after the run summary has been written."
+}

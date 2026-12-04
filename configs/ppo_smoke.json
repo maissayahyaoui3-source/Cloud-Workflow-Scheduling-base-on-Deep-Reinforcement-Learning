@@ -1,0 +1,21 @@
+{
+  "seed": 1234,
+  "gamma": 0.99,
+  "gae_lambda": 0.95,
+  "clip_eps": 0.2,
+  "value_coef": 0.5,
+  "entropy_coef": 0.01,
+  "learning_rate": 3e-4,
+  "max_grad_norm": 0.5,
+  "update_epochs": 4,
+  "normalize_advantages": true,
+  "num_episodes": 30,
+  "max_decisions_per_episode": 500,
+  "observation_mode": "observed_only_admission",
+  "observation_delay": 0.0,
+  "reference_cluster_config": "configs/edge_cloud_pegasus_c_constrained.json",
+  "training_workloads": "rl.workload_provider.training_curriculum",
+  "checkpoint_path": "results/ppo_smoke/checkpoint.pt",
+  "results_dir": "results/ppo_smoke",
+  "note": "Smoke-scale configuration only (Task 11). Not a scientific training campaign. Episode count and sizes chosen to stay within the requested 20-50 episode / bounded-transition budget."
+}

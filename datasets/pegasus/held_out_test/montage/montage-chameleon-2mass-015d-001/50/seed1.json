@@ -1,0 +1,1024 @@
+{
+  "note": "HELD-OUT TEST sub-workflow, extracted from an independent real Pegasus/WfCommons execution instance NOT used during PPO training or validation (Phase 9 dataset-preparation Task 4). This is one connected induced subgraph of ONE real execution trace, not an independent Pegasus execution itself. Task durations and dependency payloads are MEASURED (from the original trace); CPU/memory requirements are SYNTHETIC (see resource_profile), assigned with the same mechanism already used for the existing Montage development workloads.",
+  "source_family": "montage",
+  "source_filename": "montage-chameleon-2mass-015d-001.json",
+  "provenance": {
+    "source_dataset_name": "montage",
+    "source_dataset_sha256": "4a3c38d92b80f6d98627f388899f302653b46857d8a8524372110256653e3da3",
+    "extraction_strategy": "connected_subgraph",
+    "extraction_seed": 1,
+    "target_task_count": 50,
+    "actual_task_count": 50,
+    "selected_task_ids": [
+      "mBackground_ID0000086",
+      "mConcatFit_ID0000083",
+      "mDiffFit_ID0000017",
+      "mDiffFit_ID0000018",
+      "mDiffFit_ID0000019",
+      "mDiffFit_ID0000020",
+      "mDiffFit_ID0000021",
+      "mDiffFit_ID0000023",
+      "mDiffFit_ID0000024",
+      "mDiffFit_ID0000025",
+      "mDiffFit_ID0000026",
+      "mDiffFit_ID0000027",
+      "mDiffFit_ID0000028",
+      "mDiffFit_ID0000029",
+      "mDiffFit_ID0000030",
+      "mDiffFit_ID0000031",
+      "mDiffFit_ID0000032",
+      "mDiffFit_ID0000033",
+      "mDiffFit_ID0000034",
+      "mDiffFit_ID0000035",
+      "mDiffFit_ID0000037",
+      "mDiffFit_ID0000038",
+      "mDiffFit_ID0000039",
+      "mDiffFit_ID0000041",
+      "mDiffFit_ID0000042",
+      "mDiffFit_ID0000045",
+      "mDiffFit_ID0000046",
+      "mDiffFit_ID0000047",
+      "mDiffFit_ID0000048",
+      "mDiffFit_ID0000051",
+      "mDiffFit_ID0000052",
+      "mDiffFit_ID0000054",
+      "mDiffFit_ID0000055",
+      "mDiffFit_ID0000056",
+      "mDiffFit_ID0000058",
+      "mDiffFit_ID0000060",
+      "mDiffFit_ID0000061",
+      "mDiffFit_ID0000063",
+      "mDiffFit_ID0000064",
+      "mDiffFit_ID0000066",
+      "mDiffFit_ID0000068",
+      "mDiffFit_ID0000072",
+      "mDiffFit_ID0000074",
+      "mDiffFit_ID0000076",
+      "mDiffFit_ID0000077",
+      "mDiffFit_ID0000078",
+      "mDiffFit_ID0000079",
+      "mDiffFit_ID0000082",
+      "mProject_ID0000002",
+      "mProject_ID0000009"
+    ],
+    "preserved_edge_count": 61,
+    "boundary_dependencies": [
+      {
+        "parent": "mProject_ID0000001",
+        "child": "mDiffFit_ID0000017",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000001",
+        "child": "mDiffFit_ID0000018",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000001",
+        "child": "mDiffFit_ID0000019",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000001",
+        "child": "mDiffFit_ID0000020",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000001",
+        "child": "mDiffFit_ID0000021",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000001",
+        "child": "mDiffFit_ID0000023",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000003",
+        "child": "mDiffFit_ID0000018",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000003",
+        "child": "mDiffFit_ID0000024",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000003",
+        "child": "mDiffFit_ID0000034",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000003",
+        "child": "mDiffFit_ID0000035",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000003",
+        "child": "mDiffFit_ID0000037",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000003",
+        "child": "mDiffFit_ID0000038",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000003",
+        "child": "mDiffFit_ID0000039",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000003",
+        "child": "mDiffFit_ID0000041",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000003",
+        "child": "mDiffFit_ID0000042",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000004",
+        "child": "mDiffFit_ID0000025",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000004",
+        "child": "mDiffFit_ID0000034",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000004",
+        "child": "mDiffFit_ID0000045",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000004",
+        "child": "mDiffFit_ID0000046",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000004",
+        "child": "mDiffFit_ID0000047",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000004",
+        "child": "mDiffFit_ID0000048",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000005",
+        "child": "mDiffFit_ID0000026",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000005",
+        "child": "mDiffFit_ID0000035",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000005",
+        "child": "mDiffFit_ID0000051",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000005",
+        "child": "mDiffFit_ID0000052",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000005",
+        "child": "mDiffFit_ID0000054",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000005",
+        "child": "mDiffFit_ID0000055",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000005",
+        "child": "mDiffFit_ID0000056",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000006",
+        "child": "mDiffFit_ID0000058",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000006",
+        "child": "mDiffFit_ID0000060",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000006",
+        "child": "mDiffFit_ID0000061",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000007",
+        "child": "mDiffFit_ID0000037",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000007",
+        "child": "mDiffFit_ID0000051",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000007",
+        "child": "mDiffFit_ID0000063",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000007",
+        "child": "mDiffFit_ID0000064",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000008",
+        "child": "mDiffFit_ID0000019",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000008",
+        "child": "mDiffFit_ID0000027",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000008",
+        "child": "mDiffFit_ID0000038",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000008",
+        "child": "mDiffFit_ID0000058",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000008",
+        "child": "mDiffFit_ID0000066",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000009",
+        "child": "mDiffFit_ID0000069",
+        "data_size": 8300160.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "mProject_ID0000009",
+        "child": "mDiffFit_ID0000070",
+        "data_size": 8300160.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "mProject_ID0000009",
+        "child": "mBackground_ID0000093",
+        "data_size": 8300160.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "mProject_ID0000010",
+        "child": "mDiffFit_ID0000039",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000010",
+        "child": "mDiffFit_ID0000045",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000010",
+        "child": "mDiffFit_ID0000052",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000010",
+        "child": "mDiffFit_ID0000072",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000011",
+        "child": "mDiffFit_ID0000046",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000011",
+        "child": "mDiffFit_ID0000063",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000011",
+        "child": "mDiffFit_ID0000074",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000012",
+        "child": "mDiffFit_ID0000021",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000012",
+        "child": "mDiffFit_ID0000029",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000012",
+        "child": "mDiffFit_ID0000041",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000012",
+        "child": "mDiffFit_ID0000047",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000012",
+        "child": "mDiffFit_ID0000054",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000012",
+        "child": "mDiffFit_ID0000060",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000012",
+        "child": "mDiffFit_ID0000064",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000012",
+        "child": "mDiffFit_ID0000066",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000012",
+        "child": "mDiffFit_ID0000068",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000012",
+        "child": "mDiffFit_ID0000072",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000012",
+        "child": "mDiffFit_ID0000076",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000012",
+        "child": "mDiffFit_ID0000077",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000012",
+        "child": "mDiffFit_ID0000078",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000013",
+        "child": "mDiffFit_ID0000030",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000013",
+        "child": "mDiffFit_ID0000042",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000013",
+        "child": "mDiffFit_ID0000061",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000013",
+        "child": "mDiffFit_ID0000074",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000013",
+        "child": "mDiffFit_ID0000079",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000014",
+        "child": "mDiffFit_ID0000031",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000014",
+        "child": "mDiffFit_ID0000048",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000014",
+        "child": "mDiffFit_ID0000055",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000014",
+        "child": "mDiffFit_ID0000076",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000015",
+        "child": "mDiffFit_ID0000032",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000015",
+        "child": "mDiffFit_ID0000056",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000015",
+        "child": "mDiffFit_ID0000077",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000015",
+        "child": "mDiffFit_ID0000082",
+        "data_size": 8282880.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000016",
+        "child": "mDiffFit_ID0000023",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000016",
+        "child": "mDiffFit_ID0000033",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000016",
+        "child": "mDiffFit_ID0000078",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000016",
+        "child": "mDiffFit_ID0000079",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mProject_ID0000016",
+        "child": "mDiffFit_ID0000082",
+        "data_size": 8300160.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mDiffFit_ID0000022",
+        "child": "mConcatFit_ID0000083",
+        "data_size": 268.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mDiffFit_ID0000036",
+        "child": "mConcatFit_ID0000083",
+        "data_size": 267.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mDiffFit_ID0000040",
+        "child": "mConcatFit_ID0000083",
+        "data_size": 271.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mDiffFit_ID0000043",
+        "child": "mConcatFit_ID0000083",
+        "data_size": 264.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mDiffFit_ID0000044",
+        "child": "mConcatFit_ID0000083",
+        "data_size": 262.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mDiffFit_ID0000049",
+        "child": "mConcatFit_ID0000083",
+        "data_size": 262.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mDiffFit_ID0000050",
+        "child": "mConcatFit_ID0000083",
+        "data_size": 254.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mDiffFit_ID0000053",
+        "child": "mConcatFit_ID0000083",
+        "data_size": 259.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mDiffFit_ID0000057",
+        "child": "mConcatFit_ID0000083",
+        "data_size": 256.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mDiffFit_ID0000059",
+        "child": "mConcatFit_ID0000083",
+        "data_size": 269.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mDiffFit_ID0000062",
+        "child": "mConcatFit_ID0000083",
+        "data_size": 266.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mDiffFit_ID0000065",
+        "child": "mConcatFit_ID0000083",
+        "data_size": 266.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mDiffFit_ID0000067",
+        "child": "mConcatFit_ID0000083",
+        "data_size": 265.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mDiffFit_ID0000069",
+        "child": "mConcatFit_ID0000083",
+        "data_size": 268.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mDiffFit_ID0000070",
+        "child": "mConcatFit_ID0000083",
+        "data_size": 264.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mDiffFit_ID0000071",
+        "child": "mConcatFit_ID0000083",
+        "data_size": 265.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mDiffFit_ID0000073",
+        "child": "mConcatFit_ID0000083",
+        "data_size": 267.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mDiffFit_ID0000075",
+        "child": "mConcatFit_ID0000083",
+        "data_size": 264.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mDiffFit_ID0000080",
+        "child": "mConcatFit_ID0000083",
+        "data_size": 266.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mDiffFit_ID0000081",
+        "child": "mConcatFit_ID0000083",
+        "data_size": 259.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mConcatFit_ID0000083",
+        "child": "mBgModel_ID0000084",
+        "data_size": 13937.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "mBgModel_ID0000084",
+        "child": "mBackground_ID0000086",
+        "data_size": 936.0,
+        "direction": "external_input"
+      },
+      {
+        "parent": "mBackground_ID0000086",
+        "child": "mImgtbl_ID0000101",
+        "data_size": 4141440.0,
+        "direction": "external_output"
+      },
+      {
+        "parent": "mBackground_ID0000086",
+        "child": "mAdd_ID0000102",
+        "data_size": 8282880.0,
+        "direction": "external_output"
+      }
+    ],
+    "external_input_assumption": "Boundary parent tasks are not included in the extracted workflow. Any file an included child task would have received from an excluded parent is assumed already available at simulation start (time 0); no producer task and no transfer delay are simulated for that input. Boundary dependencies are recorded for documentation and are not converted into Dependency objects.",
+    "root_count": 35,
+    "leaf_count": 2,
+    "dag_depth": 3,
+    "total_reference_runtime_seconds": 38.775999999999996,
+    "weighted_critical_path_seconds": 18.443,
+    "total_dependency_payload_bytes": 124307180.0,
+    "resource_profile": {
+      "name": "default-synthetic-v1",
+      "cpu_min": 0.5,
+      "cpu_max": 4.0,
+      "memory_min": 0.5,
+      "memory_max": 4.0
+    },
+    "resource_assignment_seed": 7,
+    "connected_components": 1,
+    "size_limitation": null
+  },
+  "task_count": 50,
+  "dependency_count": 61,
+  "dependencies": [
+    {
+      "parent": "mProject_ID0000002",
+      "child": "mDiffFit_ID0000017",
+      "data_size": 8282880.0
+    },
+    {
+      "parent": "mProject_ID0000002",
+      "child": "mDiffFit_ID0000024",
+      "data_size": 8282880.0
+    },
+    {
+      "parent": "mProject_ID0000002",
+      "child": "mDiffFit_ID0000025",
+      "data_size": 8282880.0
+    },
+    {
+      "parent": "mProject_ID0000002",
+      "child": "mDiffFit_ID0000026",
+      "data_size": 8282880.0
+    },
+    {
+      "parent": "mProject_ID0000002",
+      "child": "mDiffFit_ID0000027",
+      "data_size": 8282880.0
+    },
+    {
+      "parent": "mProject_ID0000002",
+      "child": "mDiffFit_ID0000028",
+      "data_size": 8282880.0
+    },
+    {
+      "parent": "mProject_ID0000002",
+      "child": "mDiffFit_ID0000029",
+      "data_size": 8282880.0
+    },
+    {
+      "parent": "mProject_ID0000002",
+      "child": "mDiffFit_ID0000030",
+      "data_size": 8282880.0
+    },
+    {
+      "parent": "mProject_ID0000002",
+      "child": "mDiffFit_ID0000031",
+      "data_size": 8282880.0
+    },
+    {
+      "parent": "mProject_ID0000002",
+      "child": "mDiffFit_ID0000032",
+      "data_size": 8282880.0
+    },
+    {
+      "parent": "mProject_ID0000002",
+      "child": "mDiffFit_ID0000033",
+      "data_size": 8282880.0
+    },
+    {
+      "parent": "mProject_ID0000002",
+      "child": "mBackground_ID0000086",
+      "data_size": 8282880.0
+    },
+    {
+      "parent": "mProject_ID0000009",
+      "child": "mDiffFit_ID0000020",
+      "data_size": 8300160.0
+    },
+    {
+      "parent": "mProject_ID0000009",
+      "child": "mDiffFit_ID0000028",
+      "data_size": 8300160.0
+    },
+    {
+      "parent": "mProject_ID0000009",
+      "child": "mDiffFit_ID0000068",
+      "data_size": 8300160.0
+    },
+    {
+      "parent": "mDiffFit_ID0000017",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 264.0
+    },
+    {
+      "parent": "mDiffFit_ID0000018",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 259.0
+    },
+    {
+      "parent": "mDiffFit_ID0000019",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 267.0
+    },
+    {
+      "parent": "mDiffFit_ID0000020",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 270.0
+    },
+    {
+      "parent": "mDiffFit_ID0000021",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 265.0
+    },
+    {
+      "parent": "mDiffFit_ID0000023",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 266.0
+    },
+    {
+      "parent": "mDiffFit_ID0000024",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 266.0
+    },
+    {
+      "parent": "mDiffFit_ID0000025",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 261.0
+    },
+    {
+      "parent": "mDiffFit_ID0000026",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 261.0
+    },
+    {
+      "parent": "mDiffFit_ID0000027",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 263.0
+    },
+    {
+      "parent": "mDiffFit_ID0000028",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 265.0
+    },
+    {
+      "parent": "mDiffFit_ID0000029",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 267.0
+    },
+    {
+      "parent": "mDiffFit_ID0000030",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 264.0
+    },
+    {
+      "parent": "mDiffFit_ID0000031",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 264.0
+    },
+    {
+      "parent": "mDiffFit_ID0000032",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 262.0
+    },
+    {
+      "parent": "mDiffFit_ID0000033",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 267.0
+    },
+    {
+      "parent": "mDiffFit_ID0000034",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 259.0
+    },
+    {
+      "parent": "mDiffFit_ID0000035",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 261.0
+    },
+    {
+      "parent": "mDiffFit_ID0000037",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 268.0
+    },
+    {
+      "parent": "mDiffFit_ID0000038",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 267.0
+    },
+    {
+      "parent": "mDiffFit_ID0000039",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 267.0
+    },
+    {
+      "parent": "mDiffFit_ID0000041",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 267.0
+    },
+    {
+      "parent": "mDiffFit_ID0000042",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 268.0
+    },
+    {
+      "parent": "mDiffFit_ID0000045",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 267.0
+    },
+    {
+      "parent": "mDiffFit_ID0000046",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 260.0
+    },
+    {
+      "parent": "mDiffFit_ID0000047",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 259.0
+    },
+    {
+      "parent": "mDiffFit_ID0000048",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 265.0
+    },
+    {
+      "parent": "mDiffFit_ID0000051",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 266.0
+    },
+    {
+      "parent": "mDiffFit_ID0000052",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 261.0
+    },
+    {
+      "parent": "mDiffFit_ID0000054",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 260.0
+    },
+    {
+      "parent": "mDiffFit_ID0000055",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 261.0
+    },
+    {
+      "parent": "mDiffFit_ID0000056",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 266.0
+    },
+    {
+      "parent": "mDiffFit_ID0000058",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 272.0
+    },
+    {
+      "parent": "mDiffFit_ID0000060",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 265.0
+    },
+    {
+      "parent": "mDiffFit_ID0000061",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 272.0
+    },
+    {
+      "parent": "mDiffFit_ID0000063",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 266.0
+    },
+    {
+      "parent": "mDiffFit_ID0000064",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 259.0
+    },
+    {
+      "parent": "mDiffFit_ID0000066",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 266.0
+    },
+    {
+      "parent": "mDiffFit_ID0000068",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 261.0
+    },
+    {
+      "parent": "mDiffFit_ID0000072",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 259.0
+    },
+    {
+      "parent": "mDiffFit_ID0000074",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 265.0
+    },
+    {
+      "parent": "mDiffFit_ID0000076",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 256.0
+    },
+    {
+      "parent": "mDiffFit_ID0000077",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 255.0
+    },
+    {
+      "parent": "mDiffFit_ID0000078",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 266.0
+    },
+    {
+      "parent": "mDiffFit_ID0000079",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 263.0
+    },
+    {
+      "parent": "mDiffFit_ID0000082",
+      "child": "mConcatFit_ID0000083",
+      "data_size": 262.0
+    }
+  ]
+}

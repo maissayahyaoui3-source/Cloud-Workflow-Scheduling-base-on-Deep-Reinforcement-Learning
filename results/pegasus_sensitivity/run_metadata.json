@@ -1,0 +1,88 @@
+{
+  "description": "Phase 5 sensitivity and scalability experiment metadata",
+  "dataset_path": "datasets\\pegasus\\montage.json",
+  "dataset_sha256": "dea50490fea75fc512d50469fcade29d27cec3b3b7a45b80422c86dd93092a08",
+  "resource_profile_seed": 7,
+  "resource_pressure_configs": {
+    "A_generous": "configs\\edge_cloud_pegasus.json",
+    "B_intermediate": "configs\\edge_cloud_pegasus_b_intermediate.json",
+    "C_constrained": "configs\\edge_cloud_pegasus_c_constrained.json"
+  },
+  "network_sensitivity_selected_config": "C_constrained",
+  "network_sensitivity_selection_criterion": "Resource configuration with the highest mean edge-task placement share across all 25 small workloads and 3 fresh-observation policies (structural/placement criterion, not algorithm-win criterion).",
+  "network_sensitivity_selection_means": {
+    "A_generous": 0.1202,
+    "B_intermediate": 0.27688888888888885,
+    "C_constrained": 0.3176
+  },
+  "bandwidth_values_mbps": [
+    10,
+    50,
+    100,
+    500,
+    1000
+  ],
+  "latency_values_ms": [
+    2,
+    10,
+    30,
+    50,
+    100
+  ],
+  "observation_delays_seconds": [
+    0.0,
+    1.0,
+    2.0,
+    5.0,
+    10.0,
+    20.0
+  ],
+  "scalability_sizes_attempted": [
+    100,
+    500,
+    1000,
+    4729
+  ],
+  "scalability_full_workflow_attempted": true,
+  "scalability_wall_clock_budget_seconds": 60.0,
+  "git_commit": "cfb5e290cd46cacff83defa37cd594e57d817888",
+  "git_dirty": true,
+  "python_version": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "execution_commands": [
+    "python run_montage_sensitivity_experiments.py"
+  ],
+  "boundary_dependency_assumption": "Unchanged from Phase 4: boundary parent tasks are excluded; their outputs are assumed available at simulation time zero with no producer task and no simulated transfer delay.",
+  "provenance": {
+    "git_commit": "cfb5e290cd46cacff83defa37cd594e57d817888",
+    "git_working_tree_dirty": true,
+    "git_status_porcelain": [
+      "?? Envs/__pycache__/",
+      "?? __pycache__/edge_cloud_experiment.cpython-312.pyc",
+      "?? __pycache__/generate_sensitivity_report.cpython-312.pyc",
+      "?? __pycache__/run_montage_pilot_experiments.cpython-312.pyc",
+      "?? add_sensitivity_metadata_tmp.py",
+      "?? analyze_montage_sensitivity_results.py",
+      "?? results/pegasus_sensitivity/",
+      "?? run_montage_sensitivity_experiments.py",
+      "?? tests/__pycache__/"
+    ],
+    "source_code_sha256": {
+      "Envs/edge_cloud_simulator.py": "a1bccd4b5812f0967d414d237ba7d0735e65b65992a03a74434ea8a45a10f97b",
+      "Envs/wfcommons_importer.py": "503e983b7ca6de89f9d961c3ea94f6f647a5f2dc4edf387922c481303bed34ac",
+      "Envs/workflow_extractor.py": "104fd77b4b87a9f89d99cd63a800136ddd775197c4f13ce83a0dbea3a8d7b5da",
+      "edge_cloud_experiment.py": "91d093fac31328aed762d7bf6a35b94ea32370f1f2be7ea464535d29462cd8a9",
+      "run_montage_pilot_experiments.py": "c72eec0ef51da3ead96ac183dbc66ec76dd3996f981c878b83ca672d5b680662",
+      "run_montage_sensitivity_experiments.py": "8798659d010be6f22adfd5b87f4be817eb0b6a2c854597f34c0c2e8196c189a1",
+      "analyze_montage_sensitivity_results.py": "9d3f2dd4b6c43c0fa8ec09957c5c9d32b384a096d9d27971a069f59aeefa3284",
+      "configs/edge_cloud_pegasus.json": "ebc69d224aa42b9c64ed1383fef3abc1867c85d2048f44cff60b6f201b499ea3",
+      "configs/edge_cloud_pegasus_b_intermediate.json": "a7e59c9afa99d73a13be26bd076fe623f1efae81c257ac5078e26b17d1e3bc75",
+      "configs/edge_cloud_pegasus_c_constrained.json": "a73874494f2615b398fde2be74cffb373858c55a761280a8b823f8869da66617"
+    },
+    "python_version": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.22631-SP0",
+    "numpy_version": "2.4.4",
+    "matplotlib_version": "3.11.2",
+    "note": "Working tree was dirty (uncommitted changes) at execution time per user instruction not to commit/push during Phase 5; exact source state is pinned via sha256 hashes above instead of a commit reference."
+  }
+}

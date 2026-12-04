@@ -1,0 +1,122 @@
+{
+  "family": "montage",
+  "source_instance": "montage-chameleon-2mass-015d-001.json",
+  "source_dataset_sha256": "4a3c38d92b80f6d98627f388899f302653b46857d8a8524372110256653e3da3",
+  "workload_id": "montage/montage-chameleon-2mass-015d-001/target10",
+  "workflow_fingerprint": "0dde301f2e192839d89a80afdf5f298bf54264732a5adcf02e73f0b83ab86377",
+  "task_count": 10,
+  "target_task_count": 10,
+  "dag_depth": 3,
+  "resource_configuration": "C_constrained",
+  "observation_delay": 20,
+  "observation_mode": "observed_only_admission",
+  "policy": "joint_min_finish",
+  "ppo_seed": null,
+  "checkpoint_sha256": null,
+  "parameter_sha256_before": null,
+  "parameter_sha256_after": null,
+  "random_policy_seed": null,
+  "makespan": 20.4365,
+  "simulation_time": 20.4365,
+  "completed_tasks": 10,
+  "completion_rate": 1.0,
+  "completed": true,
+  "terminated": true,
+  "truncated": false,
+  "failure_reason": null,
+  "mean_active_cpu_utilization": 0.47756355462613803,
+  "mean_active_memory_utilization": 0.31435392240887416,
+  "active_node_utilization": {
+    "edge-a": {
+      "active_seconds": 2.804285714285715,
+      "cpu": 0.40244896910742506,
+      "memory": 0.3980465150939394
+    },
+    "edge-b": {
+      "active_seconds": 0.2688888888888883,
+      "cpu": 0.6094778821065872,
+      "memory": 0.35408373894826783
+    },
+    "cloud-a": {
+      "active_seconds": 8.497499999999999,
+      "cpu": 0.4207638126644018,
+      "memory": 0.19093151318441523
+    }
+  },
+  "native_node_utilization": {
+    "edge-a": {
+      "cpu": 0.05522383455077755,
+      "memory": 0.05461973214098048
+    },
+    "edge-b": {
+      "cpu": 0.008019075209649063,
+      "memory": 0.004658781256057687
+    },
+    "cloud-a": {
+      "cpu": 0.17495366124902767,
+      "memory": 0.07938935401289694
+    }
+  },
+  "edge_tasks": 3,
+  "cloud_tasks": 7,
+  "placements": {
+    "mProject_ID0000009": "cloud-a",
+    "mProject_ID0000002": "cloud-a",
+    "mDiffFit_ID0000027": "cloud-a",
+    "mDiffFit_ID0000025": "cloud-a",
+    "mDiffFit_ID0000024": "cloud-a",
+    "mBackground_ID0000086": "cloud-a",
+    "mDiffFit_ID0000032": "edge-b",
+    "mDiffFit_ID0000028": "edge-b",
+    "mDiffFit_ID0000033": "edge-a",
+    "mConcatFit_ID0000083": "cloud-a"
+  },
+  "task_start_times": {
+    "mProject_ID0000009": 0.0,
+    "mProject_ID0000002": 0.0,
+    "mDiffFit_ID0000027": 7.8035,
+    "mDiffFit_ID0000025": 7.8035,
+    "mDiffFit_ID0000024": 7.8035,
+    "mBackground_ID0000086": 7.8035,
+    "mDiffFit_ID0000032": 8.4961304,
+    "mDiffFit_ID0000028": 8.4961304,
+    "mDiffFit_ID0000033": 8.4961304,
+    "mConcatFit_ID0000083": 20.0
+  },
+  "task_finish_times": {
+    "mProject_ID0000009": 7.318,
+    "mProject_ID0000002": 7.8035,
+    "mDiffFit_ID0000027": 7.8294999999999995,
+    "mDiffFit_ID0000025": 7.838,
+    "mDiffFit_ID0000024": 7.842,
+    "mBackground_ID0000086": 8.061,
+    "mDiffFit_ID0000032": 8.608352622222222,
+    "mDiffFit_ID0000028": 8.765019288888888,
+    "mDiffFit_ID0000033": 11.300416114285715,
+    "mConcatFit_ID0000083": 20.4365
+  },
+  "scheduled_finish_times": {
+    "mProject_ID0000009": 7.318,
+    "mProject_ID0000002": 7.8035,
+    "mDiffFit_ID0000027": 7.8294999999999995,
+    "mDiffFit_ID0000025": 7.838,
+    "mDiffFit_ID0000024": 7.842,
+    "mBackground_ID0000086": 8.061,
+    "mDiffFit_ID0000032": 8.608352622222222,
+    "mDiffFit_ID0000028": 8.765019288888888,
+    "mDiffFit_ID0000033": 11.300416114285715,
+    "mConcatFit_ID0000083": 20.4365
+  },
+  "communication_delay": 2.8619675200000003,
+  "transferred_bytes": 33149594.0,
+  "scheduling_decisions": 10,
+  "admission_attempts": 10,
+  "admissions_accepted": 10,
+  "rejected_admissions": 0,
+  "rejection_reasons": {},
+  "observation_wait_time": 0.0,
+  "scheduling_computation_seconds": 0.00021209986880421638,
+  "mean_scheduling_decision_seconds": 2.1209986880421638e-05,
+  "simulation_wall_clock_seconds": 0.000843699905090034,
+  "timing_note": "Policy time includes feature construction and tensor conversion, excludes env.step/reset; wall includes reset/steps, excludes hashing/loading/output."
+}

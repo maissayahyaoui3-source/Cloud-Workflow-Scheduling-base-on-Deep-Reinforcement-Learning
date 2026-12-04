@@ -1,0 +1,26 @@
+{
+  "_comment": [
+    "Phase 5 Task 1 - Configuration C (Constrained resource pressure).",
+    "Same network topology, node speeds and tiers as Configuration A/B.",
+    "Every node capacity is reduced (edge: 8/16->4/8, cloud: 32/64->8/16).",
+    "Units are synthetic ResourceProfile units (default range 0.5-4.0 per",
+    "task), not measured CPU cores or GiB of RAM.",
+    "Feasibility check: the largest possible single-task demand (4.0 CPU, 4.0",
+    "memory) still fits every node exactly at edge-a/edge-b (capacity 4.0/8.0).",
+    "This is intentionally the tightest regime that remains statically",
+    "feasible for every task produced by the default ResourceProfile.",
+    "latency is in seconds, bandwidth in bytes/second (unchanged from Config A)."
+  ],
+  "nodes": [
+    {"node_id": "edge-a", "tier": "edge", "cpu_capacity": 4, "memory_capacity": 8, "speed": 0.7},
+    {"node_id": "edge-b", "tier": "edge", "cpu_capacity": 4, "memory_capacity": 8, "speed": 0.9},
+    {"node_id": "cloud-a", "tier": "cloud", "cpu_capacity": 8, "memory_capacity": 16, "speed": 2.0}
+  ],
+  "tasks": [],
+  "dependencies": [],
+  "links": [
+    {"nodes": ["edge-a", "edge-b"], "latency": 0.002, "bandwidth": 125000000},
+    {"nodes": ["edge-a", "cloud-a"], "latency": 0.03, "bandwidth": 12500000},
+    {"nodes": ["edge-b", "cloud-a"], "latency": 0.03, "bandwidth": 12500000}
+  ]
+}

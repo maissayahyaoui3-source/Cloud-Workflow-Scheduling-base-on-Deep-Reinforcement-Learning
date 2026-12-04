@@ -1,0 +1,122 @@
+{
+  "family": "synthetic",
+  "source_instance": "DEVELOPMENT_ONLY",
+  "source_dataset_sha256": null,
+  "workload_id": "synthetic-narrow-10-90000",
+  "workflow_fingerprint": "fad6f87169622c23554856a231db402a4a26649bb00c83cb77523ab84a1790b6",
+  "task_count": 10,
+  "target_task_count": 10,
+  "dag_depth": 3,
+  "resource_configuration": "B_intermediate",
+  "observation_delay": 20,
+  "observation_mode": "observed_only_admission",
+  "policy": "ppo_C_decay_seed_3456",
+  "ppo_seed": 3456,
+  "checkpoint_sha256": "93da7ef1946ee46e8241010aa4902222c7e20bfa23b03b2c210ec64107432f5c",
+  "parameter_sha256_before": "37baa29884d4efdf3db696386b5c7adc56d36ddf6a8e6dfe9282896fe7d4e035",
+  "parameter_sha256_after": "37baa29884d4efdf3db696386b5c7adc56d36ddf6a8e6dfe9282896fe7d4e035",
+  "random_policy_seed": null,
+  "makespan": 42.9754837480127,
+  "simulation_time": 42.9754837480127,
+  "completed_tasks": 10,
+  "completion_rate": 1.0,
+  "completed": true,
+  "terminated": true,
+  "truncated": false,
+  "failure_reason": null,
+  "mean_active_cpu_utilization": 0.26983678730551014,
+  "mean_active_memory_utilization": 0.1603914696386926,
+  "active_node_utilization": {
+    "edge-a": {
+      "active_seconds": 26.622857142857143,
+      "cpu": 0.304875,
+      "memory": 0.16975
+    },
+    "edge-b": {
+      "active_seconds": 6.7155555555555555,
+      "cpu": 0.204875,
+      "memory": 0.16575
+    },
+    "cloud-a": {
+      "active_seconds": 14.3645,
+      "cpu": 0.2997603619165304,
+      "memory": 0.14567440891607783
+    }
+  },
+  "native_node_utilization": {
+    "edge-a": {
+      "cpu": 0.18886683437982027,
+      "memory": 0.10515832762927262
+    },
+    "edge-b": {
+      "cpu": 0.03201475177130653,
+      "memory": 0.025900891304913028
+    },
+    "cloud-a": {
+      "cpu": 0.10019451424904827,
+      "memory": 0.048691483245299476
+    }
+  },
+  "edge_tasks": 2,
+  "cloud_tasks": 8,
+  "placements": {
+    "t0": "cloud-a",
+    "t1": "cloud-a",
+    "t2": "cloud-a",
+    "t6": "cloud-a",
+    "t4": "cloud-a",
+    "t3": "cloud-a",
+    "t9": "cloud-a",
+    "t5": "cloud-a",
+    "t7": "edge-b",
+    "t8": "edge-a"
+  },
+  "task_start_times": {
+    "t0": 0.0,
+    "t1": 0.0,
+    "t2": 0.0,
+    "t6": 2.953,
+    "t4": 2.953,
+    "t3": 2.953,
+    "t9": 5.6165,
+    "t5": 9.4995,
+    "t7": 9.634822104,
+    "t8": 16.352626605155557
+  },
+  "task_finish_times": {
+    "t1": 1.066,
+    "t2": 2.953,
+    "t6": 4.82,
+    "t3": 5.6165,
+    "t4": 8.015,
+    "t0": 9.4995,
+    "t9": 10.9145,
+    "t5": 14.3645,
+    "t7": 16.350377659555555,
+    "t8": 42.9754837480127
+  },
+  "scheduled_finish_times": {
+    "t0": 9.4995,
+    "t1": 1.066,
+    "t2": 2.953,
+    "t6": 4.82,
+    "t4": 8.015,
+    "t3": 5.6165,
+    "t9": 10.9145,
+    "t5": 14.3645,
+    "t7": 16.350377659555555,
+    "t8": 42.9754837480127
+  },
+  "communication_delay": 0.3264238976,
+  "transferred_bytes": 2958305.1,
+  "scheduling_decisions": 10,
+  "admission_attempts": 10,
+  "admissions_accepted": 10,
+  "rejected_admissions": 0,
+  "rejection_reasons": {},
+  "observation_wait_time": 0.0,
+  "scheduling_computation_seconds": 0.008011999889276922,
+  "mean_scheduling_decision_seconds": 0.0008011999889276922,
+  "simulation_wall_clock_seconds": 0.009336800081655383,
+  "timing_note": "Policy time includes feature construction and tensor conversion, excludes env.step/reset; wall includes reset/steps, excludes hashing/loading/output."
+}

@@ -1,0 +1,122 @@
+{
+  "family": "epigenomics",
+  "source_instance": "epigenomics-chameleon-hep-1seq-50k-001.json",
+  "source_dataset_sha256": "7b2d8d332d271d2edfc983a027bc155615227fbb2affeb446fab36a58dba6822",
+  "workload_id": "epigenomics/epigenomics-chameleon-hep-1seq-50k-001/target10",
+  "workflow_fingerprint": "13f69c95ceec28cdf52a86a186dbbfd97772dff6f249d7cd6dfda4d480036fbc",
+  "task_count": 10,
+  "target_task_count": 10,
+  "dag_depth": 6,
+  "resource_configuration": "C_constrained",
+  "observation_delay": 20,
+  "observation_mode": "observed_only_admission",
+  "policy": "joint_min_finish",
+  "ppo_seed": null,
+  "checkpoint_sha256": null,
+  "parameter_sha256_before": null,
+  "parameter_sha256_after": null,
+  "random_policy_seed": null,
+  "makespan": 95.07081588571431,
+  "simulation_time": 95.07081588571431,
+  "completed_tasks": 10,
+  "completion_rate": 1.0,
+  "completed": true,
+  "terminated": true,
+  "truncated": false,
+  "failure_reason": null,
+  "mean_active_cpu_utilization": 0.611907808510823,
+  "mean_active_memory_utilization": 0.27274996055588524,
+  "active_node_utilization": {
+    "edge-a": {
+      "active_seconds": 75.41428571428571,
+      "cpu": 0.6035727972094578,
+      "memory": 0.47581586155893624
+    },
+    "edge-b": {
+      "active_seconds": 65.34222222222222,
+      "cpu": 0.8545280617134707,
+      "memory": 0.1657556636959155
+    },
+    "cloud-a": {
+      "active_seconds": 30.875500000000006,
+      "cpu": 0.37762256660954074,
+      "memory": 0.17667835641280402
+    }
+  },
+  "native_node_utilization": {
+    "edge-a": {
+      "cpu": 0.47878006467139594,
+      "memory": 0.37743773414262444
+    },
+    "edge-b": {
+      "cpu": 0.5873175904025945,
+      "memory": 0.1139239556419745
+    },
+    "cloud-a": {
+      "cpu": 0.12263790361669594,
+      "memory": 0.05737862395102496
+    }
+  },
+  "edge_tasks": 3,
+  "cloud_tasks": 7,
+  "placements": {
+    "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_1_sequence_ID0000019": "cloud-a",
+    "map_map_HEP2_MSP1_Digests_s_1_sequence_17_ID0000047": "cloud-a",
+    "map_map_HEP2_MSP1_Digests_s_1_sequence_13_ID0000043": "cloud-a",
+    "map_map_HEP2_MSP1_Digests_s_1_sequence_3_ID0000049": "cloud-a",
+    "map_map_HEP2_MSP1_Digests_s_1_sequence_11_ID0000041": "edge-b",
+    "filterContams_filterContams_HEP2_MSP1_Digests_s_1_sequence_9_ID0000036": "cloud-a",
+    "sol2sanger_sol2sanger_HEP2_MSP1_Digests_s_1_sequence_9_ID0000073": "edge-a",
+    "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_1_sequence_9_ID0000018": "cloud-a",
+    "map_map_HEP2_MSP1_Digests_s_1_sequence_9_ID0000055": "edge-a",
+    "mapMerge_mapMerge_HEP2_MSP1_Digests_s_1_sequence_ID0000038": "cloud-a"
+  },
+  "task_start_times": {
+    "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_1_sequence_ID0000019": 0.0,
+    "map_map_HEP2_MSP1_Digests_s_1_sequence_17_ID0000047": 0.0,
+    "map_map_HEP2_MSP1_Digests_s_1_sequence_13_ID0000043": 0.0,
+    "map_map_HEP2_MSP1_Digests_s_1_sequence_3_ID0000049": 0.0,
+    "map_map_HEP2_MSP1_Digests_s_1_sequence_11_ID0000041": 0.0,
+    "filterContams_filterContams_HEP2_MSP1_Digests_s_1_sequence_9_ID0000036": 0.672,
+    "sol2sanger_sol2sanger_HEP2_MSP1_Digests_s_1_sequence_9_ID0000073": 9.29967344,
+    "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_1_sequence_9_ID0000018": 20.0,
+    "map_map_HEP2_MSP1_Digests_s_1_sequence_9_ID0000055": 20.573882800000003,
+    "mapMerge_mapMerge_HEP2_MSP1_Digests_s_1_sequence_ID0000038": 94.2658158857143
+  },
+  "task_finish_times": {
+    "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_1_sequence_ID0000019": 0.672,
+    "filterContams_filterContams_HEP2_MSP1_Digests_s_1_sequence_9_ID0000036": 8.753,
+    "sol2sanger_sol2sanger_HEP2_MSP1_Digests_s_1_sequence_9_ID0000073": 11.098244868571427,
+    "map_map_HEP2_MSP1_Digests_s_1_sequence_17_ID0000047": 19.576,
+    "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_1_sequence_9_ID0000018": 20.4505,
+    "map_map_HEP2_MSP1_Digests_s_1_sequence_13_ID0000043": 24.7895,
+    "map_map_HEP2_MSP1_Digests_s_1_sequence_3_ID0000049": 30.0705,
+    "map_map_HEP2_MSP1_Digests_s_1_sequence_11_ID0000041": 65.34222222222222,
+    "map_map_HEP2_MSP1_Digests_s_1_sequence_9_ID0000055": 94.1895970857143,
+    "mapMerge_mapMerge_HEP2_MSP1_Digests_s_1_sequence_ID0000038": 95.07081588571431
+  },
+  "scheduled_finish_times": {
+    "fastqSplit_fastqSplit_HEP2_MSP1_Digests_s_1_sequence_ID0000019": 0.672,
+    "map_map_HEP2_MSP1_Digests_s_1_sequence_17_ID0000047": 19.576,
+    "map_map_HEP2_MSP1_Digests_s_1_sequence_13_ID0000043": 24.7895,
+    "map_map_HEP2_MSP1_Digests_s_1_sequence_3_ID0000049": 30.0705,
+    "map_map_HEP2_MSP1_Digests_s_1_sequence_11_ID0000041": 65.34222222222222,
+    "filterContams_filterContams_HEP2_MSP1_Digests_s_1_sequence_9_ID0000036": 8.753,
+    "sol2sanger_sol2sanger_HEP2_MSP1_Digests_s_1_sequence_9_ID0000073": 11.098244868571427,
+    "fast2bfq_fast2bfq_HEP2_MSP1_Digests_s_1_sequence_9_ID0000018": 20.4505,
+    "map_map_HEP2_MSP1_Digests_s_1_sequence_9_ID0000055": 94.1895970857143,
+    "mapMerge_mapMerge_HEP2_MSP1_Digests_s_1_sequence_ID0000038": 95.07081588571431
+  },
+  "communication_delay": 1.25115376,
+  "transferred_bytes": 13764422.0,
+  "scheduling_decisions": 10,
+  "admission_attempts": 10,
+  "admissions_accepted": 10,
+  "rejected_admissions": 0,
+  "rejection_reasons": {},
+  "observation_wait_time": 0.0,
+  "scheduling_computation_seconds": 8.259981404989958e-05,
+  "mean_scheduling_decision_seconds": 8.259981404989957e-06,
+  "simulation_wall_clock_seconds": 0.0004919000202789903,
+  "timing_note": "Policy time includes feature construction and tensor conversion, excludes env.step/reset; wall includes reset/steps, excludes hashing/loading/output."
+}

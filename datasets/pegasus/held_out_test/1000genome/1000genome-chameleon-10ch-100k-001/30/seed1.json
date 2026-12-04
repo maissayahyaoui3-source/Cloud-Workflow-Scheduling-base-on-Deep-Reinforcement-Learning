@@ -1,0 +1,254 @@
+{
+  "note": "HELD-OUT TEST sub-workflow, extracted from an independent real Pegasus/WfCommons execution instance NOT used during PPO training or validation (Phase 9 dataset-preparation Task 4). This is one connected induced subgraph of ONE real execution trace, not an independent Pegasus execution itself. Task durations and dependency payloads are MEASURED (from the original trace); CPU/memory requirements are SYNTHETIC (see resource_profile), assigned with the same mechanism already used for the existing Montage development workloads.",
+  "source_family": "1000genome",
+  "source_filename": "1000genome-chameleon-10ch-100k-001.json",
+  "provenance": {
+    "source_dataset_name": "1000genome-20200401T054035Z-0",
+    "source_dataset_sha256": "c6c6df92ab866e31061c7d19ac2a7c10a9819fb1b126abf6b808fc5fe55c2c2c",
+    "extraction_strategy": "connected_subgraph",
+    "extraction_seed": 1,
+    "target_task_count": 30,
+    "actual_task_count": 26,
+    "selected_task_ids": [
+      "frequency_ID0000248",
+      "frequency_ID0000250",
+      "frequency_ID0000252",
+      "frequency_ID0000254",
+      "frequency_ID0000256",
+      "frequency_ID0000258",
+      "frequency_ID0000260",
+      "individuals_ID0000109",
+      "individuals_ID0000110",
+      "individuals_ID0000111",
+      "individuals_ID0000112",
+      "individuals_ID0000113",
+      "individuals_ID0000114",
+      "individuals_ID0000115",
+      "individuals_ID0000116",
+      "individuals_ID0000117",
+      "individuals_ID0000118",
+      "individuals_merge_ID0000119",
+      "mutation_overlap_ID0000247",
+      "mutation_overlap_ID0000249",
+      "mutation_overlap_ID0000251",
+      "mutation_overlap_ID0000253",
+      "mutation_overlap_ID0000255",
+      "mutation_overlap_ID0000257",
+      "mutation_overlap_ID0000259",
+      "sifting_ID0000120"
+    ],
+    "preserved_edge_count": 38,
+    "boundary_dependencies": [],
+    "external_input_assumption": "Boundary parent tasks are not included in the extracted workflow. Any file an included child task would have received from an excluded parent is assumed already available at simulation start (time 0); no producer task and no transfer delay are simulated for that input. Boundary dependencies are recorded for documentation and are not converted into Dependency objects.",
+    "root_count": 11,
+    "leaf_count": 14,
+    "dag_depth": 3,
+    "total_reference_runtime_seconds": 1511.389,
+    "weighted_critical_path_seconds": 255.72899999999998,
+    "total_dependency_payload_bytes": 7353047.0,
+    "resource_profile": {
+      "name": "default-synthetic-v1",
+      "cpu_min": 0.5,
+      "cpu_max": 4.0,
+      "memory_min": 0.5,
+      "memory_max": 4.0
+    },
+    "resource_assignment_seed": 7,
+    "connected_components": 1,
+    "size_limitation": "requested 30 tasks but the connected component reachable from seed task 'frequency_ID0000258' (seed=1) only contains 26 tasks; the source DAG is not more densely connected around this start point"
+  },
+  "task_count": 26,
+  "dependency_count": 38,
+  "dependencies": [
+    {
+      "parent": "individuals_ID0000109",
+      "child": "individuals_merge_ID0000119",
+      "data_size": 28601.0
+    },
+    {
+      "parent": "individuals_ID0000110",
+      "child": "individuals_merge_ID0000119",
+      "data_size": 28218.0
+    },
+    {
+      "parent": "individuals_ID0000111",
+      "child": "individuals_merge_ID0000119",
+      "data_size": 28305.0
+    },
+    {
+      "parent": "individuals_ID0000112",
+      "child": "individuals_merge_ID0000119",
+      "data_size": 28486.0
+    },
+    {
+      "parent": "individuals_ID0000113",
+      "child": "individuals_merge_ID0000119",
+      "data_size": 28455.0
+    },
+    {
+      "parent": "individuals_ID0000114",
+      "child": "individuals_merge_ID0000119",
+      "data_size": 27608.0
+    },
+    {
+      "parent": "individuals_ID0000115",
+      "child": "individuals_merge_ID0000119",
+      "data_size": 28394.0
+    },
+    {
+      "parent": "individuals_ID0000116",
+      "child": "individuals_merge_ID0000119",
+      "data_size": 27902.0
+    },
+    {
+      "parent": "individuals_ID0000117",
+      "child": "individuals_merge_ID0000119",
+      "data_size": 28147.0
+    },
+    {
+      "parent": "individuals_ID0000118",
+      "child": "individuals_merge_ID0000119",
+      "data_size": 28553.0
+    },
+    {
+      "parent": "individuals_merge_ID0000119",
+      "child": "mutation_overlap_ID0000247",
+      "data_size": 24440.0
+    },
+    {
+      "parent": "individuals_merge_ID0000119",
+      "child": "frequency_ID0000248",
+      "data_size": 24440.0
+    },
+    {
+      "parent": "individuals_merge_ID0000119",
+      "child": "mutation_overlap_ID0000249",
+      "data_size": 24440.0
+    },
+    {
+      "parent": "individuals_merge_ID0000119",
+      "child": "frequency_ID0000250",
+      "data_size": 24440.0
+    },
+    {
+      "parent": "individuals_merge_ID0000119",
+      "child": "mutation_overlap_ID0000251",
+      "data_size": 24440.0
+    },
+    {
+      "parent": "individuals_merge_ID0000119",
+      "child": "frequency_ID0000252",
+      "data_size": 24440.0
+    },
+    {
+      "parent": "individuals_merge_ID0000119",
+      "child": "mutation_overlap_ID0000253",
+      "data_size": 24440.0
+    },
+    {
+      "parent": "individuals_merge_ID0000119",
+      "child": "frequency_ID0000254",
+      "data_size": 24440.0
+    },
+    {
+      "parent": "individuals_merge_ID0000119",
+      "child": "mutation_overlap_ID0000255",
+      "data_size": 24440.0
+    },
+    {
+      "parent": "individuals_merge_ID0000119",
+      "child": "frequency_ID0000256",
+      "data_size": 24440.0
+    },
+    {
+      "parent": "individuals_merge_ID0000119",
+      "child": "mutation_overlap_ID0000257",
+      "data_size": 24440.0
+    },
+    {
+      "parent": "individuals_merge_ID0000119",
+      "child": "frequency_ID0000258",
+      "data_size": 24440.0
+    },
+    {
+      "parent": "individuals_merge_ID0000119",
+      "child": "mutation_overlap_ID0000259",
+      "data_size": 24440.0
+    },
+    {
+      "parent": "individuals_merge_ID0000119",
+      "child": "frequency_ID0000260",
+      "data_size": 24440.0
+    },
+    {
+      "parent": "sifting_ID0000120",
+      "child": "mutation_overlap_ID0000247",
+      "data_size": 480587.0
+    },
+    {
+      "parent": "sifting_ID0000120",
+      "child": "frequency_ID0000248",
+      "data_size": 480587.0
+    },
+    {
+      "parent": "sifting_ID0000120",
+      "child": "mutation_overlap_ID0000249",
+      "data_size": 480587.0
+    },
+    {
+      "parent": "sifting_ID0000120",
+      "child": "frequency_ID0000250",
+      "data_size": 480587.0
+    },
+    {
+      "parent": "sifting_ID0000120",
+      "child": "mutation_overlap_ID0000251",
+      "data_size": 480587.0
+    },
+    {
+      "parent": "sifting_ID0000120",
+      "child": "frequency_ID0000252",
+      "data_size": 480587.0
+    },
+    {
+      "parent": "sifting_ID0000120",
+      "child": "mutation_overlap_ID0000253",
+      "data_size": 480587.0
+    },
+    {
+      "parent": "sifting_ID0000120",
+      "child": "frequency_ID0000254",
+      "data_size": 480587.0
+    },
+    {
+      "parent": "sifting_ID0000120",
+      "child": "mutation_overlap_ID0000255",
+      "data_size": 480587.0
+    },
+    {
+      "parent": "sifting_ID0000120",
+      "child": "frequency_ID0000256",
+      "data_size": 480587.0
+    },
+    {
+      "parent": "sifting_ID0000120",
+      "child": "mutation_overlap_ID0000257",
+      "data_size": 480587.0
+    },
+    {
+      "parent": "sifting_ID0000120",
+      "child": "frequency_ID0000258",
+      "data_size": 480587.0
+    },
+    {
+      "parent": "sifting_ID0000120",
+      "child": "mutation_overlap_ID0000259",
+      "data_size": 480587.0
+    },
+    {
+      "parent": "sifting_ID0000120",
+      "child": "frequency_ID0000260",
+      "data_size": 480587.0
+    }
+  ]
+}
